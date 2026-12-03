@@ -1,0 +1,458 @@
+<template>
+<style>
+/* Shared design system for all scenes. Tokens + components. */
+:root {
+  --ground: #07090d;
+  --panel: #10141b;
+  --panel-2: #151a23;
+  --line: #232a36;
+  --ink: #f1f3f7;
+  --muted: #8b94a7;
+  --amber: #f5b63f;
+  --blue: #7fb2ff;
+  --green: #67d99a;
+  --red: #ff7a7a;
+  --mono: "JetBrains Mono", monospace;
+  --sans: "Inter", sans-serif;
+}
+
+#root {
+  position: absolute;
+  inset: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--sans);
+  overflow: hidden;
+}
+
+/* faint dot grid + vignette */
+#root::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.045) 1px, transparent 0);
+  background-size: 48px 48px;
+  pointer-events: none;
+}
+#root::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 45%, transparent 40%, rgba(0, 0, 0, 0.55) 100%);
+  pointer-events: none;
+}
+
+/* chrome */
+.chrome {
+  position: absolute;
+  top: 56px;
+  left: 80px;
+  right: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--mono);
+  font-size: 17px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  z-index: 40;
+}
+.chrome .k { color: var(--amber); }
+.chrome .right { text-align: right; }
+
+.foot {
+  position: absolute;
+  left: 80px;
+  bottom: 40px;
+  font-family: var(--mono);
+  font-size: 15px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  opacity: 0.55;
+  z-index: 40;
+}
+
+.progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 4px;
+  width: 100%;
+  background: var(--amber);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 50;
+}
+
+/* content area */
+.stage {
+  position: absolute;
+  left: 80px;
+  right: 80px;
+  top: 150px;
+  bottom: 150px;
+  z-index: 10;
+}
+
+/* every beat fills the stage box and centres its content */
+#root .clip {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#root .clip > * { max-width: 100%; }
+
+/* type */
+.statement {
+  font-size: 104px;
+  font-weight: 900;
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+  max-width: 1560px;
+}
+.statement.md { font-size: 82px; }
+.statement.sm { font-size: 64px; }
+.accent { color: var(--amber); }
+.blue { color: var(--blue); }
+.green { color: var(--green); }
+.red { color: var(--red); }
+.dim { color: var(--muted); }
+
+.term {
+  font-family: var(--mono);
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.def {
+  font-size: 36px;
+  line-height: 1.45;
+  max-width: 1280px;
+  color: var(--ink);
+}
+.def .muted { color: var(--muted); }
+
+.mono { font-family: var(--mono); }
+
+/* cards */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 30px 34px;
+}
+.card.tight { padding: 18px 22px; }
+.card .h {
+  font-family: var(--mono);
+  font-size: 16px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* glossary wall (background texture) */
+.wall {
+  position: absolute;
+  inset: 0;
+  padding: 130px 80px 140px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  align-content: start;
+  opacity: 0.14;
+  z-index: 1;
+}
+.wall .w {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-family: var(--mono);
+  font-size: 15px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+}
+.wall .w b { color: var(--ink); font-weight: 400; }
+
+/* chapter card */
+.chapter-card {
+  position: absolute;
+  inset: 0;
+  background: var(--ground);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 160px;
+}
+.chapter-card .num {
+  font-family: var(--mono);
+  font-size: 22px;
+  letter-spacing: 0.2em;
+  color: var(--amber);
+  margin-bottom: 20px;
+}
+.chapter-card .title {
+  font-size: 96px;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+.chapter-card .rule {
+  height: 3px;
+  width: 120px;
+  background: var(--amber);
+  margin-top: 34px;
+  transform-origin: 0 50%;
+}
+
+/* terminal */
+.term-win {
+  background: #0b0f15;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+}
+.term-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  background: #0e1218;
+}
+.term-bar i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--line);
+  display: block;
+}
+.term-bar span {
+  margin-left: 12px;
+  font-family: var(--mono);
+  font-size: 15px;
+  color: var(--muted);
+}
+.term-body {
+  padding: 30px 34px;
+  font-family: var(--mono);
+  font-size: 27px;
+  line-height: 1.65;
+  min-height: 200px;
+}
+.term-body .prompt { color: var(--green); }
+.term-body .cmd { color: var(--ink); }
+.term-body .out { color: var(--muted); }
+.caret {
+  display: inline-block;
+  width: 14px;
+  height: 30px;
+  background: var(--amber);
+  vertical-align: -4px;
+  margin-left: 6px;
+}
+
+/* diff */
+.diff {
+  font-family: var(--mono);
+  font-size: 24px;
+  line-height: 1.6;
+  background: #0b0f15;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px 28px;
+}
+.diff .ln { display: block; white-space: pre; }
+.diff .add { color: var(--green); background: rgba(103, 217, 154, 0.08); }
+.diff .del { color: var(--red); background: rgba(255, 122, 122, 0.08); }
+.diff .ctx { color: var(--muted); }
+
+/* chips */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 20px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--panel);
+}
+.chip.amber { border-color: rgba(245, 182, 63, 0.5); color: var(--amber); }
+.chip.blue { border-color: rgba(127, 178, 255, 0.5); color: var(--blue); }
+.chip.green { border-color: rgba(103, 217, 154, 0.5); color: var(--green); }
+
+/* rails / grids */
+.row { display: flex; gap: 18px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 18px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+/* glossary card that flies in */
+.gcard {
+  position: absolute;
+  width: 360px;
+  background: var(--panel);
+  border: 1px solid rgba(245, 182, 63, 0.45);
+  border-radius: 14px;
+  padding: 16px 20px;
+  z-index: 30;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+.gcard .t {
+  font-family: var(--mono);
+  font-size: 17px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.gcard .d { font-size: 19px; line-height: 1.35; color: var(--muted); margin-top: 4px; }
+
+/* captions */
+.cap-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 88px;
+  display: flex;
+  justify-content: center;
+  z-index: 80;
+}
+.cap {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 46px;
+  line-height: 1.25;
+  color: #ffffff;
+  text-align: center;
+  max-width: 1500px;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
+  padding: 0 40px;
+}
+
+/* per-term glossary counter, top right */
+.counters {
+  position: absolute;
+  top: 56px;
+  right: 80px;
+  width: 380px;
+  text-align: right;
+  font-family: var(--mono);
+  font-size: 17px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  z-index: 41;
+}
+#root .counters .clip {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: auto;
+  bottom: auto;
+  width: 100%;
+  display: block;
+  text-align: right;
+  white-space: nowrap;
+  justify-content: initial;
+}
+
+</style>
+<style>
+
+</style>
+<div id="root" data-composition-id="ch01" data-width="1920" data-height="1080">
+    <div class="wall" id="c01-wall" style="opacity:0.12" data-layout-ignore><div class="w"><b>LLM</b></div><div class="w"><b>Token</b></div><div class="w"><b>Training</b></div><div class="w"><b>Inferenz</b></div><div class="w"><b>Parameter</b></div><div class="w"><b>Kontextfenster</b></div><div class="w"><b>Embedding</b></div><div class="w"><b>Prompt</b></div><div class="w"><b>System-Prompt</b></div><div class="w"><b>Temperatur</b></div><div class="w"><b>Halluzination</b></div><div class="w"><b>Stichtag</b></div><div class="w"><b>Tool Use</b></div><div class="w"><b>Function Calling</b></div><div class="w"><b>Agentenschleife</b></div><div class="w"><b>Workflow</b></div><div class="w"><b>MCP</b></div><div class="w"><b>Structured Output</b></div><div class="w"><b>RAG</b></div><div class="w"><b>Reasoning</b></div><div class="w"><b>Guardrails</b></div><div class="w"><b>Human in the Loop</b></div><div class="w"><b>Repo-Kontext</b></div><div class="w"><b>AGENTS.md</b></div><div class="w"><b>Plan-Modus</b></div><div class="w"><b>Sandbox</b></div><div class="w"><b>Permissions</b></div><div class="w"><b>Diff</b></div><div class="w"><b>Subagents</b></div><div class="w"><b>Hooks &amp; Skills</b></div><div class="w"><b>Pull Request</b></div></div>
+  <div class="chrome" data-layout-ignore><div>01 / Einstieg</div><div class="right">Glossar 00 / 31</div></div>
+  <div class="progress" id="progress"></div>
+  <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
+
+  <div class="stage">
+    <div class="clip" data-start="0" data-duration="8.20" data-track-index="1" id="c01-term">
+      <div class="term-win" id="c01-term-in" style="width:1180px">
+        <div class="term-bar" data-layout-ignore><i></i><i></i><i></i><span>~/projects/shop — zsh</span></div>
+        <div class="term-body" style="font-size:31px;min-height:150px">
+          <div><span class="prompt">➜</span> <span class="cmd" id="c01-typed"><span class="ch">F</span><span class="ch">i</span><span class="ch">x</span><span class="ch">e</span><span class="ch"> </span><span class="ch">d</span><span class="ch">e</span><span class="ch">n</span><span class="ch"> </span><span class="ch">L</span><span class="ch">o</span><span class="ch">g</span><span class="ch">i</span><span class="ch">n</span><span class="ch">-</span><span class="ch">B</span><span class="ch">u</span><span class="ch">g</span><span class="ch">:</span><span class="ch"> </span><span class="ch">B</span><span class="ch">u</span><span class="ch">t</span><span class="ch">t</span><span class="ch">o</span><span class="ch">n</span><span class="ch"> </span><span class="ch">r</span><span class="ch">e</span><span class="ch">a</span><span class="ch">g</span><span class="ch">i</span><span class="ch">e</span><span class="ch">r</span><span class="ch">t</span><span class="ch"> </span><span class="ch">n</span><span class="ch">i</span><span class="ch">c</span><span class="ch">h</span><span class="ch">t</span><span class="ch">.</span><span class="ch"> </span><span class="ch">S</span><span class="ch">c</span><span class="ch">h</span><span class="ch">r</span><span class="ch">e</span><span class="ch">i</span><span class="ch">b</span><span class="ch"> </span><span class="ch">e</span><span class="ch">i</span><span class="ch">n</span><span class="ch">e</span><span class="ch">n</span><span class="ch"> </span><span class="ch">T</span><span class="ch">e</span><span class="ch">s</span><span class="ch">t</span><span class="ch">.</span></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="8.25" data-duration="6.55" data-track-index="2" id="c01-result">
+      <div class="col" id="c01-result-in" style="gap:14px;max-width:1060px">
+        <div class="term" style="color:var(--green)">Ergebnis nach 9 Minuten</div>
+        <div class="card tight" id="c01-r1" style="display:flex;gap:20px;align-items:center;font-size:32px"><span class="green mono">✓</span> Bug behoben <span class="mono dim" style="font-size:24px">login.ts:42</span></div>
+        <div class="card tight" id="c01-r2" style="display:flex;gap:20px;align-items:center;font-size:32px"><span class="green mono">✓</span> Test grün <span class="mono dim" style="font-size:24px">3 passed</span></div>
+        <div class="card tight" id="c01-r3" style="display:flex;gap:20px;align-items:center;font-size:32px"><span class="accent mono">→</span> Pull Request #128 offen</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="14.80" data-duration="3.15" data-track-index="3" id="c01-zauber">
+      <div id="c01-zauber-in">
+        <div class="statement md" id="c01-z1">Das ist kein <span class="dim">Zauber.</span></div>
+        <div class="statement md accent" id="c01-z2" style="margin-top:18px">Das ist ein Coding Agent.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="17.95" data-duration="7.90" data-track-index="4" id="c01-title">
+      <div id="c01-title-in">
+        <div class="term" style="margin-bottom:26px">Das Glossar</div>
+        <div class="statement" style="font-size:122px">Was ist ein<br><span class="accent">Coding Agent?</span></div>
+        <div class="def dim" style="margin-top:34px">31 Begriffe — vom Token bis zum Pull Request.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="25.85" data-duration="6.00" data-track-index="5" id="c01-begriffe">
+      <div id="c01-begriffe-in">
+        <div class="statement sm" style="max-width:1200px">Die Begriffe aus deinem<br>nächsten <span class="accent">Meeting.</span></div>
+        <div class="row" style="margin-top:40px;flex-wrap:wrap;gap:12px;max-width:1200px">
+          <span class="chip">Token</span><span class="chip">Inferenz</span><span class="chip">Kontextfenster</span>
+          <span class="chip">Halluzination</span><span class="chip">Tool Use</span><span class="chip">MCP</span>
+          <span class="chip">Diff</span><span class="chip">Sandbox</span><span class="chip">Subagent</span>
+          <span class="chip">Pull Request</span>
+        </div>
+        <div class="def dim" style="margin-top:36px;font-size:30px">Erklärt in 13 Minuten, mit einem echten Beispiel.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="31.85" data-duration="4.15" data-track-index="6" id="c01-ende">
+      <div id="c01-ende-in">
+        <div class="statement md">Jeder Begriff.<br><span class="accent">Erklärt.</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#progress", {scaleX:0.000000}, {scaleX:0.046031, duration:36.45, ease:"none"}, 0);
+  tl.fromTo("#c01-term-in", {y:26}, {y:0,duration:0.55,ease:"power3.out"}, 0.10);
+  tl.fromTo("#c01-typed .ch", {opacity:0}, {opacity:1,duration:0.001,stagger:0.019,ease:"none"}, 3.35);
+  tl.to("#c01-term-in", {opacity:0,duration:0.3,ease:"power2.in"}, 7.95);
+  tl.fromTo("#c01-result-in", {opacity:0,y:26}, {opacity:1,y:0,duration:0.5,ease:"power3.out"}, 8.35);
+  tl.fromTo("#c01-r1", {opacity:0,x:-18}, {opacity:1,x:0,duration:0.35}, 8.40);
+  tl.fromTo("#c01-r2", {opacity:0,x:-18}, {opacity:1,x:0,duration:0.35}, 9.90);
+  tl.fromTo("#c01-r3", {opacity:0,x:-18}, {opacity:1,x:0,duration:0.35}, 11.40);
+  tl.to("#c01-result-in", {opacity:0,duration:0.3,ease:"power2.in"}, 14.45);
+  tl.fromTo("#c01-z1", {opacity:0,y:30}, {opacity:1,y:0,duration:0.55,ease:"power3.out"}, 14.95);
+  tl.fromTo("#c01-z2", {opacity:0,y:30}, {opacity:1,y:0,duration:0.55,ease:"power3.out"}, 16.15);
+  tl.to("#c01-zauber-in", {opacity:0,duration:0.25,ease:"power2.in"}, 17.65);
+  tl.fromTo("#c01-title-in > div", {opacity:0,y:34}, {opacity:1,y:0,duration:0.6,stagger:0.45,ease:"power3.out"}, 18.10);
+  tl.to("#c01-title-in", {opacity:0,duration:0.3,ease:"power2.in"}, 25.50);
+  tl.fromTo("#c01-begriffe-in", {opacity:0,y:26}, {opacity:1,y:0,duration:0.5,ease:"power3.out"}, 26.00);
+  tl.fromTo("#c01-begriffe .chip", {opacity:0,y:14}, {opacity:1,y:0,duration:0.25,stagger:0.05}, 26.30);
+  tl.to("#c01-begriffe-in", {opacity:0,duration:0.3,ease:"power2.in"}, 31.55);
+  tl.fromTo("#c01-ende-in", {opacity:0,y:30}, {opacity:1,y:0,duration:0.6,ease:"power3.out"}, 32.05);
+  tl.to("#c01-wall", {opacity:0.05,duration:1.2,ease:"power1.out"}, 0.5);
+  window.__timelines["ch01"] = tl;
+</script>
+</template>

@@ -1,0 +1,20 @@
+# generated media (regenerate with tools/tts.py; the finished film is a release asset)
+assets/audio/*.wav
+assets/audio/raw/
+site/assets/audio/
+site/renders/
+
+# render output and intermediate work dirs
+renders/
+
+# tooling caches
+.hyperframes/
+node_modules/
+.env
+
+# build artifacts / duplicates
+site/
+tools/__pycache__/
+*.pyc
+assets/audio/transcript.json
+.DS_Store

@@ -1,0 +1,568 @@
+<template>
+<style>
+/* Shared design system for all scenes. Tokens + components. */
+:root {
+  --ground: #07090d;
+  --panel: #10141b;
+  --panel-2: #151a23;
+  --line: #232a36;
+  --ink: #f1f3f7;
+  --muted: #8b94a7;
+  --amber: #f5b63f;
+  --blue: #7fb2ff;
+  --green: #67d99a;
+  --red: #ff7a7a;
+  --mono: "JetBrains Mono", monospace;
+  --sans: "Inter", sans-serif;
+}
+
+#root {
+  position: absolute;
+  inset: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--sans);
+  overflow: hidden;
+}
+
+/* faint dot grid + vignette */
+#root::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.045) 1px, transparent 0);
+  background-size: 48px 48px;
+  pointer-events: none;
+}
+#root::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 45%, transparent 40%, rgba(0, 0, 0, 0.55) 100%);
+  pointer-events: none;
+}
+
+/* chrome */
+.chrome {
+  position: absolute;
+  top: 56px;
+  left: 80px;
+  right: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--mono);
+  font-size: 17px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  z-index: 40;
+}
+.chrome .k { color: var(--amber); }
+.chrome .right { text-align: right; }
+
+.foot {
+  position: absolute;
+  left: 80px;
+  bottom: 40px;
+  font-family: var(--mono);
+  font-size: 15px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  opacity: 0.55;
+  z-index: 40;
+}
+
+.progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 4px;
+  width: 100%;
+  background: var(--amber);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 50;
+}
+
+/* content area */
+.stage {
+  position: absolute;
+  left: 80px;
+  right: 80px;
+  top: 150px;
+  bottom: 150px;
+  z-index: 10;
+}
+
+/* every beat fills the stage box and centres its content */
+#root .clip {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#root .clip > * { max-width: 100%; }
+
+/* type */
+.statement {
+  font-size: 104px;
+  font-weight: 900;
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+  max-width: 1560px;
+}
+.statement.md { font-size: 82px; }
+.statement.sm { font-size: 64px; }
+.accent { color: var(--amber); }
+.blue { color: var(--blue); }
+.green { color: var(--green); }
+.red { color: var(--red); }
+.dim { color: var(--muted); }
+
+.term {
+  font-family: var(--mono);
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.def {
+  font-size: 36px;
+  line-height: 1.45;
+  max-width: 1280px;
+  color: var(--ink);
+}
+.def .muted { color: var(--muted); }
+
+.mono { font-family: var(--mono); }
+
+/* cards */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 30px 34px;
+}
+.card.tight { padding: 18px 22px; }
+.card .h {
+  font-family: var(--mono);
+  font-size: 16px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* glossary wall (background texture) */
+.wall {
+  position: absolute;
+  inset: 0;
+  padding: 130px 80px 140px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  align-content: start;
+  opacity: 0.14;
+  z-index: 1;
+}
+.wall .w {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-family: var(--mono);
+  font-size: 15px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+}
+.wall .w b { color: var(--ink); font-weight: 400; }
+
+/* chapter card */
+.chapter-card {
+  position: absolute;
+  inset: 0;
+  background: var(--ground);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 160px;
+}
+.chapter-card .num {
+  font-family: var(--mono);
+  font-size: 22px;
+  letter-spacing: 0.2em;
+  color: var(--amber);
+  margin-bottom: 20px;
+}
+.chapter-card .title {
+  font-size: 96px;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+.chapter-card .rule {
+  height: 3px;
+  width: 120px;
+  background: var(--amber);
+  margin-top: 34px;
+  transform-origin: 0 50%;
+}
+
+/* terminal */
+.term-win {
+  background: #0b0f15;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+}
+.term-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  background: #0e1218;
+}
+.term-bar i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--line);
+  display: block;
+}
+.term-bar span {
+  margin-left: 12px;
+  font-family: var(--mono);
+  font-size: 15px;
+  color: var(--muted);
+}
+.term-body {
+  padding: 30px 34px;
+  font-family: var(--mono);
+  font-size: 27px;
+  line-height: 1.65;
+  min-height: 200px;
+}
+.term-body .prompt { color: var(--green); }
+.term-body .cmd { color: var(--ink); }
+.term-body .out { color: var(--muted); }
+.caret {
+  display: inline-block;
+  width: 14px;
+  height: 30px;
+  background: var(--amber);
+  vertical-align: -4px;
+  margin-left: 6px;
+}
+
+/* diff */
+.diff {
+  font-family: var(--mono);
+  font-size: 24px;
+  line-height: 1.6;
+  background: #0b0f15;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px 28px;
+}
+.diff .ln { display: block; white-space: pre; }
+.diff .add { color: var(--green); background: rgba(103, 217, 154, 0.08); }
+.diff .del { color: var(--red); background: rgba(255, 122, 122, 0.08); }
+.diff .ctx { color: var(--muted); }
+
+/* chips */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 20px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--panel);
+}
+.chip.amber { border-color: rgba(245, 182, 63, 0.5); color: var(--amber); }
+.chip.blue { border-color: rgba(127, 178, 255, 0.5); color: var(--blue); }
+.chip.green { border-color: rgba(103, 217, 154, 0.5); color: var(--green); }
+
+/* rails / grids */
+.row { display: flex; gap: 18px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 18px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+/* glossary card that flies in */
+.gcard {
+  position: absolute;
+  width: 360px;
+  background: var(--panel);
+  border: 1px solid rgba(245, 182, 63, 0.45);
+  border-radius: 14px;
+  padding: 16px 20px;
+  z-index: 30;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+.gcard .t {
+  font-family: var(--mono);
+  font-size: 17px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.gcard .d { font-size: 19px; line-height: 1.35; color: var(--muted); margin-top: 4px; }
+
+/* captions */
+.cap-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 88px;
+  display: flex;
+  justify-content: center;
+  z-index: 80;
+}
+.cap {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 46px;
+  line-height: 1.25;
+  color: #ffffff;
+  text-align: center;
+  max-width: 1500px;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
+  padding: 0 40px;
+}
+
+/* per-term glossary counter, top right */
+.counters {
+  position: absolute;
+  top: 56px;
+  right: 80px;
+  width: 380px;
+  text-align: right;
+  font-family: var(--mono);
+  font-size: 17px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  z-index: 41;
+}
+#root .counters .clip {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: auto;
+  bottom: auto;
+  width: 100%;
+  display: block;
+  text-align: right;
+  white-space: nowrap;
+  justify-content: initial;
+}
+
+</style>
+<style>
+
+.places { display:grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.place { border:1px solid var(--line); border-radius:18px; padding:26px 28px; background:var(--panel); }
+.place .ic { font-family:var(--mono); font-size:20px; color:var(--amber); letter-spacing:.1em; }
+.place h3 { font-size:34px; margin:12px 0 10px; font-weight:800; letter-spacing:-.02em; }
+.place .ex { font-family:var(--mono); font-size:20px; line-height:1.7; color:var(--muted); }
+.prod { grid-template-columns: repeat(3, 1fr); display:grid; gap:18px; }
+.prod .p { border:1px solid var(--line); border-radius:14px; background:var(--panel); padding:18px 20px; }
+.prod .p b { display:block; font-size:26px; font-weight:700; margin-bottom:6px; }
+.prod .p span { font-family:var(--mono); font-size:18px; color:var(--muted); }
+.cmd { font-family:var(--mono); font-size:22px; background:#0b0f15; border:1px solid var(--line); border-radius:12px; padding:18px 22px; }
+.cmd .p { color:var(--green); }
+
+</style>
+<div id="root" data-composition-id="ch05" data-width="1920" data-height="1080">
+    <div class="wall" style="opacity:0.08" data-layout-ignore><div class="w"><b>LLM</b></div><div class="w"><b>Token</b></div><div class="w"><b>Training</b></div><div class="w"><b>Inferenz</b></div><div class="w"><b>Parameter</b></div><div class="w"><b>Kontextfenster</b></div><div class="w"><b>Embedding</b></div><div class="w"><b>Prompt</b></div><div class="w"><b>System-Prompt</b></div><div class="w"><b>Temperatur</b></div><div class="w"><b>Halluzination</b></div><div class="w"><b>Stichtag</b></div><div class="w"><b>Tool Use</b></div><div class="w"><b>Function Calling</b></div><div class="w"><b>Agentenschleife</b></div><div class="w"><b>Workflow</b></div><div class="w"><b>MCP</b></div><div class="w"><b>Structured Output</b></div><div class="w"><b>RAG</b></div><div class="w"><b>Reasoning</b></div><div class="w"><b>Guardrails</b></div><div class="w"><b>Human in the Loop</b></div><div class="w"><b>Repo-Kontext</b></div><div class="w"><b>AGENTS.md</b></div><div class="w"><b>Plan-Modus</b></div><div class="w"><b>Sandbox</b></div><div class="w"><b>Permissions</b></div><div class="w"><b>Diff</b></div><div class="w"><b>Subagents</b></div><div class="w"><b>Hooks &amp; Skills</b></div><div class="w"><b>Pull Request</b></div></div>
+  <div class="chrome" data-layout-ignore><div>05 / Landschaft</div><div class="right"></div></div>
+  <div class="progress" id="progress"></div>
+  <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
+  <div class="chapter-card" id="cc" data-layout-allow-occlusion>
+    <div class="num">05 — Landschaft</div>
+    <div class="title">Der Markt.<br><span class="accent">Stand Dezember 2026.</span></div>
+    <div class="rule"></div>
+  </div>
+
+  <div class="stage">
+    <div class="clip" data-start="3.20" data-duration="7.93" data-track-index="0" id="b0">
+      <div id="b0-in">
+        <div class="term">Stand Dezember 2026</div>
+        <div class="statement md" style="margin-top:16px">Der <span class="accent">Markt.</span></div>
+        <div class="def dim" style="font-size:28px;margin-top:20px">Eine Momentaufnahme — die Szene bewegt sich monatlich.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="11.08" data-duration="6.70" data-track-index="1" id="b1">
+      <div id="b1-in">
+        <div class="term">Wo läuft der Agent?</div>
+        <div class="places" style="margin-top:24px">
+          <div class="place"><div class="ic">01 / TERMINAL</div><h3>Im Terminal</h3><div class="ex">Claude Code · Codex<br>OpenCode · Aider · Gemini CLI</div></div>
+          <div class="place"><div class="ic">02 / EDITOR</div><h3>In der IDE</h3><div class="ex">Copilot · Cursor<br>Windsurf · Cline</div></div>
+          <div class="place"><div class="ic">03 / CLOUD</div><h3>In der Cloud</h3><div class="ex">Devin · Copilot Cloud<br>Codex Cloud · Jules</div></div>
+        </div>
+        <div class="def dim" style="margin-top:26px;font-size:26px">Derselbe Agent, drei Arbeitsplätze — und sehr unterschiedliche Workflows.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="17.73" data-duration="12.11" data-track-index="2" id="b2">
+      <div id="b2-in" class="grid2" style="align-items:center">
+        <div>
+          <div class="term">Terminal · Claude Code</div>
+          <div class="statement sm" style="font-size:48px;margin-top:12px">Der bekannteste<br>Terminal-Agent.</div>
+          <div class="row" style="margin-top:26px;gap:10px;flex-wrap:wrap">
+            <span class="chip">CLAUDE.md</span><span class="chip">Subagents</span><span class="chip">Hooks</span><span class="chip">MCP</span>
+          </div>
+        </div>
+        <div class="cmd"><span class="p">$</span> claude "fix login bug, run tests"<br><span style="color:var(--muted)">→ liest CLAUDE.md, plant, editiert, testet</span></div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="29.79" data-duration="10.91" data-track-index="3" id="b3">
+      <div id="b3-in" class="grid2" style="align-items:center">
+        <div>
+          <div class="term">Terminal · OpenAI Codex</div>
+          <div class="statement sm" style="font-size:48px;margin-top:12px">Der direkte<br>Konkurrent.</div>
+          <div class="row" style="margin-top:26px;gap:10px;flex-wrap:wrap">
+            <span class="chip blue">AGENTS.md</span><span class="chip blue">Sandbox</span><span class="chip blue">Cloud</span>
+          </div>
+        </div>
+        <div class="cmd"><span class="p">$</span> codex exec "add a test for login"<br><span style="color:var(--muted)">→ Netz standardmäßig aus</span></div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="40.65" data-duration="16.91" data-track-index="4" id="b4">
+      <div id="b4-in">
+        <div class="term">Open Source &amp; flexibel</div>
+        <div class="prod" style="margin-top:24px">
+          <div class="p"><b>OpenCode</b><span>MIT · 70+ Anbieter<br>Terminal, Desktop, Web</span></div>
+          <div class="p"><b>Aider</b><span>git-zentriert<br>schlank &amp; direkt</span></div>
+          <div class="p"><b>Gemini CLI</b><span>Googles Modelle<br>im Terminal</span></div>
+        </div>
+        <div class="def dim" style="margin-top:24px;font-size:26px">Volle Kontrolle über Modell, Kosten und Daten.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="57.51" data-duration="18.33" data-track-index="5" id="b5">
+      <div id="b5-in" class="grid2" style="align-items:center">
+        <div>
+          <div class="term">IDE · GitHub Copilot</div>
+          <div class="statement sm" style="font-size:46px;margin-top:12px">Von Autocomplete<br>zum Coding Agent.</div>
+          <div class="def dim" style="font-size:24px;margin-top:18px">VS Code · JetBrains · Visual Studio · Xcode</div>
+        </div>
+        <div class="col" style="gap:12px">
+          <div class="card tight" style="font-size:26px">Agent Mode im Editor</div>
+          <div class="card tight" style="font-size:26px">Coding Agent auf GitHub: Issue → PR</div>
+          <div class="card tight" style="font-size:26px">Agent HQ: Claude &amp; Codex in Copilot</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="75.79" data-duration="13.99" data-track-index="6" id="b6">
+      <div id="b6-in">
+        <div class="term">IDE · Cursor &amp; Co.</div>
+        <div class="prod" style="margin-top:24px">
+          <div class="p"><b>Cursor</b><span>eigener Editor · Repo-Index<br>viele Modelle</span></div>
+          <div class="p"><b>Windsurf</b><span>Editor mit Agent-Fokus</span></div>
+          <div class="p"><b>Cline</b><span>Open Source · VS Code</span></div>
+        </div>
+        <div class="def" style="margin-top:26px;font-size:30px">Für alle, die jeden Edit <span class="accent">sehen und freigeben</span> wollen.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="89.73" data-duration="26.56" data-track-index="7" id="b7">
+      <div id="b7-in">
+        <div class="term">Cloud · Background Agents</div>
+        <div class="statement sm" style="font-size:46px;margin-top:10px">Aufgabe abgeben.<br>Feierabend. <span class="accent">PR am Morgen.</span></div>
+        <div class="prod" style="margin-top:28px;grid-template-columns:repeat(6,1fr)">
+          <div class="p"><b>Devin</b><span>Pionier</span></div>
+          <div class="p"><b>Copilot Cloud</b><span>GitHub nativ</span></div>
+          <div class="p"><b>Codex Cloud</b><span>parallele Tasks</span></div>
+          <div class="p"><b>Jules</b><span>Google</span></div>
+          <div class="p"><b>Amp</b><span>neue Generation</span></div>
+          <div class="p"><b>Kiro</b><span>Spec-driven</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="116.24" data-duration="13.67" data-track-index="8" id="b8">
+      <div id="b8-in">
+        <div class="term">Agent und Modell</div>
+        <div class="statement sm" style="font-size:50px;margin-top:10px">Der Agent ist die <span class="accent">Hülle.</span><br>Das Modell ist der <span class="accent">Motor.</span></div>
+        <div class="row" style="margin-top:32px;gap:12px">
+          <span class="chip">Claude</span><span class="chip">GPT</span><span class="chip">Gemini</span><span class="chip">Grok</span><span class="chip">offene Modelle</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="129.86" data-duration="21.50" data-track-index="9" id="b9">
+      <div id="b9-in">
+        <div class="term">Für Firmen</div>
+        <div class="places" style="margin-top:22px">
+          <div class="place"><h3>Daten</h3><div class="ex">Wo läuft der Agent?<br>Zero Data Retention?</div></div>
+          <div class="place"><h3>Modelle</h3><div class="ex">Welche sind erlaubt?<br>Welche Anbieter?</div></div>
+          <div class="place"><h3>Kosten</h3><div class="ex">Abo: planbar<br>API: pro Token</div></div>
+        </div>
+        <div class="def dim" style="margin-top:24px;font-size:24px">Erst die Regeln, dann der Agent.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="151.31" data-duration="8.77" data-track-index="10" id="b10">
+      <div id="b10-in" class="row" style="gap:28px;align-items:center">
+        <span class="chip amber" style="font-size:26px">Agent HQ</span>
+        <div class="def" style="font-size:30px">Fremde Agenten direkt in GitHub —<br><span class="dim">Claude und Codex als Kollegen im Repo.</span></div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="160.03" data-duration="17.01" data-track-index="11" id="b11">
+      <div id="b11-in">
+        <div class="statement md">Es gibt nicht den<br><span class="accent">besten Agenten.</span></div>
+        <div class="def dim" style="margin-top:26px;font-size:30px">Es gibt den, der zu deinem Arbeitsplatz passt.<br>Und oft sind es zwei.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#progress", {scaleX:0.602973}, {scaleX:0.826548, duration:177.04, ease:"none"}, 0);
+  tl.fromTo("#cc", {opacity:1}, {opacity:0,duration:0.5,ease:"power2.in"}, 2.50);
+  tl.set("#cc", {visibility:"hidden"}, 3.00);
+  tl.fromTo("#cc .rule", {scaleX:0}, {scaleX:1,duration:0.7,ease:"power3.out"}, 0.35);
+  tl.fromTo("#b0-in", {opacity:0,y:22}, {opacity:1,y:0,duration:0.45}, 3.25);
+  tl.to("#b0-in", {opacity:0,duration:0.3}, 10.78);
+  tl.fromTo("#b1-in .place", {opacity:0,y:22}, {opacity:1,y:0,duration:0.4,stagger:0.35}, 11.13);
+  tl.to("#b1-in", {opacity:0,duration:0.3}, 17.43);
+  tl.fromTo("#b2-in > *", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45,stagger:0.35}, 17.78);
+  tl.to("#b2-in", {opacity:0,duration:0.3}, 29.49);
+  tl.fromTo("#b3-in > *", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45,stagger:0.35}, 29.84);
+  tl.to("#b3-in", {opacity:0,duration:0.3}, 40.35);
+  tl.fromTo("#b4-in .p", {opacity:0,y:18}, {opacity:1,y:0,duration:0.35,stagger:0.3}, 40.70);
+  tl.to("#b4-in", {opacity:0,duration:0.3}, 57.21);
+  tl.fromTo("#b5-in > *", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45,stagger:0.35}, 57.56);
+  tl.to("#b5-in", {opacity:0,duration:0.3}, 75.49);
+  tl.fromTo("#b6-in .p", {opacity:0,y:18}, {opacity:1,y:0,duration:0.35,stagger:0.3}, 75.84);
+  tl.to("#b6-in", {opacity:0,duration:0.3}, 89.43);
+  tl.fromTo("#b7-in > *", {opacity:0,y:18}, {opacity:1,y:0,duration:0.4,stagger:0.3}, 89.78);
+  tl.fromTo("#b7-in .p", {opacity:0}, {opacity:1,duration:0.3,stagger:0.2}, 92.66);
+  tl.to("#b7-in", {opacity:0,duration:0.3}, 115.94);
+  tl.fromTo("#b8-in > *", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45,stagger:0.35}, 116.29);
+  tl.to("#b8-in", {opacity:0,duration:0.3}, 129.56);
+  tl.fromTo("#b9-in .place", {opacity:0,y:16}, {opacity:1,y:0,duration:0.35,stagger:0.35}, 129.91);
+  tl.to("#b9-in", {opacity:0,duration:0.3}, 151.01);
+  tl.fromTo("#b10-in", {opacity:0,x:20}, {opacity:1,x:0,duration:0.4}, 151.36);
+  tl.to("#b10-in", {opacity:0,duration:0.3}, 159.73);
+  tl.fromTo("#b11-in", {opacity:0,y:26}, {opacity:1,y:0,duration:0.5}, 160.08);
+  window.__timelines["ch05"] = tl;
+</script>
+</template>

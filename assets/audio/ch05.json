@@ -1,0 +1,2294 @@
+[
+  {
+    "text": "Und",
+    "start": 0.25,
+    "end": 0.27,
+    "id": "w0"
+  },
+  {
+    "text": "jetzt",
+    "start": 0.27,
+    "end": 0.7,
+    "id": "w1"
+  },
+  {
+    "text": "der",
+    "start": 0.82,
+    "end": 0.99,
+    "id": "w2"
+  },
+  {
+    "text": "Markt!",
+    "start": 0.99,
+    "end": 1.74,
+    "id": "w3"
+  },
+  {
+    "text": "Stand",
+    "start": 1.74,
+    "end": 2.19,
+    "id": "w4"
+  },
+  {
+    "text": "Dezember",
+    "start": 2.19,
+    "end": 2.9,
+    "id": "w5"
+  },
+  {
+    "text": "2026.",
+    "start": 2.91,
+    "end": 4.18,
+    "id": "w6"
+  },
+  {
+    "text": "Die",
+    "start": 4.18,
+    "end": 4.38,
+    "id": "w7"
+  },
+  {
+    "text": "Landschaft",
+    "start": 4.38,
+    "end": 4.94,
+    "id": "w8"
+  },
+  {
+    "text": "ändert",
+    "start": 5.05,
+    "end": 5.36,
+    "id": "w9"
+  },
+  {
+    "text": "sich",
+    "start": 5.36,
+    "end": 5.45,
+    "id": "w10"
+  },
+  {
+    "text": "schnell,",
+    "start": 5.49,
+    "end": 5.84,
+    "id": "w11"
+  },
+  {
+    "text": "also",
+    "start": 5.84,
+    "end": 6.36,
+    "id": "w12"
+  },
+  {
+    "text": "nimm",
+    "start": 6.44,
+    "end": 6.66,
+    "id": "w13"
+  },
+  {
+    "text": "das",
+    "start": 6.69,
+    "end": 6.83,
+    "id": "w14"
+  },
+  {
+    "text": "als",
+    "start": 6.83,
+    "end": 6.99,
+    "id": "w15"
+  },
+  {
+    "text": "Momentaufnahme.",
+    "start": 7.06,
+    "end": 7.8,
+    "id": "w16"
+  },
+  {
+    "text": "Man",
+    "start": 8.13,
+    "end": 8.24,
+    "id": "w17"
+  },
+  {
+    "text": "kann",
+    "start": 8.24,
+    "end": 8.54,
+    "id": "w18"
+  },
+  {
+    "text": "Coding",
+    "start": 8.61,
+    "end": 8.99,
+    "id": "w19"
+  },
+  {
+    "text": "Agents",
+    "start": 9.06,
+    "end": 9.54,
+    "id": "w20"
+  },
+  {
+    "text": "nach",
+    "start": 9.54,
+    "end": 9.87,
+    "id": "w21"
+  },
+  {
+    "text": "ihrem",
+    "start": 9.87,
+    "end": 10.27,
+    "id": "w22"
+  },
+  {
+    "text": "Arbeitsplatz",
+    "start": 10.27,
+    "end": 11.3,
+    "id": "w23"
+  },
+  {
+    "text": "sortieren.",
+    "start": 11.3,
+    "end": 12,
+    "id": "w24"
+  },
+  {
+    "text": "Da",
+    "start": 12,
+    "end": 12.25,
+    "id": "w25"
+  },
+  {
+    "text": "sind",
+    "start": 12.25,
+    "end": 12.48,
+    "id": "w26"
+  },
+  {
+    "text": "zuerst",
+    "start": 12.48,
+    "end": 12.96,
+    "id": "w27"
+  },
+  {
+    "text": "die",
+    "start": 12.96,
+    "end": 13.08,
+    "id": "w28"
+  },
+  {
+    "text": "Terminal-Agenten.",
+    "start": 13.2,
+    "end": 14.78,
+    "id": "w29"
+  },
+  {
+    "text": "Claude",
+    "start": 14.78,
+    "end": 15.2,
+    "id": "w30"
+  },
+  {
+    "text": "Code",
+    "start": 15.2,
+    "end": 15.48,
+    "id": "w31"
+  },
+  {
+    "text": "von",
+    "start": 15.48,
+    "end": 15.68,
+    "id": "w32"
+  },
+  {
+    "text": "Anthropic",
+    "start": 15.68,
+    "end": 16.32,
+    "id": "w33"
+  },
+  {
+    "text": "ist",
+    "start": 16.38,
+    "end": 16.53,
+    "id": "w34"
+  },
+  {
+    "text": "der",
+    "start": 16.53,
+    "end": 16.74,
+    "id": "w35"
+  },
+  {
+    "text": "bekannteste.",
+    "start": 16.74,
+    "end": 17.76,
+    "id": "w36"
+  },
+  {
+    "text": "Er",
+    "start": 17.76,
+    "end": 17.8,
+    "id": "w37"
+  },
+  {
+    "text": "läuft",
+    "start": 18.05,
+    "end": 18.19,
+    "id": "w38"
+  },
+  {
+    "text": "im",
+    "start": 18.19,
+    "end": 18.34,
+    "id": "w39"
+  },
+  {
+    "text": "Terminal,",
+    "start": 18.34,
+    "end": 19.13,
+    "id": "w40"
+  },
+  {
+    "text": "in",
+    "start": 19.13,
+    "end": 19.16,
+    "id": "w41"
+  },
+  {
+    "text": "der",
+    "start": 19.48,
+    "end": 19.53,
+    "id": "w42"
+  },
+  {
+    "text": "IDE,",
+    "start": 19.53,
+    "end": 19.9,
+    "id": "w43"
+  },
+  {
+    "text": "im",
+    "start": 19.97,
+    "end": 20.08,
+    "id": "w44"
+  },
+  {
+    "text": "Browser",
+    "start": 20.08,
+    "end": 20.63,
+    "id": "w45"
+  },
+  {
+    "text": "und",
+    "start": 20.63,
+    "end": 20.87,
+    "id": "w46"
+  },
+  {
+    "text": "auf",
+    "start": 20.87,
+    "end": 21.11,
+    "id": "w47"
+  },
+  {
+    "text": "dem",
+    "start": 21.11,
+    "end": 21.35,
+    "id": "w48"
+  },
+  {
+    "text": "Handy,",
+    "start": 21.35,
+    "end": 21.89,
+    "id": "w49"
+  },
+  {
+    "text": "liest",
+    "start": 21.96,
+    "end": 22.28,
+    "id": "w50"
+  },
+  {
+    "text": "die",
+    "start": 22.28,
+    "end": 22.52,
+    "id": "w51"
+  },
+  {
+    "text": "Claude",
+    "start": 22.52,
+    "end": 22.99,
+    "id": "w52"
+  },
+  {
+    "text": "Datei",
+    "start": 22.99,
+    "end": 23.48,
+    "id": "w53"
+  },
+  {
+    "text": "und",
+    "start": 23.73,
+    "end": 23.75,
+    "id": "w54"
+  },
+  {
+    "text": "bringt",
+    "start": 23.75,
+    "end": 24.18,
+    "id": "w55"
+  },
+  {
+    "text": "Subagents,",
+    "start": 24.3,
+    "end": 25.3,
+    "id": "w56"
+  },
+  {
+    "text": "Hooks",
+    "start": 25.3,
+    "end": 25.76,
+    "id": "w57"
+  },
+  {
+    "text": "und",
+    "start": 25.76,
+    "end": 26.03,
+    "id": "w58"
+  },
+  {
+    "text": "MCP",
+    "start": 26.03,
+    "end": 26.3,
+    "id": "w59"
+  },
+  {
+    "text": "mit.",
+    "start": 26.3,
+    "end": 26.84,
+    "id": "w60"
+  },
+  {
+    "text": "OpenAI",
+    "start": 26.84,
+    "end": 27.38,
+    "id": "w61"
+  },
+  {
+    "text": "Codex",
+    "start": 27.38,
+    "end": 27.85,
+    "id": "w62"
+  },
+  {
+    "text": "ist",
+    "start": 27.86,
+    "end": 28.12,
+    "id": "w63"
+  },
+  {
+    "text": "der",
+    "start": 28.12,
+    "end": 28.39,
+    "id": "w64"
+  },
+  {
+    "text": "direkte",
+    "start": 28.39,
+    "end": 29.03,
+    "id": "w65"
+  },
+  {
+    "text": "Konkurrent,",
+    "start": 29.03,
+    "end": 30.16,
+    "id": "w66"
+  },
+  {
+    "text": "CLI,",
+    "start": 30.34,
+    "end": 30.61,
+    "id": "w67"
+  },
+  {
+    "text": "IDE-Erweiterung",
+    "start": 30.61,
+    "end": 31.96,
+    "id": "w68"
+  },
+  {
+    "text": "und",
+    "start": 31.96,
+    "end": 32.23,
+    "id": "w69"
+  },
+  {
+    "text": "Claude,",
+    "start": 32.23,
+    "end": 32.94,
+    "id": "w70"
+  },
+  {
+    "text": "mit",
+    "start": 32.95,
+    "end": 33.2,
+    "id": "w71"
+  },
+  {
+    "text": "Agents-Datei",
+    "start": 33.22,
+    "end": 34.27,
+    "id": "w72"
+  },
+  {
+    "text": "und",
+    "start": 34.52,
+    "end": 34.57,
+    "id": "w73"
+  },
+  {
+    "text": "einer",
+    "start": 34.57,
+    "end": 35.02,
+    "id": "w74"
+  },
+  {
+    "text": "Sandbox,",
+    "start": 35.02,
+    "end": 35.84,
+    "id": "w75"
+  },
+  {
+    "text": "die",
+    "start": 35.84,
+    "end": 36,
+    "id": "w76"
+  },
+  {
+    "text": "standardmäßig",
+    "start": 36,
+    "end": 36.76,
+    "id": "w77"
+  },
+  {
+    "text": "kein",
+    "start": 36.76,
+    "end": 36.96,
+    "id": "w78"
+  },
+  {
+    "text": "Netz",
+    "start": 36.96,
+    "end": 37.19,
+    "id": "w79"
+  },
+  {
+    "text": "hat.",
+    "start": 37.45,
+    "end": 37.7,
+    "id": "w80"
+  },
+  {
+    "text": "OpenCode",
+    "start": 37.7,
+    "end": 38.28,
+    "id": "w81"
+  },
+  {
+    "text": "ist",
+    "start": 38.4,
+    "end": 38.55,
+    "id": "w82"
+  },
+  {
+    "text": "die",
+    "start": 38.55,
+    "end": 38.9,
+    "id": "w83"
+  },
+  {
+    "text": "Open-Source",
+    "start": 38.9,
+    "end": 39.75,
+    "id": "w84"
+  },
+  {
+    "text": "Alternative,",
+    "start": 39.82,
+    "end": 40.99,
+    "id": "w85"
+  },
+  {
+    "text": "MIT-Lizenz,",
+    "start": 40.99,
+    "end": 41.96,
+    "id": "w86"
+  },
+  {
+    "text": "über",
+    "start": 41.98,
+    "end": 42.31,
+    "id": "w87"
+  },
+  {
+    "text": "70",
+    "start": 42.31,
+    "end": 42.77,
+    "id": "w88"
+  },
+  {
+    "text": "Modellanbieter,",
+    "start": 42.81,
+    "end": 44.2,
+    "id": "w89"
+  },
+  {
+    "text": "Terminal,",
+    "start": 44.2,
+    "end": 44.96,
+    "id": "w90"
+  },
+  {
+    "text": "Desktop",
+    "start": 45.21,
+    "end": 45.51,
+    "id": "w91"
+  },
+  {
+    "text": "und",
+    "start": 45.58,
+    "end": 45.83,
+    "id": "w92"
+  },
+  {
+    "text": "Web.",
+    "start": 45.83,
+    "end": 46.28,
+    "id": "w93"
+  },
+  {
+    "text": "ADA",
+    "start": 46.28,
+    "end": 46.66,
+    "id": "w94"
+  },
+  {
+    "text": "ist",
+    "start": 46.66,
+    "end": 46.87,
+    "id": "w95"
+  },
+  {
+    "text": "der",
+    "start": 46.87,
+    "end": 47.06,
+    "id": "w96"
+  },
+  {
+    "text": "Klassiker",
+    "start": 47.13,
+    "end": 47.91,
+    "id": "w97"
+  },
+  {
+    "text": "für",
+    "start": 47.91,
+    "end": 48.17,
+    "id": "w98"
+  },
+  {
+    "text": "schlanke,",
+    "start": 48.17,
+    "end": 48.89,
+    "id": "w99"
+  },
+  {
+    "text": "gitzentrierte",
+    "start": 49.32,
+    "end": 50.02,
+    "id": "w100"
+  },
+  {
+    "text": "Arbeit.",
+    "start": 50.03,
+    "end": 50.8,
+    "id": "w101"
+  },
+  {
+    "text": "Und",
+    "start": 50.88,
+    "end": 51.15,
+    "id": "w102"
+  },
+  {
+    "text": "Gemini",
+    "start": 51.15,
+    "end": 51.83,
+    "id": "w103"
+  },
+  {
+    "text": "CLI",
+    "start": 51.83,
+    "end": 52.2,
+    "id": "w104"
+  },
+  {
+    "text": "bringt",
+    "start": 52.45,
+    "end": 52.61,
+    "id": "w105"
+  },
+  {
+    "text": "Googles",
+    "start": 52.61,
+    "end": 53.08,
+    "id": "w106"
+  },
+  {
+    "text": "Modelle",
+    "start": 53.08,
+    "end": 53.52,
+    "id": "w107"
+  },
+  {
+    "text": "ins",
+    "start": 53.52,
+    "end": 53.56,
+    "id": "w108"
+  },
+  {
+    "text": "Terminal.",
+    "start": 53.89,
+    "end": 54.56,
+    "id": "w109"
+  },
+  {
+    "text": "Dann",
+    "start": 54.56,
+    "end": 55.05,
+    "id": "w110"
+  },
+  {
+    "text": "die",
+    "start": 55.05,
+    "end": 55.42,
+    "id": "w111"
+  },
+  {
+    "text": "IDE-Agenten.",
+    "start": 55.42,
+    "end": 57.12,
+    "id": "w112"
+  },
+  {
+    "text": "GitHub",
+    "start": 57.12,
+    "end": 57.86,
+    "id": "w113"
+  },
+  {
+    "text": "Co-Pilot",
+    "start": 57.86,
+    "end": 58.88,
+    "id": "w114"
+  },
+  {
+    "text": "sitzt",
+    "start": 58.88,
+    "end": 59.2,
+    "id": "w115"
+  },
+  {
+    "text": "in",
+    "start": 59.2,
+    "end": 59.36,
+    "id": "w116"
+  },
+  {
+    "text": "fast",
+    "start": 59.36,
+    "end": 59.68,
+    "id": "w117"
+  },
+  {
+    "text": "jeder",
+    "start": 59.68,
+    "end": 59.96,
+    "id": "w118"
+  },
+  {
+    "text": "IDE.",
+    "start": 60.21,
+    "end": 60.46,
+    "id": "w119"
+  },
+  {
+    "text": "VS",
+    "start": 60.46,
+    "end": 60.63,
+    "id": "w120"
+  },
+  {
+    "text": "Code,",
+    "start": 60.63,
+    "end": 61.09,
+    "id": "w121"
+  },
+  {
+    "text": "JetBrains,",
+    "start": 61.16,
+    "end": 62.04,
+    "id": "w122"
+  },
+  {
+    "text": "Visual",
+    "start": 62.04,
+    "end": 62.51,
+    "id": "w123"
+  },
+  {
+    "text": "Studio,",
+    "start": 62.58,
+    "end": 63.22,
+    "id": "w124"
+  },
+  {
+    "text": "Xcode",
+    "start": 63.22,
+    "end": 63.62,
+    "id": "w125"
+  },
+  {
+    "text": "und",
+    "start": 63.62,
+    "end": 63.86,
+    "id": "w126"
+  },
+  {
+    "text": "kann",
+    "start": 63.88,
+    "end": 63.89,
+    "id": "w127"
+  },
+  {
+    "text": "heute",
+    "start": 64.34,
+    "end": 64.64,
+    "id": "w128"
+  },
+  {
+    "text": "mehr",
+    "start": 64.64,
+    "end": 64.9,
+    "id": "w129"
+  },
+  {
+    "text": "als",
+    "start": 65.01,
+    "end": 65.23,
+    "id": "w130"
+  },
+  {
+    "text": "Auto",
+    "start": 65.23,
+    "end": 65.53,
+    "id": "w131"
+  },
+  {
+    "text": "komplett.",
+    "start": 65.57,
+    "end": 66.6,
+    "id": "w132"
+  },
+  {
+    "text": "Chat,",
+    "start": 66.6,
+    "end": 67.28,
+    "id": "w133"
+  },
+  {
+    "text": "Agent",
+    "start": 67.53,
+    "end": 67.66,
+    "id": "w134"
+  },
+  {
+    "text": "Mode,",
+    "start": 67.66,
+    "end": 68.1,
+    "id": "w135"
+  },
+  {
+    "text": "ein",
+    "start": 68.11,
+    "end": 68.33,
+    "id": "w136"
+  },
+  {
+    "text": "Coding",
+    "start": 68.33,
+    "end": 68.63,
+    "id": "w137"
+  },
+  {
+    "text": "Agent",
+    "start": 68.97,
+    "end": 69.16,
+    "id": "w138"
+  },
+  {
+    "text": "auf",
+    "start": 69.16,
+    "end": 69.38,
+    "id": "w139"
+  },
+  {
+    "text": "GitHub,",
+    "start": 69.38,
+    "end": 69.98,
+    "id": "w140"
+  },
+  {
+    "text": "der",
+    "start": 69.98,
+    "end": 70.19,
+    "id": "w141"
+  },
+  {
+    "text": "aus",
+    "start": 70.2,
+    "end": 70.4,
+    "id": "w142"
+  },
+  {
+    "text": "einem",
+    "start": 70.45,
+    "end": 70.8,
+    "id": "w143"
+  },
+  {
+    "text": "Issue",
+    "start": 70.8,
+    "end": 71.17,
+    "id": "w144"
+  },
+  {
+    "text": "einen",
+    "start": 71.17,
+    "end": 71.21,
+    "id": "w145"
+  },
+  {
+    "text": "Pull-Request",
+    "start": 71.65,
+    "end": 72.56,
+    "id": "w146"
+  },
+  {
+    "text": "macht.",
+    "start": 72.56,
+    "end": 72.84,
+    "id": "w147"
+  },
+  {
+    "text": "Cursor",
+    "start": 72.84,
+    "end": 74.23,
+    "id": "w148"
+  },
+  {
+    "text": "ist",
+    "start": 74.27,
+    "end": 74.52,
+    "id": "w149"
+  },
+  {
+    "text": "ein",
+    "start": 74.52,
+    "end": 74.77,
+    "id": "w150"
+  },
+  {
+    "text": "eigener",
+    "start": 74.77,
+    "end": 75.21,
+    "id": "w151"
+  },
+  {
+    "text": "Editor,",
+    "start": 75.21,
+    "end": 75.74,
+    "id": "w152"
+  },
+  {
+    "text": "um",
+    "start": 75.74,
+    "end": 75.87,
+    "id": "w153"
+  },
+  {
+    "text": "die",
+    "start": 75.87,
+    "end": 76.2,
+    "id": "w154"
+  },
+  {
+    "text": "KI",
+    "start": 76.2,
+    "end": 76.24,
+    "id": "w155"
+  },
+  {
+    "text": "herum",
+    "start": 76.24,
+    "end": 76.59,
+    "id": "w156"
+  },
+  {
+    "text": "gebaut.",
+    "start": 76.59,
+    "end": 77.2,
+    "id": "w157"
+  },
+  {
+    "text": "Er",
+    "start": 77.2,
+    "end": 77.34,
+    "id": "w158"
+  },
+  {
+    "text": "indiziert",
+    "start": 77.34,
+    "end": 77.96,
+    "id": "w159"
+  },
+  {
+    "text": "das",
+    "start": 77.96,
+    "end": 78.17,
+    "id": "w160"
+  },
+  {
+    "text": "ganze",
+    "start": 78.17,
+    "end": 78.42,
+    "id": "w161"
+  },
+  {
+    "text": "Repository",
+    "start": 78.73,
+    "end": 79.2,
+    "id": "w162"
+  },
+  {
+    "text": "und",
+    "start": 79.2,
+    "end": 79.41,
+    "id": "w163"
+  },
+  {
+    "text": "lässt",
+    "start": 79.41,
+    "end": 79.81,
+    "id": "w164"
+  },
+  {
+    "text": "dich",
+    "start": 80.09,
+    "end": 80.12,
+    "id": "w165"
+  },
+  {
+    "text": "viele",
+    "start": 80.12,
+    "end": 80.47,
+    "id": "w166"
+  },
+  {
+    "text": "Modelle",
+    "start": 80.47,
+    "end": 80.92,
+    "id": "w167"
+  },
+  {
+    "text": "wählen.",
+    "start": 80.96,
+    "end": 81.58,
+    "id": "w168"
+  },
+  {
+    "text": "WinServe",
+    "start": 81.63,
+    "end": 82.16,
+    "id": "w169"
+  },
+  {
+    "text": "und",
+    "start": 82.16,
+    "end": 82.32,
+    "id": "w170"
+  },
+  {
+    "text": "Klein",
+    "start": 82.37,
+    "end": 82.73,
+    "id": "w171"
+  },
+  {
+    "text": "gehen",
+    "start": 82.73,
+    "end": 83.09,
+    "id": "w172"
+  },
+  {
+    "text": "in",
+    "start": 83.09,
+    "end": 83.23,
+    "id": "w173"
+  },
+  {
+    "text": "eine",
+    "start": 83.23,
+    "end": 83.5,
+    "id": "w174"
+  },
+  {
+    "text": "ähnliche",
+    "start": 83.5,
+    "end": 83.77,
+    "id": "w175"
+  },
+  {
+    "text": "Richtung.",
+    "start": 84.22,
+    "end": 84.78,
+    "id": "w176"
+  },
+  {
+    "text": "Klein",
+    "start": 84.89,
+    "end": 85.28,
+    "id": "w177"
+  },
+  {
+    "text": "ist",
+    "start": 85.33,
+    "end": 85.6,
+    "id": "w178"
+  },
+  {
+    "text": "dabei",
+    "start": 85.6,
+    "end": 85.8,
+    "id": "w179"
+  },
+  {
+    "text": "Open-Source.",
+    "start": 86.05,
+    "end": 86.78,
+    "id": "w180"
+  },
+  {
+    "text": "Und",
+    "start": 86.78,
+    "end": 86.88,
+    "id": "w181"
+  },
+  {
+    "text": "dann",
+    "start": 87,
+    "end": 87.15,
+    "id": "w182"
+  },
+  {
+    "text": "die",
+    "start": 87.47,
+    "end": 87.48,
+    "id": "w183"
+  },
+  {
+    "text": "Cloud-",
+    "start": 87.5,
+    "end": 87.9,
+    "id": "w184"
+  },
+  {
+    "text": "oder",
+    "start": 87.9,
+    "end": 88.17,
+    "id": "w185"
+  },
+  {
+    "text": "Background-Agenten.",
+    "start": 88.17,
+    "end": 89.66,
+    "id": "w186"
+  },
+  {
+    "text": "Sie",
+    "start": 89.66,
+    "end": 89.73,
+    "id": "w187"
+  },
+  {
+    "text": "laufen",
+    "start": 90.16,
+    "end": 90.29,
+    "id": "w188"
+  },
+  {
+    "text": "nicht",
+    "start": 90.29,
+    "end": 90.62,
+    "id": "w189"
+  },
+  {
+    "text": "auf",
+    "start": 90.65,
+    "end": 90.74,
+    "id": "w190"
+  },
+  {
+    "text": "deinem",
+    "start": 90.85,
+    "end": 91.25,
+    "id": "w191"
+  },
+  {
+    "text": "Rechner,",
+    "start": 91.29,
+    "end": 92,
+    "id": "w192"
+  },
+  {
+    "text": "sondern",
+    "start": 92.25,
+    "end": 92.47,
+    "id": "w193"
+  },
+  {
+    "text": "in",
+    "start": 92.47,
+    "end": 92.55,
+    "id": "w194"
+  },
+  {
+    "text": "einer",
+    "start": 92.62,
+    "end": 92.93,
+    "id": "w195"
+  },
+  {
+    "text": "virtuellen",
+    "start": 92.93,
+    "end": 93.58,
+    "id": "w196"
+  },
+  {
+    "text": "Maschine.",
+    "start": 93.69,
+    "end": 94.31,
+    "id": "w197"
+  },
+  {
+    "text": "Du",
+    "start": 94.31,
+    "end": 94.44,
+    "id": "w198"
+  },
+  {
+    "text": "gibst",
+    "start": 94.44,
+    "end": 94.73,
+    "id": "w199"
+  },
+  {
+    "text": "eine",
+    "start": 94.77,
+    "end": 94.99,
+    "id": "w200"
+  },
+  {
+    "text": "Aufgabe",
+    "start": 95.03,
+    "end": 95.5,
+    "id": "w201"
+  },
+  {
+    "text": "ab,",
+    "start": 95.5,
+    "end": 95.84,
+    "id": "w202"
+  },
+  {
+    "text": "machst",
+    "start": 95.84,
+    "end": 95.87,
+    "id": "w203"
+  },
+  {
+    "text": "Feierabend",
+    "start": 96.37,
+    "end": 96.88,
+    "id": "w204"
+  },
+  {
+    "text": "und",
+    "start": 96.88,
+    "end": 97.44,
+    "id": "w205"
+  },
+  {
+    "text": "am",
+    "start": 97.49,
+    "end": 97.57,
+    "id": "w206"
+  },
+  {
+    "text": "nächsten",
+    "start": 97.61,
+    "end": 97.84,
+    "id": "w207"
+  },
+  {
+    "text": "Morgen",
+    "start": 98.09,
+    "end": 98.3,
+    "id": "w208"
+  },
+  {
+    "text": "liegt",
+    "start": 98.3,
+    "end": 98.69,
+    "id": "w209"
+  },
+  {
+    "text": "ein",
+    "start": 98.69,
+    "end": 98.91,
+    "id": "w210"
+  },
+  {
+    "text": "Pull-Request",
+    "start": 98.91,
+    "end": 99.81,
+    "id": "w211"
+  },
+  {
+    "text": "da.",
+    "start": 99.87,
+    "end": 100.21,
+    "id": "w212"
+  },
+  {
+    "text": "Devyn",
+    "start": 100.22,
+    "end": 100.57,
+    "id": "w213"
+  },
+  {
+    "text": "war",
+    "start": 100.61,
+    "end": 100.83,
+    "id": "w214"
+  },
+  {
+    "text": "der",
+    "start": 100.83,
+    "end": 101.06,
+    "id": "w215"
+  },
+  {
+    "text": "Pionier,",
+    "start": 101.06,
+    "end": 101.74,
+    "id": "w216"
+  },
+  {
+    "text": "GitHub",
+    "start": 101.74,
+    "end": 102.22,
+    "id": "w217"
+  },
+  {
+    "text": "Co-Pilot",
+    "start": 102.22,
+    "end": 102.78,
+    "id": "w218"
+  },
+  {
+    "text": "und",
+    "start": 102.89,
+    "end": 103.13,
+    "id": "w219"
+  },
+  {
+    "text": "Codex",
+    "start": 103.19,
+    "end": 103.53,
+    "id": "w220"
+  },
+  {
+    "text": "Cloud",
+    "start": 103.53,
+    "end": 103.92,
+    "id": "w221"
+  },
+  {
+    "text": "sind",
+    "start": 103.92,
+    "end": 104.48,
+    "id": "w222"
+  },
+  {
+    "text": "die",
+    "start": 104.48,
+    "end": 104.73,
+    "id": "w223"
+  },
+  {
+    "text": "großen",
+    "start": 104.73,
+    "end": 105.18,
+    "id": "w224"
+  },
+  {
+    "text": "Anbieter.",
+    "start": 105.3,
+    "end": 105.84,
+    "id": "w225"
+  },
+  {
+    "text": "Jules",
+    "start": 106.11,
+    "end": 106.42,
+    "id": "w226"
+  },
+  {
+    "text": "ist",
+    "start": 106.42,
+    "end": 106.66,
+    "id": "w227"
+  },
+  {
+    "text": "Googles",
+    "start": 106.66,
+    "end": 107.21,
+    "id": "w228"
+  },
+  {
+    "text": "Variante.",
+    "start": 107.21,
+    "end": 108.05,
+    "id": "w229"
+  },
+  {
+    "text": "Dazu",
+    "start": 108.09,
+    "end": 108.35,
+    "id": "w230"
+  },
+  {
+    "text": "kommen",
+    "start": 108.84,
+    "end": 108.86,
+    "id": "w231"
+  },
+  {
+    "text": "neue",
+    "start": 108.86,
+    "end": 109.18,
+    "id": "w232"
+  },
+  {
+    "text": "Namen",
+    "start": 109.18,
+    "end": 109.58,
+    "id": "w233"
+  },
+  {
+    "text": "wie",
+    "start": 109.58,
+    "end": 109.77,
+    "id": "w234"
+  },
+  {
+    "text": "AMP",
+    "start": 109.83,
+    "end": 110.16,
+    "id": "w235"
+  },
+  {
+    "text": "und",
+    "start": 110.16,
+    "end": 110.32,
+    "id": "w236"
+  },
+  {
+    "text": "Kiro.",
+    "start": 110.4,
+    "end": 110.8,
+    "id": "w237"
+  },
+  {
+    "text": "Die",
+    "start": 110.8,
+    "end": 111.2,
+    "id": "w238"
+  },
+  {
+    "text": "Szene",
+    "start": 111.2,
+    "end": 111.6,
+    "id": "w239"
+  },
+  {
+    "text": "bleibt",
+    "start": 111.85,
+    "end": 112.1,
+    "id": "w240"
+  },
+  {
+    "text": "in",
+    "start": 112.1,
+    "end": 112.26,
+    "id": "w241"
+  },
+  {
+    "text": "Bewegung.",
+    "start": 112.26,
+    "end": 112.96,
+    "id": "w242"
+  },
+  {
+    "text": "Und",
+    "start": 113.29,
+    "end": 113.4,
+    "id": "w243"
+  },
+  {
+    "text": "die",
+    "start": 113.4,
+    "end": 113.65,
+    "id": "w244"
+  },
+  {
+    "text": "Modelle",
+    "start": 113.65,
+    "end": 114.23,
+    "id": "w245"
+  },
+  {
+    "text": "dahinter",
+    "start": 114.23,
+    "end": 114.89,
+    "id": "w246"
+  },
+  {
+    "text": "sind",
+    "start": 114.89,
+    "end": 115.17,
+    "id": "w247"
+  },
+  {
+    "text": "selbst",
+    "start": 115.2,
+    "end": 115.5,
+    "id": "w248"
+  },
+  {
+    "text": "ein",
+    "start": 115.96,
+    "end": 115.97,
+    "id": "w249"
+  },
+  {
+    "text": "Markt.",
+    "start": 115.98,
+    "end": 116.54,
+    "id": "w250"
+  },
+  {
+    "text": "Cloud,",
+    "start": 116.65,
+    "end": 117.17,
+    "id": "w251"
+  },
+  {
+    "text": "GPT,",
+    "start": 117.21,
+    "end": 117.59,
+    "id": "w252"
+  },
+  {
+    "text": "Gemini,",
+    "start": 117.59,
+    "end": 118.35,
+    "id": "w253"
+  },
+  {
+    "text": "GROC,",
+    "start": 118.35,
+    "end": 118.93,
+    "id": "w254"
+  },
+  {
+    "text": "offene",
+    "start": 119.2,
+    "end": 119.43,
+    "id": "w255"
+  },
+  {
+    "text": "Modelle.",
+    "start": 119.43,
+    "end": 120.17,
+    "id": "w256"
+  },
+  {
+    "text": "Der",
+    "start": 120.24,
+    "end": 120.31,
+    "id": "w257"
+  },
+  {
+    "text": "Agent",
+    "start": 120.65,
+    "end": 120.84,
+    "id": "w258"
+  },
+  {
+    "text": "ist",
+    "start": 120.84,
+    "end": 121.06,
+    "id": "w259"
+  },
+  {
+    "text": "die",
+    "start": 121.13,
+    "end": 121.32,
+    "id": "w260"
+  },
+  {
+    "text": "Hülle,",
+    "start": 121.32,
+    "end": 121.85,
+    "id": "w261"
+  },
+  {
+    "text": "das",
+    "start": 121.85,
+    "end": 122.08,
+    "id": "w262"
+  },
+  {
+    "text": "Modell",
+    "start": 122.13,
+    "end": 122.53,
+    "id": "w263"
+  },
+  {
+    "text": "ist",
+    "start": 122.57,
+    "end": 122.8,
+    "id": "w264"
+  },
+  {
+    "text": "der",
+    "start": 122.8,
+    "end": 122.89,
+    "id": "w265"
+  },
+  {
+    "text": "Motor.",
+    "start": 123.32,
+    "end": 123.66,
+    "id": "w266"
+  },
+  {
+    "text": "Und",
+    "start": 123.66,
+    "end": 123.9,
+    "id": "w267"
+  },
+  {
+    "text": "man",
+    "start": 123.9,
+    "end": 124.14,
+    "id": "w268"
+  },
+  {
+    "text": "kann",
+    "start": 124.14,
+    "end": 124.53,
+    "id": "w269"
+  },
+  {
+    "text": "oft",
+    "start": 124.57,
+    "end": 124.8,
+    "id": "w270"
+  },
+  {
+    "text": "beides",
+    "start": 124.88,
+    "end": 125.24,
+    "id": "w271"
+  },
+  {
+    "text": "unabhängig",
+    "start": 125.25,
+    "end": 125.94,
+    "id": "w272"
+  },
+  {
+    "text": "wählen.",
+    "start": 126.07,
+    "end": 126.59,
+    "id": "w273"
+  },
+  {
+    "text": "Für",
+    "start": 126.91,
+    "end": 126.92,
+    "id": "w274"
+  },
+  {
+    "text": "Firmen",
+    "start": 126.94,
+    "end": 127.34,
+    "id": "w275"
+  },
+  {
+    "text": "zählen",
+    "start": 127.41,
+    "end": 127.79,
+    "id": "w276"
+  },
+  {
+    "text": "drei",
+    "start": 127.86,
+    "end": 128.14,
+    "id": "w277"
+  },
+  {
+    "text": "Dinge.",
+    "start": 128.15,
+    "end": 128.77,
+    "id": "w278"
+  },
+  {
+    "text": "Wo",
+    "start": 128.77,
+    "end": 128.91,
+    "id": "w279"
+  },
+  {
+    "text": "laufen",
+    "start": 128.91,
+    "end": 129.17,
+    "id": "w280"
+  },
+  {
+    "text": "die",
+    "start": 129.6,
+    "end": 129.62,
+    "id": "w281"
+  },
+  {
+    "text": "Daten,",
+    "start": 129.62,
+    "end": 130.32,
+    "id": "w282"
+  },
+  {
+    "text": "welche",
+    "start": 130.32,
+    "end": 130.81,
+    "id": "w283"
+  },
+  {
+    "text": "Modelle",
+    "start": 130.81,
+    "end": 131.4,
+    "id": "w284"
+  },
+  {
+    "text": "sind",
+    "start": 131.4,
+    "end": 131.6,
+    "id": "w285"
+  },
+  {
+    "text": "erlaubt",
+    "start": 131.6,
+    "end": 132.04,
+    "id": "w286"
+  },
+  {
+    "text": "und",
+    "start": 132.04,
+    "end": 132.29,
+    "id": "w287"
+  },
+  {
+    "text": "was",
+    "start": 132.29,
+    "end": 132.52,
+    "id": "w288"
+  },
+  {
+    "text": "kostet",
+    "start": 132.52,
+    "end": 133,
+    "id": "w289"
+  },
+  {
+    "text": "es.",
+    "start": 133,
+    "end": 133.36,
+    "id": "w290"
+  },
+  {
+    "text": "Die",
+    "start": 133.36,
+    "end": 133.74,
+    "id": "w291"
+  },
+  {
+    "text": "meisten",
+    "start": 133.74,
+    "end": 134.15,
+    "id": "w292"
+  },
+  {
+    "text": "Anbieter",
+    "start": 134.21,
+    "end": 134.85,
+    "id": "w293"
+  },
+  {
+    "text": "haben",
+    "start": 134.85,
+    "end": 135.24,
+    "id": "w294"
+  },
+  {
+    "text": "Firmenpläne",
+    "start": 135.24,
+    "end": 135.97,
+    "id": "w295"
+  },
+  {
+    "text": "mit",
+    "start": 135.97,
+    "end": 136.42,
+    "id": "w296"
+  },
+  {
+    "text": "Zero",
+    "start": 136.42,
+    "end": 136.69,
+    "id": "w297"
+  },
+  {
+    "text": "Data",
+    "start": 136.69,
+    "end": 136.98,
+    "id": "w298"
+  },
+  {
+    "text": "Retention.",
+    "start": 137.09,
+    "end": 137.97,
+    "id": "w299"
+  },
+  {
+    "text": "Prüft",
+    "start": 137.97,
+    "end": 138.4,
+    "id": "w300"
+  },
+  {
+    "text": "das",
+    "start": 138.49,
+    "end": 138.68,
+    "id": "w301"
+  },
+  {
+    "text": "bevor",
+    "start": 138.93,
+    "end": 139.1,
+    "id": "w302"
+  },
+  {
+    "text": "ihr",
+    "start": 139.1,
+    "end": 139.35,
+    "id": "w303"
+  },
+  {
+    "text": "Code",
+    "start": 139.35,
+    "end": 139.69,
+    "id": "w304"
+  },
+  {
+    "text": "durch",
+    "start": 139.69,
+    "end": 139.99,
+    "id": "w305"
+  },
+  {
+    "text": "einen",
+    "start": 140.37,
+    "end": 140.53,
+    "id": "w306"
+  },
+  {
+    "text": "Agenten",
+    "start": 140.53,
+    "end": 141.12,
+    "id": "w307"
+  },
+  {
+    "text": "schickt.",
+    "start": 141.12,
+    "end": 141.96,
+    "id": "w308"
+  },
+  {
+    "text": "Abo",
+    "start": 141.96,
+    "end": 142.21,
+    "id": "w309"
+  },
+  {
+    "text": "oder",
+    "start": 142.21,
+    "end": 142.55,
+    "id": "w310"
+  },
+  {
+    "text": "API",
+    "start": 142.55,
+    "end": 142.61,
+    "id": "w311"
+  },
+  {
+    "text": "ist",
+    "start": 143.04,
+    "end": 143.05,
+    "id": "w312"
+  },
+  {
+    "text": "auch",
+    "start": 143.06,
+    "end": 143.39,
+    "id": "w313"
+  },
+  {
+    "text": "eine",
+    "start": 143.39,
+    "end": 143.62,
+    "id": "w314"
+  },
+  {
+    "text": "Frage.",
+    "start": 143.73,
+    "end": 144.4,
+    "id": "w315"
+  },
+  {
+    "text": "Abo",
+    "start": 144.4,
+    "end": 144.65,
+    "id": "w316"
+  },
+  {
+    "text": "sind",
+    "start": 144.65,
+    "end": 145.04,
+    "id": "w317"
+  },
+  {
+    "text": "planbar.",
+    "start": 145.13,
+    "end": 145.83,
+    "id": "w318"
+  },
+  {
+    "text": "Bei",
+    "start": 145.83,
+    "end": 146.01,
+    "id": "w319"
+  },
+  {
+    "text": "der",
+    "start": 146.29,
+    "end": 146.32,
+    "id": "w320"
+  },
+  {
+    "text": "API",
+    "start": 146.32,
+    "end": 146.59,
+    "id": "w321"
+  },
+  {
+    "text": "zahlt",
+    "start": 146.66,
+    "end": 147.06,
+    "id": "w322"
+  },
+  {
+    "text": "man",
+    "start": 147.06,
+    "end": 147.25,
+    "id": "w323"
+  },
+  {
+    "text": "pro",
+    "start": 147.32,
+    "end": 147.39,
+    "id": "w324"
+  },
+  {
+    "text": "Token.",
+    "start": 147.71,
+    "end": 148.36,
+    "id": "w325"
+  },
+  {
+    "text": "Und",
+    "start": 148.36,
+    "end": 148.59,
+    "id": "w326"
+  },
+  {
+    "text": "GitHub",
+    "start": 148.66,
+    "end": 149.16,
+    "id": "w327"
+  },
+  {
+    "text": "hat",
+    "start": 149.21,
+    "end": 149.48,
+    "id": "w328"
+  },
+  {
+    "text": "mit",
+    "start": 149.48,
+    "end": 149.75,
+    "id": "w329"
+  },
+  {
+    "text": "Agent",
+    "start": 149.75,
+    "end": 149.97,
+    "id": "w330"
+  },
+  {
+    "text": "HQ",
+    "start": 149.97,
+    "end": 150.42,
+    "id": "w331"
+  },
+  {
+    "text": "angefangen,",
+    "start": 150.42,
+    "end": 151.48,
+    "id": "w332"
+  },
+  {
+    "text": "fremde",
+    "start": 151.53,
+    "end": 152.05,
+    "id": "w333"
+  },
+  {
+    "text": "Agenten",
+    "start": 152.05,
+    "end": 152.79,
+    "id": "w334"
+  },
+  {
+    "text": "in",
+    "start": 152.79,
+    "end": 152.91,
+    "id": "w335"
+  },
+  {
+    "text": "Co-Pilot",
+    "start": 152.93,
+    "end": 153.47,
+    "id": "w336"
+  },
+  {
+    "text": "zu",
+    "start": 153.54,
+    "end": 153.62,
+    "id": "w337"
+  },
+  {
+    "text": "integrieren.",
+    "start": 153.74,
+    "end": 154.66,
+    "id": "w338"
+  },
+  {
+    "text": "Cloud",
+    "start": 154.71,
+    "end": 155.02,
+    "id": "w339"
+  },
+  {
+    "text": "und",
+    "start": 155.09,
+    "end": 155.29,
+    "id": "w340"
+  },
+  {
+    "text": "Codex",
+    "start": 155.29,
+    "end": 155.65,
+    "id": "w341"
+  },
+  {
+    "text": "direkt",
+    "start": 155.69,
+    "end": 156.11,
+    "id": "w342"
+  },
+  {
+    "text": "in",
+    "start": 156.11,
+    "end": 156.24,
+    "id": "w343"
+  },
+  {
+    "text": "GitHub.",
+    "start": 156.27,
+    "end": 156.85,
+    "id": "w344"
+  },
+  {
+    "text": "Was",
+    "start": 157.08,
+    "end": 157.14,
+    "id": "w345"
+  },
+  {
+    "text": "heißt",
+    "start": 157.29,
+    "end": 157.52,
+    "id": "w346"
+  },
+  {
+    "text": "das",
+    "start": 157.52,
+    "end": 157.73,
+    "id": "w347"
+  },
+  {
+    "text": "für",
+    "start": 157.73,
+    "end": 157.86,
+    "id": "w348"
+  },
+  {
+    "text": "dich?",
+    "start": 157.97,
+    "end": 158.56,
+    "id": "w349"
+  },
+  {
+    "text": "Es",
+    "start": 158.56,
+    "end": 158.97,
+    "id": "w350"
+  },
+  {
+    "text": "gibt",
+    "start": 158.97,
+    "end": 159.79,
+    "id": "w351"
+  },
+  {
+    "text": "nicht",
+    "start": 159.79,
+    "end": 160,
+    "id": "w352"
+  },
+  {
+    "text": "den",
+    "start": 160,
+    "end": 160.25,
+    "id": "w353"
+  },
+  {
+    "text": "besten",
+    "start": 160.25,
+    "end": 160.7,
+    "id": "w354"
+  },
+  {
+    "text": "Agenten.",
+    "start": 160.82,
+    "end": 161.35,
+    "id": "w355"
+  },
+  {
+    "text": "Es",
+    "start": 161.35,
+    "end": 161.7,
+    "id": "w356"
+  },
+  {
+    "text": "gibt",
+    "start": 161.7,
+    "end": 161.97,
+    "id": "w357"
+  },
+  {
+    "text": "den,",
+    "start": 162.03,
+    "end": 162.36,
+    "id": "w358"
+  },
+  {
+    "text": "der",
+    "start": 162.36,
+    "end": 162.55,
+    "id": "w359"
+  },
+  {
+    "text": "zu",
+    "start": 162.62,
+    "end": 162.73,
+    "id": "w360"
+  },
+  {
+    "text": "deinem",
+    "start": 162.77,
+    "end": 163.22,
+    "id": "w361"
+  },
+  {
+    "text": "Arbeitsplatz",
+    "start": 163.23,
+    "end": 163.93,
+    "id": "w362"
+  },
+  {
+    "text": "passt.",
+    "start": 164.37,
+    "end": 164.8,
+    "id": "w363"
+  },
+  {
+    "text": "Terminal,",
+    "start": 164.8,
+    "end": 165.68,
+    "id": "w364"
+  },
+  {
+    "text": "Editor",
+    "start": 165.68,
+    "end": 166.37,
+    "id": "w365"
+  },
+  {
+    "text": "oder",
+    "start": 166.45,
+    "end": 166.64,
+    "id": "w366"
+  },
+  {
+    "text": "Cloud.",
+    "start": 166.64,
+    "end": 167.16,
+    "id": "w367"
+  },
+  {
+    "text": "Und",
+    "start": 167.41,
+    "end": 167.42,
+    "id": "w368"
+  },
+  {
+    "text": "oft",
+    "start": 167.42,
+    "end": 167.68,
+    "id": "w369"
+  },
+  {
+    "text": "sind",
+    "start": 167.68,
+    "end": 168.03,
+    "id": "w370"
+  },
+  {
+    "text": "es",
+    "start": 168.03,
+    "end": 168.2,
+    "id": "w371"
+  },
+  {
+    "text": "zwei.",
+    "start": 168.2,
+    "end": 168.81,
+    "id": "w372"
+  },
+  {
+    "text": "Einer",
+    "start": 168.84,
+    "end": 169.24,
+    "id": "w373"
+  },
+  {
+    "text": "für",
+    "start": 169.24,
+    "end": 169.5,
+    "id": "w374"
+  },
+  {
+    "text": "schnelle",
+    "start": 169.5,
+    "end": 170.2,
+    "id": "w375"
+  },
+  {
+    "text": "Tippen,",
+    "start": 170.2,
+    "end": 170.95,
+    "id": "w376"
+  },
+  {
+    "text": "einer",
+    "start": 170.95,
+    "end": 171.09,
+    "id": "w377"
+  },
+  {
+    "text": "für",
+    "start": 171.09,
+    "end": 171.54,
+    "id": "w378"
+  },
+  {
+    "text": "die",
+    "start": 171.54,
+    "end": 171.69,
+    "id": "w379"
+  },
+  {
+    "text": "großen",
+    "start": 171.69,
+    "end": 172.09,
+    "id": "w380"
+  },
+  {
+    "text": "Aufgaben.",
+    "start": 172.09,
+    "end": 172.84,
+    "id": "w381"
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "text": "und",
+    "start": 0.23,
+    "end": 0.3,
+    "id": "w0"
+  },
+  {
+    "text": "damit",
+    "start": 0.3,
+    "end": 0.64,
+    "id": "w1"
+  },
+  {
+    "text": "schließt",
+    "start": 0.64,
+    "end": 1.28,
+    "id": "w2"
+  },
+  {
+    "text": "sich",
+    "start": 1.28,
+    "end": 1.58,
+    "id": "w3"
+  },
+  {
+    "text": "der",
+    "start": 1.62,
+    "end": 1.84,
+    "id": "w4"
+  },
+  {
+    "text": "Kreis.",
+    "start": 1.84,
+    "end": 2.47,
+    "id": "w5"
+  },
+  {
+    "text": "Die",
+    "start": 2.47,
+    "end": 2.82,
+    "id": "w6"
+  },
+  {
+    "text": "Glossarwand",
+    "start": 2.82,
+    "end": 3.51,
+    "id": "w7"
+  },
+  {
+    "text": "ist",
+    "start": 3.51,
+    "end": 3.72,
+    "id": "w8"
+  },
+  {
+    "text": "voll,",
+    "start": 3.75,
+    "end": 4.24,
+    "id": "w9"
+  },
+  {
+    "text": "vom",
+    "start": 4.48,
+    "end": 4.6,
+    "id": "w10"
+  },
+  {
+    "text": "Token",
+    "start": 4.6,
+    "end": 5.22,
+    "id": "w11"
+  },
+  {
+    "text": "bis",
+    "start": 5.22,
+    "end": 5.54,
+    "id": "w12"
+  },
+  {
+    "text": "zum",
+    "start": 5.54,
+    "end": 5.78,
+    "id": "w13"
+  },
+  {
+    "text": "Pull-Request.",
+    "start": 5.78,
+    "end": 7,
+    "id": "w14"
+  },
+  {
+    "text": "Drei",
+    "start": 7,
+    "end": 7.34,
+    "id": "w15"
+  },
+  {
+    "text": "Dinge",
+    "start": 7.34,
+    "end": 7.77,
+    "id": "w16"
+  },
+  {
+    "text": "nimmst",
+    "start": 7.77,
+    "end": 8.28,
+    "id": "w17"
+  },
+  {
+    "text": "du",
+    "start": 8.28,
+    "end": 8.45,
+    "id": "w18"
+  },
+  {
+    "text": "mit.",
+    "start": 8.45,
+    "end": 9,
+    "id": "w19"
+  },
+  {
+    "text": "Erstens,",
+    "start": 9.3,
+    "end": 10.13,
+    "id": "w20"
+  },
+  {
+    "text": "ein",
+    "start": 10.13,
+    "end": 10.33,
+    "id": "w21"
+  },
+  {
+    "text": "Agent",
+    "start": 10.33,
+    "end": 10.65,
+    "id": "w22"
+  },
+  {
+    "text": "ist",
+    "start": 10.65,
+    "end": 10.86,
+    "id": "w23"
+  },
+  {
+    "text": "ein",
+    "start": 10.86,
+    "end": 11.06,
+    "id": "w24"
+  },
+  {
+    "text": "Sprachmodell",
+    "start": 11.06,
+    "end": 11.83,
+    "id": "w25"
+  },
+  {
+    "text": "mit",
+    "start": 11.83,
+    "end": 12.03,
+    "id": "w26"
+  },
+  {
+    "text": "Werkzeugen",
+    "start": 12.03,
+    "end": 12.68,
+    "id": "w27"
+  },
+  {
+    "text": "und",
+    "start": 12.68,
+    "end": 12.88,
+    "id": "w28"
+  },
+  {
+    "text": "einer",
+    "start": 12.88,
+    "end": 13.05,
+    "id": "w29"
+  },
+  {
+    "text": "Schleife.",
+    "start": 13.41,
+    "end": 14,
+    "id": "w30"
+  },
+  {
+    "text": "Nicht",
+    "start": 14,
+    "end": 14.22,
+    "id": "w31"
+  },
+  {
+    "text": "mehr,",
+    "start": 14.22,
+    "end": 14.5,
+    "id": "w32"
+  },
+  {
+    "text": "nicht",
+    "start": 14.5,
+    "end": 14.66,
+    "id": "w33"
+  },
+  {
+    "text": "weniger.",
+    "start": 14.66,
+    "end": 15,
+    "id": "w34"
+  },
+  {
+    "text": "Zweitens,",
+    "start": 15,
+    "end": 15.88,
+    "id": "w35"
+  },
+  {
+    "text": "Kontext",
+    "start": 15.9,
+    "end": 16.52,
+    "id": "w36"
+  },
+  {
+    "text": "und",
+    "start": 16.54,
+    "end": 16.81,
+    "id": "w37"
+  },
+  {
+    "text": "Review",
+    "start": 16.81,
+    "end": 17.17,
+    "id": "w38"
+  },
+  {
+    "text": "entscheiden",
+    "start": 17.82,
+    "end": 18.37,
+    "id": "w39"
+  },
+  {
+    "text": "über",
+    "start": 18.37,
+    "end": 18.72,
+    "id": "w40"
+  },
+  {
+    "text": "die",
+    "start": 18.75,
+    "end": 19.01,
+    "id": "w41"
+  },
+  {
+    "text": "Qualität,",
+    "start": 19.01,
+    "end": 20,
+    "id": "w42"
+  },
+  {
+    "text": "nicht",
+    "start": 20,
+    "end": 20.21,
+    "id": "w43"
+  },
+  {
+    "text": "das",
+    "start": 20.21,
+    "end": 20.32,
+    "id": "w44"
+  },
+  {
+    "text": "Modell",
+    "start": 20.43,
+    "end": 20.57,
+    "id": "w45"
+  },
+  {
+    "text": "allein.",
+    "start": 20.64,
+    "end": 21,
+    "id": "w46"
+  },
+  {
+    "text": "Drittens,",
+    "start": 21.25,
+    "end": 22.23,
+    "id": "w47"
+  },
+  {
+    "text": "fang",
+    "start": 22.23,
+    "end": 22.71,
+    "id": "w48"
+  },
+  {
+    "text": "klein",
+    "start": 22.71,
+    "end": 23.16,
+    "id": "w49"
+  },
+  {
+    "text": "an.",
+    "start": 23.33,
+    "end": 24,
+    "id": "w50"
+  },
+  {
+    "text": "Eine",
+    "start": 24,
+    "end": 24.3,
+    "id": "w51"
+  },
+  {
+    "text": "Aufgabe,",
+    "start": 24.3,
+    "end": 24.96,
+    "id": "w52"
+  },
+  {
+    "text": "ein",
+    "start": 24.96,
+    "end": 25.05,
+    "id": "w53"
+  },
+  {
+    "text": "Test,",
+    "start": 25.47,
+    "end": 25.62,
+    "id": "w54"
+  },
+  {
+    "text": "ein",
+    "start": 25.62,
+    "end": 25.83,
+    "id": "w55"
+  },
+  {
+    "text": "Pull-Request.",
+    "start": 25.88,
+    "end": 27,
+    "id": "w56"
+  },
+  {
+    "text": "Dann",
+    "start": 27,
+    "end": 27.3,
+    "id": "w57"
+  },
+  {
+    "text": "ist",
+    "start": 27.3,
+    "end": 27.45,
+    "id": "w58"
+  },
+  {
+    "text": "der",
+    "start": 27.5,
+    "end": 27.67,
+    "id": "w59"
+  },
+  {
+    "text": "Coding",
+    "start": 27.67,
+    "end": 28.07,
+    "id": "w60"
+  },
+  {
+    "text": "Agent",
+    "start": 28.07,
+    "end": 28.41,
+    "id": "w61"
+  },
+  {
+    "text": "kein",
+    "start": 28.41,
+    "end": 28.68,
+    "id": "w62"
+  },
+  {
+    "text": "Mysterium",
+    "start": 28.68,
+    "end": 29.17,
+    "id": "w63"
+  },
+  {
+    "text": "mehr,",
+    "start": 29.27,
+    "end": 29.68,
+    "id": "w64"
+  },
+  {
+    "text": "sondern",
+    "start": 29.82,
+    "end": 30.17,
+    "id": "w65"
+  },
+  {
+    "text": "ein",
+    "start": 30.17,
+    "end": 30.37,
+    "id": "w66"
+  },
+  {
+    "text": "Werkzeug.",
+    "start": 30.37,
+    "end": 31.05,
+    "id": "w67"
+  },
+  {
+    "text": "Und",
+    "start": 31.05,
+    "end": 31.5,
+    "id": "w68"
+  },
+  {
+    "text": "ein",
+    "start": 31.5,
+    "end": 31.71,
+    "id": "w69"
+  },
+  {
+    "text": "ziemlich",
+    "start": 31.71,
+    "end": 32.32,
+    "id": "w70"
+  },
+  {
+    "text": "gutes.",
+    "start": 32.43,
+    "end": 33,
+    "id": "w71"
+  }
+]

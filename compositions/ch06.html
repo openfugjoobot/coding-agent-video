@@ -1,0 +1,508 @@
+<template>
+<style>
+/* Shared design system for all scenes. Tokens + components. */
+:root {
+  --ground: #07090d;
+  --panel: #10141b;
+  --panel-2: #151a23;
+  --line: #232a36;
+  --ink: #f1f3f7;
+  --muted: #8b94a7;
+  --amber: #f5b63f;
+  --blue: #7fb2ff;
+  --green: #67d99a;
+  --red: #ff7a7a;
+  --mono: "JetBrains Mono", monospace;
+  --sans: "Inter", sans-serif;
+}
+
+#root {
+  position: absolute;
+  inset: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--sans);
+  overflow: hidden;
+}
+
+/* faint dot grid + vignette */
+#root::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.045) 1px, transparent 0);
+  background-size: 48px 48px;
+  pointer-events: none;
+}
+#root::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 45%, transparent 40%, rgba(0, 0, 0, 0.55) 100%);
+  pointer-events: none;
+}
+
+/* chrome */
+.chrome {
+  position: absolute;
+  top: 56px;
+  left: 80px;
+  right: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--mono);
+  font-size: 17px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  z-index: 40;
+}
+.chrome .k { color: var(--amber); }
+.chrome .right { text-align: right; }
+
+.foot {
+  position: absolute;
+  left: 80px;
+  bottom: 40px;
+  font-family: var(--mono);
+  font-size: 15px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  opacity: 0.55;
+  z-index: 40;
+}
+
+.progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 4px;
+  width: 100%;
+  background: var(--amber);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 50;
+}
+
+/* content area */
+.stage {
+  position: absolute;
+  left: 80px;
+  right: 80px;
+  top: 150px;
+  bottom: 150px;
+  z-index: 10;
+}
+
+/* every beat fills the stage box and centres its content */
+#root .clip {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#root .clip > * { max-width: 100%; }
+
+/* type */
+.statement {
+  font-size: 104px;
+  font-weight: 900;
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+  max-width: 1560px;
+}
+.statement.md { font-size: 82px; }
+.statement.sm { font-size: 64px; }
+.accent { color: var(--amber); }
+.blue { color: var(--blue); }
+.green { color: var(--green); }
+.red { color: var(--red); }
+.dim { color: var(--muted); }
+
+.term {
+  font-family: var(--mono);
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.def {
+  font-size: 36px;
+  line-height: 1.45;
+  max-width: 1280px;
+  color: var(--ink);
+}
+.def .muted { color: var(--muted); }
+
+.mono { font-family: var(--mono); }
+
+/* cards */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 30px 34px;
+}
+.card.tight { padding: 18px 22px; }
+.card .h {
+  font-family: var(--mono);
+  font-size: 16px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* glossary wall (background texture) */
+.wall {
+  position: absolute;
+  inset: 0;
+  padding: 130px 80px 140px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  align-content: start;
+  opacity: 0.14;
+  z-index: 1;
+}
+.wall .w {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-family: var(--mono);
+  font-size: 15px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+}
+.wall .w b { color: var(--ink); font-weight: 400; }
+
+/* chapter card */
+.chapter-card {
+  position: absolute;
+  inset: 0;
+  background: var(--ground);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 160px;
+}
+.chapter-card .num {
+  font-family: var(--mono);
+  font-size: 22px;
+  letter-spacing: 0.2em;
+  color: var(--amber);
+  margin-bottom: 20px;
+}
+.chapter-card .title {
+  font-size: 96px;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+.chapter-card .rule {
+  height: 3px;
+  width: 120px;
+  background: var(--amber);
+  margin-top: 34px;
+  transform-origin: 0 50%;
+}
+
+/* terminal */
+.term-win {
+  background: #0b0f15;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+}
+.term-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  background: #0e1218;
+}
+.term-bar i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--line);
+  display: block;
+}
+.term-bar span {
+  margin-left: 12px;
+  font-family: var(--mono);
+  font-size: 15px;
+  color: var(--muted);
+}
+.term-body {
+  padding: 30px 34px;
+  font-family: var(--mono);
+  font-size: 27px;
+  line-height: 1.65;
+  min-height: 200px;
+}
+.term-body .prompt { color: var(--green); }
+.term-body .cmd { color: var(--ink); }
+.term-body .out { color: var(--muted); }
+.caret {
+  display: inline-block;
+  width: 14px;
+  height: 30px;
+  background: var(--amber);
+  vertical-align: -4px;
+  margin-left: 6px;
+}
+
+/* diff */
+.diff {
+  font-family: var(--mono);
+  font-size: 24px;
+  line-height: 1.6;
+  background: #0b0f15;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px 28px;
+}
+.diff .ln { display: block; white-space: pre; }
+.diff .add { color: var(--green); background: rgba(103, 217, 154, 0.08); }
+.diff .del { color: var(--red); background: rgba(255, 122, 122, 0.08); }
+.diff .ctx { color: var(--muted); }
+
+/* chips */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 20px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--panel);
+}
+.chip.amber { border-color: rgba(245, 182, 63, 0.5); color: var(--amber); }
+.chip.blue { border-color: rgba(127, 178, 255, 0.5); color: var(--blue); }
+.chip.green { border-color: rgba(103, 217, 154, 0.5); color: var(--green); }
+
+/* rails / grids */
+.row { display: flex; gap: 18px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 18px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+/* glossary card that flies in */
+.gcard {
+  position: absolute;
+  width: 360px;
+  background: var(--panel);
+  border: 1px solid rgba(245, 182, 63, 0.45);
+  border-radius: 14px;
+  padding: 16px 20px;
+  z-index: 30;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+.gcard .t {
+  font-family: var(--mono);
+  font-size: 17px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.gcard .d { font-size: 19px; line-height: 1.35; color: var(--muted); margin-top: 4px; }
+
+/* captions */
+.cap-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 88px;
+  display: flex;
+  justify-content: center;
+  z-index: 80;
+}
+.cap {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 46px;
+  line-height: 1.25;
+  color: #ffffff;
+  text-align: center;
+  max-width: 1500px;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
+  padding: 0 40px;
+}
+
+/* per-term glossary counter, top right */
+.counters {
+  position: absolute;
+  top: 56px;
+  right: 80px;
+  width: 380px;
+  text-align: right;
+  font-family: var(--mono);
+  font-size: 17px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  z-index: 41;
+}
+#root .counters .clip {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: auto;
+  bottom: auto;
+  width: 100%;
+  display: block;
+  text-align: right;
+  white-space: nowrap;
+  justify-content: initial;
+}
+
+</style>
+<style>
+
+.ticket { background:#0e1218; border:1px solid var(--line); border-left:4px solid var(--amber); border-radius:14px; padding:26px 30px; max-width:1150px; }
+.ticket .id { font-family:var(--mono); font-size:17px; color:var(--muted); letter-spacing:.1em; }
+.ticket h3 { font-size:36px; margin:8px 0 14px; font-weight:800; letter-spacing:-.02em; }
+.ticket p { font-size:24px; line-height:1.5; color:var(--muted); margin:0 0 8px; }
+.rules { display:flex; flex-direction:column; gap:18px; max-width:1250px; }
+.rule-item { display:flex; gap:24px; align-items:flex-start; }
+.rule-item .n { font-family:var(--mono); font-size:30px; color:var(--amber); width:60px; flex:none; }
+.rule-item .t { font-size:36px; line-height:1.25; }
+
+</style>
+<div id="root" data-composition-id="ch06" data-width="1920" data-height="1080">
+    <div class="wall" style="opacity:0.08" data-layout-ignore><div class="w"><b>LLM</b></div><div class="w"><b>Token</b></div><div class="w"><b>Training</b></div><div class="w"><b>Inferenz</b></div><div class="w"><b>Parameter</b></div><div class="w"><b>Kontextfenster</b></div><div class="w"><b>Embedding</b></div><div class="w"><b>Prompt</b></div><div class="w"><b>System-Prompt</b></div><div class="w"><b>Temperatur</b></div><div class="w"><b>Halluzination</b></div><div class="w"><b>Stichtag</b></div><div class="w"><b>Tool Use</b></div><div class="w"><b>Function Calling</b></div><div class="w"><b>Agentenschleife</b></div><div class="w"><b>Workflow</b></div><div class="w"><b>MCP</b></div><div class="w"><b>Structured Output</b></div><div class="w"><b>RAG</b></div><div class="w"><b>Reasoning</b></div><div class="w"><b>Guardrails</b></div><div class="w"><b>Human in the Loop</b></div><div class="w"><b>Repo-Kontext</b></div><div class="w"><b>AGENTS.md</b></div><div class="w"><b>Plan-Modus</b></div><div class="w"><b>Sandbox</b></div><div class="w"><b>Permissions</b></div><div class="w"><b>Diff</b></div><div class="w"><b>Subagents</b></div><div class="w"><b>Hooks &amp; Skills</b></div><div class="w"><b>Pull Request</b></div></div>
+  <div class="chrome" data-layout-ignore><div>06 / Praxis</div><div class="right"></div></div>
+  <div class="progress" id="progress"></div>
+  <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
+  <div class="chapter-card" id="cc" data-layout-allow-occlusion>
+    <div class="num">06 — Praxis</div>
+    <div class="title">Der Login-Bug.<br><span class="accent">Ein Durchlauf.</span></div>
+    <div class="rule"></div>
+  </div>
+
+  <div class="stage">
+    <div class="clip" data-start="3.01" data-duration="28.03" data-track-index="1" id="b1">
+      <div id="b1-in">
+        <div class="ticket">
+          <div class="id">TICKET #4711 · BUG</div>
+          <h3>Login-Button reagiert nicht</h3>
+          <p>Klick auf „Anmelden" löst keine Anfrage aus. Tritt seit dem letzten Release auf.</p>
+          <p style="margin-top:12px"><span class="mono accent">Definition of Done:</span> Test rot → Fix → alle Tests grün.</p>
+        </div>
+        <div class="def dim" style="margin-top:26px;font-size:26px">Datei, Fehlermeldung, Erwartung — wie ein gutes Ticket.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="30.99" data-duration="14.33" data-track-index="2" id="b2">
+      <div id="b2-in">
+        <div class="term">Die Aufgabe</div>
+        <div class="grid2" style="margin-top:22px;align-items:center">
+          <div class="rules">
+            <div class="rule-item"><div class="n">01</div><div class="t">Ist-Zustand: was passiert?</div></div>
+            <div class="rule-item"><div class="n">02</div><div class="t">Soll: woran erkennt man Erfolg?</div></div>
+            <div class="rule-item"><div class="n">03</div><div class="t">Grenzen: was darf nicht geändert werden?</div></div>
+          </div>
+          <div class="card">
+            <div class="h">Prompt</div>
+            <div class="mono" style="font-size:21px;line-height:1.65;color:var(--ink)">
+              Repariere den Login-Button.<br>
+              Reproduziere mit login.spec.ts.<br>
+              Finde die Ursache, nicht das Symptom.<br>
+              <span class="dim">Nicht anfassen: migrations/</span>
+            </div>
+          </div>
+        </div>
+        <div class="def dim" style="margin-top:24px;font-size:26px">Je präziser die Aufgabe, desto weniger rät der Agent.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="45.27" data-duration="16.77" data-track-index="3" id="b3">
+      <div id="b3-in">
+        <div class="term">Der Durchlauf</div>
+        <div class="term-win" style="margin-top:16px;max-width:1150px">
+          <div class="term-bar" data-layout-ignore><i></i><i></i><i></i><span>agent · login.spec.ts</span></div>
+          <div class="term-body" style="font-size:25px;min-height:0">
+            <div id="l1"><span class="out">$</span> npm test <span class="red">✗ 1 failed</span> <span class="out">login.spec.ts:12</span></div>
+            <div id="l2" style="margin-top:12px"><span class="out">→</span> Ursache: onClick hängt am falschen Element <span class="out">login.ts:42</span></div>
+            <div id="l3" style="margin-top:12px"><span class="out">→</span> 1 Zeile geändert <span class="green">+1 −1</span></div>
+            <div id="l4" style="margin-top:12px"><span class="out">$</span> npm test <span class="green">✓ 3 passed</span></div>
+            <div id="l5" style="margin-top:12px"><span class="out">→</span> Pull Request #128 <span class="accent">offen</span></div>
+          </div>
+        </div>
+        <div class="def dim" style="margin-top:18px;font-size:24px">Du liest den Diff. Du nickst. Der Rest ist Routine.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="61.99" data-duration="21.11" data-track-index="4" id="b4">
+      <div id="b4-in" class="grid2">
+        <div class="card" style="border-color:rgba(103,217,154,.35)">
+          <div class="h green">Gut geeignet</div>
+          <div class="col" style="gap:8px;font-size:26px;margin-top:8px">
+            <div>Boilerplate</div><div>Tests schreiben</div><div>Refactorings</div><div>Klare Bugs</div><div>Migrationen</div>
+          </div>
+        </div>
+        <div class="card" style="border-color:rgba(255,122,122,.35)">
+          <div class="h red">Vorsicht</div>
+          <div class="col" style="gap:8px;font-size:26px;margin-top:8px">
+            <div>Architektur</div><div>Sicherheitscode</div><div>Unklare Anforderungen</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="83.05" data-duration="9.35" data-track-index="5" id="b5">
+      <div id="b5-in">
+        <div class="term">Drei Regeln</div>
+        <div class="rules" style="margin-top:24px">
+          <div class="rule-item"><div class="n">01</div><div class="t">Kleine Aufgaben statt „bau mir die App".</div></div>
+          <div class="rule-item"><div class="n">02</div><div class="t">Tests als Sicherheitsnetz.</div></div>
+          <div class="rule-item"><div class="n">03</div><div class="t">Immer den Diff lesen.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="92.35" data-duration="10.75" data-track-index="6" id="b6">
+      <div id="b6-in">
+        <div class="statement md">Der Agent ist ein<br><span class="accent">Kollege.</span> Kein Orakel.</div>
+        <div class="def dim" style="margin-top:24px;font-size:26px">Am Anfang klein anfangen — dann wachsen die Aufgaben mit dem Vertrauen.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#progress", {scaleX:0.826548}, {scaleX:0.956747, duration:103.10, ease:"none"}, 0);
+  tl.fromTo("#cc", {opacity:1}, {opacity:0,duration:0.5,ease:"power2.in"}, 2.50);
+  tl.set("#cc", {visibility:"hidden"}, 3.00);
+  tl.fromTo("#cc .rule", {scaleX:0}, {scaleX:1,duration:0.7,ease:"power3.out"}, 0.35);
+  tl.fromTo("#b1-in .ticket", {opacity:0,y:22}, {opacity:1,y:0,duration:0.5}, 3.06);
+  tl.to("#b1-in", {opacity:0,duration:0.3}, 30.69);
+  tl.fromTo("#b2-in .term", {opacity:0}, {opacity:1,duration:0.3}, 31.04);
+  tl.fromTo("#b2-in .rule-item", {opacity:0,x:-14}, {opacity:1,x:0,duration:0.35,stagger:0.45}, 33.04);
+  tl.to("#b2-in", {opacity:0,duration:0.3}, 44.97);
+  tl.fromTo("#l1", {opacity:0}, {opacity:1,duration:0.3}, 45.32);
+  tl.fromTo("#l2", {opacity:0}, {opacity:1,duration:0.3}, 49.20);
+  tl.fromTo("#l3", {opacity:0}, {opacity:1,duration:0.3}, 53.72);
+  tl.fromTo("#l4", {opacity:0}, {opacity:1,duration:0.3}, 55.46);
+  tl.fromTo("#l5", {opacity:0}, {opacity:1,duration:0.3}, 56.64);
+  tl.to("#b3-in", {opacity:0,duration:0.3}, 61.69);
+  tl.fromTo("#b4-in > .card", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,stagger:0.35}, 62.04);
+  tl.to("#b4-in", {opacity:0,duration:0.3}, 82.75);
+  tl.fromTo("#b5-in .rule-item", {opacity:0,x:-14}, {opacity:1,x:0,duration:0.35,stagger:0.6}, 83.10);
+  tl.to("#b5-in", {opacity:0,duration:0.3}, 92.05);
+  tl.fromTo("#b6-in", {opacity:0,y:26}, {opacity:1,y:0,duration:0.5}, 92.40);
+  window.__timelines["ch06"] = tl;
+</script>
+</template>
