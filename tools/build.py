@@ -149,7 +149,6 @@ def ch01(start: float, dur: float, total: float):
     tl.append('tl.fromTo("#c01-begriffe .chip", {opacity:0,y:14}, {opacity:1,y:0,duration:0.25,stagger:0.05}, 26.30);')
     tl.append('tl.to("#c01-begriffe-in", {opacity:0,duration:0.3,ease:"power2.in"}, 31.55);')
     tl.append('tl.fromTo("#c01-ende-in", {opacity:0,y:30}, {opacity:1,y:0,duration:0.6,ease:"power3.out"}, 32.05);')
-    tl.append('tl.to("#c01-wall", {opacity:0.05,duration:1.2,ease:"power1.out"}, 0.5);')
     return scene("ch01", body, tl)
 
 

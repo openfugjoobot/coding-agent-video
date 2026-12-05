@@ -13,10 +13,10 @@ for d in ["compositions", "assets/audio", "assets/img", "renders"]:
 for f in (ROOT / "compositions").glob("*.html"):
     shutil.copy2(f, SITE / "compositions" / f.name)
 for f in (ROOT / "assets" / "audio").glob("ch*.wav"):
-    out = SITE / "assets" / "audio" / (f.stem + ".m4a")
+    out = SITE / "assets" / "audio" / (f.stem + ".mp3")
     if not out.exists() or out.stat().st_mtime < f.stat().st_mtime:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f),
-                        "-c:a", "aac", "-b:a", "128k", str(out)], check=True)
+                        "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
 for f in (ROOT / "assets" / "img").iterdir():
     if f.is_file():
         shutil.copy2(f, SITE / "assets" / "img" / f.name)
@@ -33,7 +33,7 @@ scenes = [
     for m in meta
 ]
 audios = [
-    {"src": f"assets/audio/{m['id']}.m4a", "start": round(m["start"] + m["card"], 2),
+    {"src": f"assets/audio/{m['id']}.mp3", "start": round(m["start"] + m["card"], 2),
      "duration": round(m["audio"], 2)}
     for m in meta
 ]
@@ -49,6 +49,7 @@ PLAYER = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Was ist ein Coding Agent? — Coding-Agent-Glossar</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23006897'/%3E%3Crect x='9' y='8' width='14' height='16' rx='3' fill='%2397bf0d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -214,6 +215,11 @@ const mounted = {}, audios = [];
 
 const fmt = s => Math.floor(s/60) + ':' + String(Math.floor(s%60)).padStart(2,'0');
 
+function fit(){
+  const k = player.clientWidth / 1920;
+  scenesHost.style.transform = 'scale(' + k + ')';
+}
+
 function parseScene(html, id){
   const doc = new DOMParser().parseFromString(html, 'text/html');
   const frag = doc.querySelector('template').content.cloneNode(true);
@@ -353,11 +359,11 @@ async function init(){
   const startAt = qp.get('t') ? parseFloat(qp.get('t')) : 0;
 
   buildChapters();
-  const fit = ()=>{ const k = player.clientWidth / 1920; scenesHost.style.transform = 'scale(' + k + ')'; };
   fit(); window.addEventListener('resize', fit);
   await prefetch();
   for (const a of AUDIO){
     const el = document.createElement('audio'); el.src = a.src; el.preload = 'auto';
+    el.style.display = 'none'; player.appendChild(el);
     audios.push({el, start:a.start, duration:a.duration});
   }
   activate(startAt); seek(startAt); paint();
