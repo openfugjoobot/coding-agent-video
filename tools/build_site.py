@@ -17,8 +17,9 @@ for f in (ROOT / "assets" / "audio").glob("ch*.wav"):
     if not out.exists() or out.stat().st_mtime < f.stat().st_mtime:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f),
                         "-c:a", "aac", "-b:a", "128k", str(out)], check=True)
-for f in (ROOT / "assets" / "img").glob("*.jpg"):
-    shutil.copy2(f, SITE / "assets" / "img" / f.name)
+for f in (ROOT / "assets" / "img").iterdir():
+    if f.is_file():
+        shutil.copy2(f, SITE / "assets" / "img" / f.name)
 (SITE / "assets" / "base.css").write_text((ROOT / "assets" / "base.css").read_text(), encoding="utf-8")
 
 TITLES = {
@@ -179,10 +180,8 @@ PLAYER = """<!doctype html>
   </div>
 
   <div class="credits">
-    <strong>Bildnachweise</strong> (Wikimedia Commons): Frecciarossa im Bahnhof Bozen (MaxEmanuel, CC0) ·
-    Rittner Bahn im Herbst (Frank Nowotny, CC BY-SA 4.0) · Ritten-Seilbahn (Falk2, CC BY-SA 4.0) ·
-    Stadtbus der SASA (Websurfer83, CC BY-SA 3.0) · Bahnhof Bozen (User:Mattes, gemeinfrei) ·
-    Bahnhof Meran (Stefan Oemisch, CC BY-SA 4.0). Stimme: Gemini TTS. Schnitt: HyperFrames.
+    <strong>Material</strong>: Bildschirmaufnahme des eigenen Repos (github.com/openfugjoobot/coding-agent-video).
+    Stimme: Gemini TTS. Schnitt und Rendering: HyperFrames. Skript, Szenen und Build-Skripte liegen im Repository.
   </div>
 
   <footer class="pagefoot">

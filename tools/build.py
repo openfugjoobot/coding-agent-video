@@ -104,7 +104,6 @@ def ch01(start: float, dur: float, total: float):
     </div>
 
     <div class="clip" data-start="17.95" data-duration="7.90" data-track-index="4" id="c01-title" style="justify-content:flex-start;padding:130px 0 46%;box-sizing:border-box">
-      <div class="photo-band" id="c01-band" style="background-image:url(assets/img/hero-zug.jpg);height:40%"></div>
       <div id="c01-title-in" style="position:relative">
         <div class="term" style="margin-bottom:26px">Das Glossar</div>
         <div class="statement" style="font-size:122px">Was ist ein<br><span class="accent">Coding Agent?</span></div>
@@ -227,8 +226,6 @@ def ch02(start: float, dur: float, total: float):
     <div class="title">Vom nächsten Wort<br>zum <span class="accent">Werkzeug.</span></div>
     <div class="rule"></div>
       </div>
-      <div class="cc-photo" style="background-image:url(assets/img/seilbahn.jpg)"></div>
-      <div class="cc-credit">Ritten-Seilbahn · Falk2 · CC BY-SA 4.0</div>
     </div>
   </div>
 
@@ -442,8 +439,6 @@ def ch03(start: float, dur: float, total: float):
     <div class="title">Der Unterschied:<br><span class="accent">Werkzeuge.</span></div>
     <div class="rule"></div>
       </div>
-      <div class="cc-photo" style="background-image:url(assets/img/bus.jpg)"></div>
-      <div class="cc-credit">Stadtbus SASA · Websurfer83 · CC BY-SA 3.0</div>
     </div>
   </div>
 
@@ -503,7 +498,6 @@ def ch03(start: float, dur: float, total: float):
         <div class="term">MCP · Model Context Protocol</div>
         <div class="statement sm" style="margin-top:14px;font-size:54px">USB für KI-Werkzeuge.</div>
         <div class="mcpflow" id="mcp">
-          <div class="photo" id="mcp-photo" style="background-image:url(assets/img/bahn.jpg);width:330px;height:330px;flex:none"></div>
           <div class="agent"><b>Agent</b><span>„Wann fährt der nächste Bus?"</span></div>
           <div class="socket">MCP</div>
           <div class="servers">
@@ -669,8 +663,6 @@ def ch04(start: float, dur: float, total: float):
     <div class="title">Innenleben eines<br><span class="accent">Coding Agent.</span></div>
     <div class="rule"></div>
       </div>
-      <div class="cc-photo" style="background-image:url(assets/img/bahnhof.jpg)"></div>
-      <div class="cc-credit">Bahnhof Bozen · User:Mattes · gemeinfrei</div>
     </div>
   </div>
 
@@ -865,8 +857,7 @@ def ch05(start: float, dur: float, total: float):
     <div class="title">Der Markt.<br><span class="accent">Stand Dezember 2026.</span></div>
     <div class="rule"></div>
       </div>
-      <div class="cc-photo" style="background-image:url(assets/img/hero-zug.jpg)"></div>
-      <div class="cc-credit">Frecciarossa, Bahnhof Bozen · MaxEmanuel · CC0</div>
+      <div class="shot" style="background-image:url(assets/img/github-repo.png)"></div>
     </div>
   </div>
 
@@ -882,8 +873,6 @@ def ch05(start: float, dur: float, total: float):
     <div class="clip" data-start="{t(2)-0.05:.2f}" data-duration="{t(4)-t(2)+0.05:.2f}" data-track-index="1" id="b1">
       <div id="b1-in">
         <div class="row" style="gap:34px;align-items:center;margin-bottom:30px">
-          <div class="photo" style="background-image:url(assets/img/hero-zug.jpg);width:300px;height:180px;flex:none"></div>
-          <div class="credit">Frecciarossa, Bahnhof Bozen · MaxEmanuel · CC0</div>
         </div>
         <div class="term">Wo läuft der Agent?</div>
         <div class="places" style="margin-top:24px">
@@ -1077,8 +1066,6 @@ def ch06(start: float, dur: float, total: float):
     <div class="title">Der Login-Bug.<br><span class="accent">Ein Durchlauf.</span></div>
     <div class="rule"></div>
       </div>
-      <div class="cc-photo" style="background-image:url(assets/img/regio.jpg)"></div>
-      <div class="cc-credit">Bahnhof Meran · Stefan Oemisch · CC BY-SA 4.0</div>
     </div>
   </div>
 
@@ -1239,7 +1226,6 @@ def ch07(start: float, dur: float, total: float):
     </div>
 
     <div class="clip" data-start="{t(7)-0.05:.2f}" data-duration="{dur-(t(7)-0.05):.2f}" data-track-index="3" id="b3">
-      <div class="photo-band" style="background-image:url(assets/img/seilbahn.jpg);height:38%;opacity:.9"></div>
       <div id="b3-in" style="background:#ffffff;padding:44px 50px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
         <div class="term" style="margin-bottom:16px">Das Glossar</div>
         <div class="endtitle">Was ist ein<br><span class="accent">Coding Agent?</span></div>

@@ -61,10 +61,9 @@ Ein Kommando für alles: `npm run build` (Szenen → Untertitel → Website).
 
 ## Bilder
 
-`assets/img/` enthält die Fotos (Wikimedia Commons, CC0/CC BY-SA/gemeinfrei).
-Herkunft, Autor und Lizenz stehen in `assets/img/credits.json`; die Nachweise
-erscheinen auch im Web-Player. Beim Austauschen eines Motivs den Nachweis
-mitpflegen.
+`assets/img/` enthält Bildschirmfotos aus dem eigenen Projekt (z. B. die
+Repo-Seite auf GitHub). Keine Fremdmotive — das Thema gibt echte Bilder her,
+und die sind hier selbst erzeugt.
 
 ## Bearbeiten
 

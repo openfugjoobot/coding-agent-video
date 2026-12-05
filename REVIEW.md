@@ -2,12 +2,11 @@
 
 ## Designwechsel (STA)
 
-Zweite Fassung nach Feedback „wirkt wie AI-Slop": helles STA-Design, echte
-Motive (Wikimedia-Commons-Fotos von Rittner Bahn, SASA-Bus, Rittner Seilbahn,
-Bahnhof Bozen, Bahnhof Meran) statt Kästchenraster, Kapitelkarten als
-markenblaue Blöcke mit Foto, DWH-Kennzahlen als echte Datenzeilen mit
-Tabellenziffern. Kein Punktraster, keine Mono-Labels über jedem Titel.
-Bildnachweise stehen im Player und in assets/img/credits.json.
+Zweite Fassung nach Feedback „wirkt wie AI-Slop": helles STA-Design, Kapitelkarten
+als markenblaue Blöcke, DWH-Kennzahlen als echte Datenzeilen mit Tabellenziffern,
+kein Punktraster, keine Mono-Labels über jedem Titel. Als echtes Bildmaterial
+dient ein Bildschirmfoto des eigenen Repos (Kapitel 5) — keine Stockmotive,
+weil sie nichts mit dem Thema zu tun haben.
 
 ## Entscheidungen
 
