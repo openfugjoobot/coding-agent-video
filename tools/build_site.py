@@ -46,37 +46,40 @@ player = """<!doctype html>
 <title>Was ist ein Coding Agent? — Das Glossar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  html,body{margin:0;height:100%;background:#07090d;color:#f1f3f7;font-family:Inter,sans-serif;overflow:hidden}
+  html,body{margin:0;height:100%;background:#f5f8fa;color:#0f2733;font-family:Nunito,sans-serif;overflow:hidden}
   #frame{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
-  #stage{position:relative;width:min(100vw,177.7778vh);aspect-ratio:16/9;background:#07090d;
-    box-shadow:0 30px 120px rgba(0,0,0,.8);overflow:hidden}
+  #stage{position:relative;width:min(100vw,177.7778vh);aspect-ratio:16/9;background:#ffffff;
+    box-shadow:0 0 0 1px rgba(42,66,77,.06), 0 24px 80px rgba(15,39,51,.18);overflow:hidden;border-radius:20px}
   #scenes,#caps{position:absolute;inset:0}
   #caps{pointer-events:none;z-index:80}
-  #stage.pseudo{width:1920px;height:1080px}
   .scene{position:absolute;inset:0;display:none}
   .scene.active{display:block}
-  #cover{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 40%,#111722 0%,#07090d 65%);
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;z-index:200;
+  #cover{position:fixed;inset:0;background:#ffffff;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;z-index:200;
     transition:opacity .5s;cursor:pointer}
-  #cover h1{font-size:clamp(28px,5vw,64px);font-weight:900;letter-spacing:-.03em;margin:0;text-align:center;line-height:1.05}
-  #cover h1 span{color:#f5b63f}
-  #cover p{margin:0;color:#8b94a7;font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:.16em;text-transform:uppercase}
-  #bigplay{width:96px;height:96px;border-radius:50%;border:2px solid #f5b63f;background:rgba(245,182,63,.08);
-    display:flex;align-items:center;justify-content:center;transition:transform .2s,background .2s}
-  #cover:hover #bigplay{transform:scale(1.06);background:rgba(245,182,63,.16)}
+  #cover h1{font-size:clamp(28px,5vw,64px);font-weight:900;letter-spacing:-.02em;margin:0;text-align:center;line-height:1.05;color:#0f2733}
+  #cover h1 span{color:#a80a90}
+  #cover p{margin:0;color:#006897;font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:.16em;text-transform:uppercase}
+  #bigplay{width:96px;height:96px;border-radius:50%;border:none;background:#006897;
+    display:flex;align-items:center;justify-content:center;transition:transform .2s,background .2s;
+    box-shadow:0 10px 30px rgba(0,104,151,.35)}
+  #cover:hover #bigplay{transform:scale(1.06);background:#007eb5}
   #bigplay svg{margin-left:6px}
-  #bar{position:fixed;left:0;right:0;bottom:0;padding:14px 22px;display:flex;gap:16px;align-items:center;
-    background:linear-gradient(transparent,rgba(0,0,0,.75));opacity:0;transition:opacity .3s;z-index:150;font-family:"JetBrains Mono",monospace;font-size:13px;color:#c9cfdb}
+  #bar{position:fixed;left:0;right:0;bottom:0;padding:14px 22px;display:flex;gap:14px;align-items:center;
+    background:#ffffff;border-top:1px solid #d6e1e5;opacity:0;transition:opacity .3s;z-index:150;
+    font-family:"JetBrains Mono",monospace;font-size:13px;color:#0f2733}
   #bar.show{opacity:1}
-  #scrub{flex:1;height:4px;background:#232a36;border-radius:4px;cursor:pointer;position:relative}
-  #scrub i{position:absolute;left:0;top:0;bottom:0;width:0;background:#f5b63f;border-radius:4px}
-  #time{min-width:96px;text-align:right}
-  select.ctrl{max-width:230px;background:#10141b;color:#c9cfdb;border:1px solid #2a3342;border-radius:999px;padding:6px 10px;font:inherit;cursor:pointer}
-  select.ctrl:hover{border-color:#f5b63f;color:#f5b63f}
-  button.ctrl,a.ctrl{background:none;border:1px solid #2a3342;color:#c9cfdb;border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;text-decoration:none}
-  button.ctrl:hover,a.ctrl:hover{border-color:#f5b63f;color:#f5b63f}
+  #scrub{flex:1;height:6px;background:#e7eef1;border-radius:6px;cursor:pointer;position:relative}
+  #scrub i{position:absolute;left:0;top:0;bottom:0;width:0;background:#006897;border-radius:6px}
+  #time{min-width:96px;text-align:right;color:#4b6673}
+  button.ctrl,a.ctrl{background:#ffffff;border:1px solid #d6e1e5;color:#0f2733;border-radius:999px;
+    padding:7px 14px;cursor:pointer;font:inherit;text-decoration:none;box-shadow:0 1px 2px rgba(42,66,77,.08)}
+  button.ctrl:hover,a.ctrl:hover{border-color:#006897;color:#006897}
+  select.ctrl{max-width:230px;background:#ffffff;color:#0f2733;border:1px solid #d6e1e5;border-radius:999px;
+    padding:7px 10px;font:inherit;cursor:pointer}
+  select.ctrl:hover{border-color:#006897;color:#006897}
 </style>
 </head>
 <body>
@@ -95,7 +98,7 @@ player = """<!doctype html>
 <div id="cover">
   <p>Das Glossar</p>
   <h1>Was ist ein <span>Coding Agent?</span></h1>
-  <div id="bigplay"><svg width="34" height="38" viewBox="0 0 34 38"><path d="M2 2 L32 19 L2 36 Z" fill="#f5b63f"/></svg></div>
+  <div id="bigplay"><svg width="34" height="38" viewBox="0 0 34 38"><path d="M2 2 L32 19 L2 36 Z" fill="#ffffff"/></svg></div>
   <p style="text-transform:none;letter-spacing:.02em;font-family:Inter;font-size:15px;color:#8b94a7">
     13 Minuten &middot; 31 Begriffe &middot; Ton an
   </p>

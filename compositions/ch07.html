@@ -1,19 +1,44 @@
 <template>
 <style>
-/* Shared design system for all scenes. Tokens + components. */
+/* Design system — Südtirolmobilität (sta.bz.it + suedtirolmobil.info)
+   Hell, kartenbasiert, Blau als Hauptfarbe, Lila als Statement-Akzent.
+   Code/Terminals bleiben bewusst dunkel. */
 :root {
-  --ground: #07090d;
-  --panel: #10141b;
-  --panel-2: #151a23;
-  --line: #232a36;
-  --ink: #f1f3f7;
-  --muted: #8b94a7;
-  --amber: #f5b63f;
-  --blue: #7fb2ff;
-  --green: #67d99a;
-  --red: #ff7a7a;
+  --ground: #ffffff;
+  --panel: #f5f8fa;
+  --panel-2: #e7eef1;
+  --line: #d6e1e5;
+  --ink: #0f2733;        /* gray-950 */
+  --muted: #4b6673;      /* gray-600  */
+
+  --amber: #006897;      /* primary accent (blue-700)  */
+  --blue: #005980;       /* blue-800, kleine Labels    */
+  --lilac: #a80a90;      /* Statement-Akzent           */
+  --green: #3f7a2f;      /* Textgrün, AA auf Weiß      */
+  --green-fill: #97bf0d; /* STA green-500 für Flächen  */
+  --red: #b3261e;
+
+  --blue-50: #ecf6fa;
+  --blue-100: #d4edf9;
+  --blue-200: #a9ddf4;
+  --blue-600: #007eb5;
+  --blue-700: #006897;
+  --blue-800: #005980;
+  --blue-950: #002f42;
+
+  --shadow: 0 0 0 1px rgba(42,66,77,.05), 0 1px 3px rgba(42,66,77,.1), 0 2px 4px rgba(42,66,77,.1), 0 4px 8px rgba(42,66,77,.1), 0 8px 16px rgba(42,66,77,.1);
+
   --mono: "JetBrains Mono", monospace;
-  --sans: "Inter", sans-serif;
+  --font-display: "Nunito", sans-serif;
+  --sans: "Nunito", sans-serif;
+}
+
+/* dunkle Komponenten (Code, Terminals) behalten eigene Farben */
+:root {
+  --term-bg: #0f2733;
+  --term-bar: #002f42;
+  --term-ink: #ecf6fa;
+  --term-muted: #8da6b3;
 }
 
 #root {
@@ -25,12 +50,12 @@
   overflow: hidden;
 }
 
-/* faint dot grid + vignette */
+/* feines Punktraster + sehr sanfter Verlauf */
 #root::before {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.045) 1px, transparent 0);
+  background-image: radial-gradient(circle at 1px 1px, rgba(15, 39, 51, 0.07) 1px, transparent 0);
   background-size: 48px 48px;
   pointer-events: none;
 }
@@ -38,7 +63,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 45%, transparent 40%, rgba(0, 0, 0, 0.55) 100%);
+  background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(15, 39, 51, 0.06) 100%);
   pointer-events: none;
 }
 
@@ -109,15 +134,16 @@
 
 /* type */
 .statement {
-  font-size: 104px;
+  font-size: 100px;
   font-weight: 900;
-  line-height: 1.03;
-  letter-spacing: -0.035em;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
   max-width: 1560px;
 }
-.statement.md { font-size: 82px; }
-.statement.sm { font-size: 64px; }
+.statement.md { font-size: 80px; }
+.statement.sm { font-size: 62px; }
 .accent { color: var(--amber); }
+.lilac { color: var(--lilac); }
 .blue { color: var(--blue); }
 .green { color: var(--green); }
 .red { color: var(--red); }
@@ -125,7 +151,7 @@
 
 .term {
   font-family: var(--mono);
-  font-size: 24px;
+  font-size: 26px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--amber);
@@ -140,14 +166,15 @@
 
 .mono { font-family: var(--mono); }
 
-/* cards */
+/* cards — STA-Kartenoptik */
 .card {
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: 28px;
   padding: 30px 34px;
+  box-shadow: var(--shadow);
 }
-.card.tight { padding: 18px 22px; }
+.card.tight { padding: 18px 22px; border-radius: 20px; }
 .card .h {
   font-family: var(--mono);
   font-size: 16px;
@@ -157,7 +184,7 @@
   margin-bottom: 10px;
 }
 
-/* glossary wall (background texture) */
+/* Glossar-Wand (Textur) */
 .wall {
   position: absolute;
   inset: 0;
@@ -166,12 +193,12 @@
   grid-template-columns: repeat(6, 1fr);
   gap: 12px;
   align-content: start;
-  opacity: 0.14;
+  opacity: 0.10;
   z-index: 1;
 }
 .wall .w {
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 12px 14px;
   font-family: var(--mono);
   font-size: 15px;
@@ -181,11 +208,11 @@
 }
 .wall .w b { color: var(--ink); font-weight: 400; }
 
-/* chapter card */
+/* Kapitelkarte — markenblauer Block */
 .chapter-card {
   position: absolute;
   inset: 0;
-  background: var(--ground);
+  background: var(--blue-800);
   z-index: 100;
   display: flex;
   flex-direction: column;
@@ -196,51 +223,54 @@
   font-family: var(--mono);
   font-size: 22px;
   letter-spacing: 0.2em;
-  color: var(--amber);
+  color: var(--blue-100);
   margin-bottom: 20px;
 }
 .chapter-card .title {
   font-size: 96px;
   font-weight: 900;
-  letter-spacing: -0.035em;
-  line-height: 1.02;
+  letter-spacing: -0.02em;
+  line-height: 1.04;
+  color: #ffffff;
 }
+.chapter-card .title .accent { color: var(--blue-200); }
 .chapter-card .rule {
-  height: 3px;
-  width: 120px;
-  background: var(--amber);
+  height: 5px;
+  width: 130px;
+  background: var(--green-fill);
   margin-top: 34px;
   transform-origin: 0 50%;
 }
 
-/* terminal */
+/* Terminal — bleibt dunkel */
 .term-win {
-  background: #0b0f15;
-  border: 1px solid var(--line);
-  border-radius: 16px;
+  background: var(--term-bg);
+  border: 1px solid var(--term-bar);
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  color: var(--term-ink);
+  box-shadow: var(--shadow);
 }
 .term-bar {
   display: flex;
   align-items: center;
   gap: 10px;
   padding: 14px 18px;
-  border-bottom: 1px solid var(--line);
-  background: #0e1218;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--term-bar);
 }
 .term-bar i {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--line);
+  background: rgba(255, 255, 255, 0.18);
   display: block;
 }
 .term-bar span {
   margin-left: 12px;
   font-family: var(--mono);
   font-size: 15px;
-  color: var(--muted);
+  color: var(--term-muted);
 }
 .term-body {
   padding: 30px 34px;
@@ -248,35 +278,37 @@
   font-size: 27px;
   line-height: 1.65;
   min-height: 200px;
+  color: var(--term-ink);
 }
-.term-body .prompt { color: var(--green); }
-.term-body .cmd { color: var(--ink); }
-.term-body .out { color: var(--muted); }
+.term-body .prompt { color: var(--green-fill); }
+.term-body .cmd { color: var(--term-ink); }
+.term-body .out { color: var(--term-muted); }
 .caret {
   display: inline-block;
   width: 14px;
   height: 30px;
-  background: var(--amber);
+  background: var(--green-fill);
   vertical-align: -4px;
   margin-left: 6px;
 }
 
-/* diff */
+/* Diff — dunkler Codeblock */
 .diff {
   font-family: var(--mono);
   font-size: 24px;
   line-height: 1.6;
-  background: #0b0f15;
-  border: 1px solid var(--line);
-  border-radius: 14px;
+  background: var(--term-bg);
+  color: var(--term-ink);
+  border: 1px solid var(--term-bar);
+  border-radius: 16px;
   padding: 24px 28px;
 }
 .diff .ln { display: block; white-space: pre; }
-.diff .add { color: var(--green); background: rgba(103, 217, 154, 0.08); }
-.diff .del { color: var(--red); background: rgba(255, 122, 122, 0.08); }
-.diff .ctx { color: var(--muted); }
+.diff .add { color: var(--green-fill); background: rgba(151, 191, 13, 0.12); }
+.diff .del { color: #ff9a9a; background: rgba(255, 154, 154, 0.10); }
+.diff .ctx { color: var(--term-muted); }
 
-/* chips */
+/* Chips */
 .chip {
   display: inline-flex;
   align-items: center;
@@ -287,28 +319,29 @@
   border: 1px solid var(--line);
   border-radius: 999px;
   color: var(--ink);
-  background: var(--panel);
+  background: #ffffff;
+  box-shadow: var(--shadow);
 }
-.chip.amber { border-color: rgba(245, 182, 63, 0.5); color: var(--amber); }
-.chip.blue { border-color: rgba(127, 178, 255, 0.5); color: var(--blue); }
-.chip.green { border-color: rgba(103, 217, 154, 0.5); color: var(--green); }
+.chip.amber { border-color: rgba(0, 104, 151, 0.5); color: var(--amber); }
+.chip.blue { border-color: rgba(0, 89, 128, 0.5); color: var(--blue); }
+.chip.green { border-color: rgba(63, 122, 47, 0.5); color: var(--green); }
 
-/* rails / grids */
+/* layout helpers */
 .row { display: flex; gap: 18px; align-items: center; }
 .col { display: flex; flex-direction: column; gap: 18px; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 
-/* glossary card that flies in */
+/* Glossar-Karte */
 .gcard {
   position: absolute;
   width: 360px;
-  background: var(--panel);
-  border: 1px solid rgba(245, 182, 63, 0.45);
-  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
   padding: 16px 20px;
   z-index: 30;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  box-shadow: var(--shadow);
 }
 .gcard .t {
   font-family: var(--mono);
@@ -318,28 +351,6 @@
   color: var(--amber);
 }
 .gcard .d { font-size: 19px; line-height: 1.35; color: var(--muted); margin-top: 4px; }
-
-/* captions */
-.cap-wrap {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 88px;
-  display: flex;
-  justify-content: center;
-  z-index: 80;
-}
-.cap {
-  font-family: var(--sans);
-  font-weight: 700;
-  font-size: 46px;
-  line-height: 1.25;
-  color: #ffffff;
-  text-align: center;
-  max-width: 1500px;
-  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
-  padding: 0 40px;
-}
 
 /* per-term glossary counter, top right */
 .counters {
@@ -371,9 +382,9 @@
 </style>
 <style>
 
-.bigwall { position:absolute; inset:0; padding:110px 80px 130px; display:grid; grid-template-columns:repeat(8,1fr); gap:12px; align-content:start; }
-.bigwall .w { border:1px solid var(--line); border-radius:10px; padding:14px 16px; font-family:var(--mono); font-size:18px; color:var(--ink); background:rgba(16,20,27,.6); white-space:nowrap; overflow:hidden; }
-.bigwall .w.hot { border-color:rgba(245,182,63,.6); color:var(--amber); }
+.bigwall { position:absolute; inset:0; padding:104px 80px 130px; display:grid; grid-template-columns:repeat(8,1fr); gap:10px; align-content:start; }
+.bigwall .w { border:1px solid var(--line); border-radius:14px; padding:12px 14px; font-family:var(--mono); font-size:15px; color:var(--ink); background:#ffffff; box-shadow:var(--shadow); white-space:nowrap; overflow:hidden; }
+.bigwall .w.hot { border-color:rgba(0,104,151,.5); color:var(--amber); }
 .take { display:flex; gap:26px; align-items:flex-start; margin-bottom:26px; }
 .take .n { font-family:var(--mono); font-size:28px; color:var(--amber); width:56px; flex:none; }
 .take .t { font-size:40px; line-height:1.25; }
@@ -388,14 +399,14 @@
 
   <div class="stage">
     <div class="clip" data-start="0.0" data-duration="7.00" data-track-index="1" id="b1">
-      <div id="b1-in" style="background:#07090d;padding:40px 44px;border-radius:20px;display:inline-block">
+      <div id="b1-in" style="background:#ffffff;padding:40px 44px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
         <div class="term">31 Begriffe</div>
         <div class="statement sm" style="font-size:58px;margin-top:10px">Die Wand ist voll.</div>
       </div>
     </div>
 
     <div class="clip" data-start="6.95" data-duration="20.05" data-track-index="2" id="b2">
-      <div id="b2-in" style="background:#07090d;padding:36px 44px;border-radius:20px;display:inline-block">
+      <div id="b2-in" style="background:#ffffff;padding:36px 44px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
         <div class="term">Mitnehmen</div>
         <div style="margin-top:22px">
           <div class="take"><div class="n">01</div><div class="t">Ein Agent = Modell + Werkzeuge + Schleife.</div></div>
@@ -406,7 +417,7 @@
     </div>
 
     <div class="clip" data-start="26.95" data-duration="7.30" data-track-index="3" id="b3">
-      <div id="b3-in" style="background:#07090d;padding:44px 50px;border-radius:22px;display:inline-block">
+      <div id="b3-in" style="background:#ffffff;padding:44px 50px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
         <div class="term" style="margin-bottom:16px">Das Glossar</div>
         <div class="endtitle">Was ist ein<br><span class="accent">Coding Agent?</span></div>
         <div class="def dim" style="margin-top:22px;font-size:26px">31 Begriffe · ein Beispiel · 13 Minuten</div>

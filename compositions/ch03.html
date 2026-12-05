@@ -1,19 +1,44 @@
 <template>
 <style>
-/* Shared design system for all scenes. Tokens + components. */
+/* Design system — Südtirolmobilität (sta.bz.it + suedtirolmobil.info)
+   Hell, kartenbasiert, Blau als Hauptfarbe, Lila als Statement-Akzent.
+   Code/Terminals bleiben bewusst dunkel. */
 :root {
-  --ground: #07090d;
-  --panel: #10141b;
-  --panel-2: #151a23;
-  --line: #232a36;
-  --ink: #f1f3f7;
-  --muted: #8b94a7;
-  --amber: #f5b63f;
-  --blue: #7fb2ff;
-  --green: #67d99a;
-  --red: #ff7a7a;
+  --ground: #ffffff;
+  --panel: #f5f8fa;
+  --panel-2: #e7eef1;
+  --line: #d6e1e5;
+  --ink: #0f2733;        /* gray-950 */
+  --muted: #4b6673;      /* gray-600  */
+
+  --amber: #006897;      /* primary accent (blue-700)  */
+  --blue: #005980;       /* blue-800, kleine Labels    */
+  --lilac: #a80a90;      /* Statement-Akzent           */
+  --green: #3f7a2f;      /* Textgrün, AA auf Weiß      */
+  --green-fill: #97bf0d; /* STA green-500 für Flächen  */
+  --red: #b3261e;
+
+  --blue-50: #ecf6fa;
+  --blue-100: #d4edf9;
+  --blue-200: #a9ddf4;
+  --blue-600: #007eb5;
+  --blue-700: #006897;
+  --blue-800: #005980;
+  --blue-950: #002f42;
+
+  --shadow: 0 0 0 1px rgba(42,66,77,.05), 0 1px 3px rgba(42,66,77,.1), 0 2px 4px rgba(42,66,77,.1), 0 4px 8px rgba(42,66,77,.1), 0 8px 16px rgba(42,66,77,.1);
+
   --mono: "JetBrains Mono", monospace;
-  --sans: "Inter", sans-serif;
+  --font-display: "Nunito", sans-serif;
+  --sans: "Nunito", sans-serif;
+}
+
+/* dunkle Komponenten (Code, Terminals) behalten eigene Farben */
+:root {
+  --term-bg: #0f2733;
+  --term-bar: #002f42;
+  --term-ink: #ecf6fa;
+  --term-muted: #8da6b3;
 }
 
 #root {
@@ -25,12 +50,12 @@
   overflow: hidden;
 }
 
-/* faint dot grid + vignette */
+/* feines Punktraster + sehr sanfter Verlauf */
 #root::before {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.045) 1px, transparent 0);
+  background-image: radial-gradient(circle at 1px 1px, rgba(15, 39, 51, 0.07) 1px, transparent 0);
   background-size: 48px 48px;
   pointer-events: none;
 }
@@ -38,7 +63,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 45%, transparent 40%, rgba(0, 0, 0, 0.55) 100%);
+  background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(15, 39, 51, 0.06) 100%);
   pointer-events: none;
 }
 
@@ -109,15 +134,16 @@
 
 /* type */
 .statement {
-  font-size: 104px;
+  font-size: 100px;
   font-weight: 900;
-  line-height: 1.03;
-  letter-spacing: -0.035em;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
   max-width: 1560px;
 }
-.statement.md { font-size: 82px; }
-.statement.sm { font-size: 64px; }
+.statement.md { font-size: 80px; }
+.statement.sm { font-size: 62px; }
 .accent { color: var(--amber); }
+.lilac { color: var(--lilac); }
 .blue { color: var(--blue); }
 .green { color: var(--green); }
 .red { color: var(--red); }
@@ -125,7 +151,7 @@
 
 .term {
   font-family: var(--mono);
-  font-size: 24px;
+  font-size: 26px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--amber);
@@ -140,14 +166,15 @@
 
 .mono { font-family: var(--mono); }
 
-/* cards */
+/* cards — STA-Kartenoptik */
 .card {
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: 28px;
   padding: 30px 34px;
+  box-shadow: var(--shadow);
 }
-.card.tight { padding: 18px 22px; }
+.card.tight { padding: 18px 22px; border-radius: 20px; }
 .card .h {
   font-family: var(--mono);
   font-size: 16px;
@@ -157,7 +184,7 @@
   margin-bottom: 10px;
 }
 
-/* glossary wall (background texture) */
+/* Glossar-Wand (Textur) */
 .wall {
   position: absolute;
   inset: 0;
@@ -166,12 +193,12 @@
   grid-template-columns: repeat(6, 1fr);
   gap: 12px;
   align-content: start;
-  opacity: 0.14;
+  opacity: 0.10;
   z-index: 1;
 }
 .wall .w {
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 12px 14px;
   font-family: var(--mono);
   font-size: 15px;
@@ -181,11 +208,11 @@
 }
 .wall .w b { color: var(--ink); font-weight: 400; }
 
-/* chapter card */
+/* Kapitelkarte — markenblauer Block */
 .chapter-card {
   position: absolute;
   inset: 0;
-  background: var(--ground);
+  background: var(--blue-800);
   z-index: 100;
   display: flex;
   flex-direction: column;
@@ -196,51 +223,54 @@
   font-family: var(--mono);
   font-size: 22px;
   letter-spacing: 0.2em;
-  color: var(--amber);
+  color: var(--blue-100);
   margin-bottom: 20px;
 }
 .chapter-card .title {
   font-size: 96px;
   font-weight: 900;
-  letter-spacing: -0.035em;
-  line-height: 1.02;
+  letter-spacing: -0.02em;
+  line-height: 1.04;
+  color: #ffffff;
 }
+.chapter-card .title .accent { color: var(--blue-200); }
 .chapter-card .rule {
-  height: 3px;
-  width: 120px;
-  background: var(--amber);
+  height: 5px;
+  width: 130px;
+  background: var(--green-fill);
   margin-top: 34px;
   transform-origin: 0 50%;
 }
 
-/* terminal */
+/* Terminal — bleibt dunkel */
 .term-win {
-  background: #0b0f15;
-  border: 1px solid var(--line);
-  border-radius: 16px;
+  background: var(--term-bg);
+  border: 1px solid var(--term-bar);
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  color: var(--term-ink);
+  box-shadow: var(--shadow);
 }
 .term-bar {
   display: flex;
   align-items: center;
   gap: 10px;
   padding: 14px 18px;
-  border-bottom: 1px solid var(--line);
-  background: #0e1218;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--term-bar);
 }
 .term-bar i {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--line);
+  background: rgba(255, 255, 255, 0.18);
   display: block;
 }
 .term-bar span {
   margin-left: 12px;
   font-family: var(--mono);
   font-size: 15px;
-  color: var(--muted);
+  color: var(--term-muted);
 }
 .term-body {
   padding: 30px 34px;
@@ -248,35 +278,37 @@
   font-size: 27px;
   line-height: 1.65;
   min-height: 200px;
+  color: var(--term-ink);
 }
-.term-body .prompt { color: var(--green); }
-.term-body .cmd { color: var(--ink); }
-.term-body .out { color: var(--muted); }
+.term-body .prompt { color: var(--green-fill); }
+.term-body .cmd { color: var(--term-ink); }
+.term-body .out { color: var(--term-muted); }
 .caret {
   display: inline-block;
   width: 14px;
   height: 30px;
-  background: var(--amber);
+  background: var(--green-fill);
   vertical-align: -4px;
   margin-left: 6px;
 }
 
-/* diff */
+/* Diff — dunkler Codeblock */
 .diff {
   font-family: var(--mono);
   font-size: 24px;
   line-height: 1.6;
-  background: #0b0f15;
-  border: 1px solid var(--line);
-  border-radius: 14px;
+  background: var(--term-bg);
+  color: var(--term-ink);
+  border: 1px solid var(--term-bar);
+  border-radius: 16px;
   padding: 24px 28px;
 }
 .diff .ln { display: block; white-space: pre; }
-.diff .add { color: var(--green); background: rgba(103, 217, 154, 0.08); }
-.diff .del { color: var(--red); background: rgba(255, 122, 122, 0.08); }
-.diff .ctx { color: var(--muted); }
+.diff .add { color: var(--green-fill); background: rgba(151, 191, 13, 0.12); }
+.diff .del { color: #ff9a9a; background: rgba(255, 154, 154, 0.10); }
+.diff .ctx { color: var(--term-muted); }
 
-/* chips */
+/* Chips */
 .chip {
   display: inline-flex;
   align-items: center;
@@ -287,28 +319,29 @@
   border: 1px solid var(--line);
   border-radius: 999px;
   color: var(--ink);
-  background: var(--panel);
+  background: #ffffff;
+  box-shadow: var(--shadow);
 }
-.chip.amber { border-color: rgba(245, 182, 63, 0.5); color: var(--amber); }
-.chip.blue { border-color: rgba(127, 178, 255, 0.5); color: var(--blue); }
-.chip.green { border-color: rgba(103, 217, 154, 0.5); color: var(--green); }
+.chip.amber { border-color: rgba(0, 104, 151, 0.5); color: var(--amber); }
+.chip.blue { border-color: rgba(0, 89, 128, 0.5); color: var(--blue); }
+.chip.green { border-color: rgba(63, 122, 47, 0.5); color: var(--green); }
 
-/* rails / grids */
+/* layout helpers */
 .row { display: flex; gap: 18px; align-items: center; }
 .col { display: flex; flex-direction: column; gap: 18px; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 
-/* glossary card that flies in */
+/* Glossar-Karte */
 .gcard {
   position: absolute;
   width: 360px;
-  background: var(--panel);
-  border: 1px solid rgba(245, 182, 63, 0.45);
-  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
   padding: 16px 20px;
   z-index: 30;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  box-shadow: var(--shadow);
 }
 .gcard .t {
   font-family: var(--mono);
@@ -318,28 +351,6 @@
   color: var(--amber);
 }
 .gcard .d { font-size: 19px; line-height: 1.35; color: var(--muted); margin-top: 4px; }
-
-/* captions */
-.cap-wrap {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 88px;
-  display: flex;
-  justify-content: center;
-  z-index: 80;
-}
-.cap {
-  font-family: var(--sans);
-  font-weight: 700;
-  font-size: 46px;
-  line-height: 1.25;
-  color: #ffffff;
-  text-align: center;
-  max-width: 1500px;
-  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
-  padding: 0 40px;
-}
 
 /* per-term glossary counter, top right */
 .counters {
@@ -375,20 +386,20 @@
 .cyc .cell { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px 22px; font-size:25px; line-height:1.25; }
 .cyc .cell .n { font-family:var(--mono); font-size:14px; letter-spacing:.16em; color:var(--amber); margin-bottom:6px; }
 .cyc .arrow { text-align:center; color:var(--amber); font-size:34px; }
-.cyc .badge { text-align:center; font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--amber); border:1px dashed rgba(245,182,63,.4); border-radius:12px; padding:12px 8px; line-height:1.4; }
+.cyc .badge { text-align:center; font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--amber); border:1px dashed rgba(0,104,151,.35); border-radius:12px; padding:12px 8px; line-height:1.4; }
 .mcpflow { display:flex; align-items:center; gap:22px; margin-top:26px; }
 .mcpflow .agent { width:290px; border:2px solid var(--amber); border-radius:16px; padding:18px 20px; background:var(--panel); }
 .mcpflow .agent b { font-size:24px; display:block; }
 .mcpflow .agent span { font-family:var(--mono); font-size:16px; color:var(--muted); }
-.mcpflow .link { width:56px; border-top:2px dashed #2a3342; }
+.mcpflow .link { width:56px; border-top:2px dashed #b8c8d1; }
 .mcpflow .socket { width:150px; height:150px; flex:none; border:2px solid var(--amber); border-radius:24px; display:flex; align-items:center; justify-content:center; font-family:var(--mono); font-size:26px; color:var(--amber); background:var(--panel); }
 .mcpflow .servers { display:flex; flex-direction:column; gap:12px; }
 .mcpflow .srv { border:1px solid var(--line); border-radius:12px; background:var(--panel); padding:10px 16px; }
 .mcpflow .srv b { display:block; font-size:21px; margin-bottom:2px; }
 .mcpflow .srv span { font-family:var(--mono); font-size:15px; color:var(--muted); }
-.mcpflow .srv.hot { border-color:rgba(245,182,63,.5); }
+.mcpflow .srv.hot { border-color:rgba(0,104,151,.40); }
 .mcpflow .srv .chip { font-size:20px; color:var(--ink); letter-spacing:0; }
-.callout { font-family:var(--mono); font-size:22px; background:#0b0f15; border:1px solid var(--line); border-radius:12px; padding:16px 20px; }
+.callout { font-family:var(--mono); font-size:22px; background:var(--term-bg); color:var(--term-ink); border:1px solid var(--term-bar); border-radius:16px; padding:16px 20px; }
 .callout .fn { color:var(--blue); }
 .callout .arg { color:var(--amber); }
 .callout .res { color:var(--green); }
@@ -405,10 +416,12 @@
   <div class="progress" id="progress"></div>
   <div class="counters" data-layout-ignore><div class="clip" id="cnt03-12" data-start="0.00" data-duration="14.80">Glossar 12 / 31</div><div class="clip" id="cnt03-13" data-start="14.80" data-duration="1.32">Glossar 13 / 31</div><div class="clip" id="cnt03-14" data-start="16.12" data-duration="18.80">Glossar 14 / 31</div><div class="clip" id="cnt03-15" data-start="34.92" data-duration="18.45">Glossar 15 / 31</div><div class="clip" id="cnt03-16" data-start="53.37" data-duration="15.02">Glossar 16 / 31</div><div class="clip" id="cnt03-17" data-start="68.39" data-duration="21.01">Glossar 17 / 31</div><div class="clip" id="cnt03-18" data-start="89.40" data-duration="15.98">Glossar 18 / 31</div><div class="clip" id="cnt03-19" data-start="105.38" data-duration="16.13">Glossar 19 / 31</div><div class="clip" id="cnt03-20" data-start="121.51" data-duration="8.62">Glossar 20 / 31</div><div class="clip" id="cnt03-21" data-start="130.13" data-duration="6.11">Glossar 21 / 31</div><div class="clip" id="cnt03-22" data-start="136.24" data-duration="7.46">Glossar 22 / 31</div></div>
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="chapter-card" id="cc" data-layout-allow-occlusion>
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="3.0" data-track-index="0">
+    <div id="cc-in">
     <div class="num">03 — Vom Chat zum Agenten</div>
     <div class="title">Der Unterschied:<br><span class="accent">Werkzeuge.</span></div>
     <div class="rule"></div>
+    </div>
   </div>
 
   <div class="stage">
@@ -420,7 +433,7 @@
             <div class="def" style="font-size:34px">Ein Berater<br>am Telefon.</div>
             <div class="mono dim" style="margin-top:18px;font-size:22px">erklärt — kann nicht anfassen</div>
           </div>
-          <div class="card" id="p2" style="border-color:rgba(245,182,63,.45)">
+          <div class="card" id="p2" style="border-color:rgba(0,104,151,.38)">
             <div class="h" style="color:var(--amber)">Agent</div>
             <div class="def" style="font-size:34px">Ein Kollege<br>mit Werkzeugen.</div>
             <div class="mono dim" style="margin-top:18px;font-size:22px">liest, ändert, testet, liefert</div>
@@ -553,8 +566,7 @@
 <script>
   const tl = gsap.timeline({ paused: true });
   tl.fromTo("#progress", {scaleX:0.220140}, {scaleX:0.401611, duration:143.70, ease:"none"}, 0);
-  tl.fromTo("#cc", {opacity:1}, {opacity:0,duration:0.5,ease:"power2.in"}, 2.50);
-  tl.set("#cc", {visibility:"hidden"}, 3.00);
+  tl.fromTo("#cc-in", {opacity:1}, {opacity:0,duration:0.5,ease:"power2.in"}, 2.50);
   tl.fromTo("#cc .rule", {scaleX:0}, {scaleX:1,duration:0.7,ease:"power3.out"}, 0.35);
   tl.fromTo("#b1-in > .grid2 > .card", {opacity:0,y:26}, {opacity:1,y:0,duration:0.5,stagger:0.4}, 3.16);
   tl.fromTo("#b1-in .statement", {opacity:0}, {opacity:1,duration:0.4}, 10.76);

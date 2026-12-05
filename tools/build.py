@@ -163,7 +163,7 @@ CH02_CSS = """
 .prob .bar i { display:block; height:100%; background: var(--amber); transform-origin:0 50%; }
 .tok { font-family:var(--mono); font-size:44px; display:flex; gap:6px; flex-wrap:wrap; }
 .tok span { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:6px 10px; }
-.tok span.hl { border-color: rgba(245,182,63,.55); color: var(--amber); }
+.tok span.hl { border-color: rgba(0,104,151,.45); color: var(--amber); }
 .mixer { display:flex; gap:8px; align-items:flex-end; height:210px; margin-top:14px; }
 .mixer .track { width:24px; height:210px; background:var(--panel-2); border-radius:6px; position:relative; }
 .mixer .track i { position:absolute; left:2px; right:2px; height:10px; background:var(--amber); border-radius:3px; display:block; }
@@ -176,12 +176,12 @@ CH02_CSS = """
 .nn .row .v { flex:0 0 70px; text-align:right; color:var(--muted); }
 .nn .row.near .bar i { background:var(--amber); }
 .nn .row.near .v { color:var(--amber); }
-.ctxbox { width: 880px; border: 2px dashed rgba(245,182,63,.5); border-radius: 16px; padding: 26px 30px; position: relative; }
+.ctxbox { width: 880px; border: 2px dashed rgba(0,104,151,.40); border-radius: 16px; padding: 26px 30px; position: relative; }
 .ctxbox .lbl { position:absolute; top:-16px; left:24px; background:var(--ground); padding:0 12px; font-family:var(--mono); font-size:16px; letter-spacing:.12em; color:var(--amber); text-transform:uppercase; }
 .ctxline { font-size:26px; line-height:1.5; color:var(--ink); }
 .ctxline.out { color: var(--muted); opacity:.35; }
 .bubble { border-radius: 18px; padding: 22px 28px; font-size: 28px; line-height: 1.4; max-width: 720px; }
-.bubble.sys { background: rgba(127,178,255,.10); border: 1px solid rgba(127,178,255,.4); }
+.bubble.sys { background: var(--blue-50); border: 1px solid var(--blue-200); }
 .bubble.usr { background: var(--panel); border: 1px solid var(--line); margin-left:auto; }
 .bubble .who { font-family: var(--mono); font-size: 15px; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 8px; color: var(--muted); }
 .dial { position: relative; width: 640px; height: 90px; }
@@ -220,10 +220,12 @@ def ch02(start: float, dur: float, total: float):
 {chrome("02 / Grundlagen", "")}
 {cnt}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="chapter-card" id="cc" data-layout-allow-occlusion>
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
+    <div id="cc-in">
     <div class="num">02 — Grundlagen</div>
     <div class="title">Vom nächsten Wort<br>zum <span class="accent">Werkzeug.</span></div>
     <div class="rule"></div>
+    </div>
   </div>
 
   <div class="stage">
@@ -248,7 +250,7 @@ def ch02(start: float, dur: float, total: float):
             <div class="def" style="font-size:32px">Muster aus Milliarden<br>von Texten lernen.</div>
             <div class="mono" style="margin-top:26px;font-size:22px;color:var(--muted)">Daten → Gewichte</div>
           </div>
-          <div class="card" id="b2-st" style="border-color:rgba(245,182,63,.45)">
+          <div class="card" id="b2-st" style="border-color:rgba(0,104,151,.38)">
             <div class="h" style="color:var(--amber)">Wissensstichtag</div>
             <div class="def" style="font-size:32px">Was danach passiert ist,<br>kennt das Modell nicht.</div>
             <div class="mono" style="margin-top:26px;font-size:22px;color:var(--muted)">Training hat ein Ende</div>
@@ -345,8 +347,7 @@ def ch02(start: float, dur: float, total: float):
 
     tl: list[str] = []
     progress(tl, start, dur, total)
-    tl.append(f'tl.fromTo("#cc", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
-    tl.append(f'tl.set("#cc", {{visibility:"hidden"}}, {CARD:.2f});')
+    tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b1-in .statement", {{opacity:0,y:30}}, {{opacity:1,y:0,duration:0.55}}, {t(0):.2f});')
     tl.append(f'tl.fromTo("#b1d", {{opacity:0}}, {{opacity:1,duration:0.4}}, {t(1):.2f});')
@@ -387,20 +388,20 @@ CH03_CSS = """
 .cyc .cell { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px 22px; font-size:25px; line-height:1.25; }
 .cyc .cell .n { font-family:var(--mono); font-size:14px; letter-spacing:.16em; color:var(--amber); margin-bottom:6px; }
 .cyc .arrow { text-align:center; color:var(--amber); font-size:34px; }
-.cyc .badge { text-align:center; font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--amber); border:1px dashed rgba(245,182,63,.4); border-radius:12px; padding:12px 8px; line-height:1.4; }
+.cyc .badge { text-align:center; font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--amber); border:1px dashed rgba(0,104,151,.35); border-radius:12px; padding:12px 8px; line-height:1.4; }
 .mcpflow { display:flex; align-items:center; gap:22px; margin-top:26px; }
 .mcpflow .agent { width:290px; border:2px solid var(--amber); border-radius:16px; padding:18px 20px; background:var(--panel); }
 .mcpflow .agent b { font-size:24px; display:block; }
 .mcpflow .agent span { font-family:var(--mono); font-size:16px; color:var(--muted); }
-.mcpflow .link { width:56px; border-top:2px dashed #2a3342; }
+.mcpflow .link { width:56px; border-top:2px dashed #b8c8d1; }
 .mcpflow .socket { width:150px; height:150px; flex:none; border:2px solid var(--amber); border-radius:24px; display:flex; align-items:center; justify-content:center; font-family:var(--mono); font-size:26px; color:var(--amber); background:var(--panel); }
 .mcpflow .servers { display:flex; flex-direction:column; gap:12px; }
 .mcpflow .srv { border:1px solid var(--line); border-radius:12px; background:var(--panel); padding:10px 16px; }
 .mcpflow .srv b { display:block; font-size:21px; margin-bottom:2px; }
 .mcpflow .srv span { font-family:var(--mono); font-size:15px; color:var(--muted); }
-.mcpflow .srv.hot { border-color:rgba(245,182,63,.5); }
+.mcpflow .srv.hot { border-color:rgba(0,104,151,.40); }
 .mcpflow .srv .chip { font-size:20px; color:var(--ink); letter-spacing:0; }
-.callout { font-family:var(--mono); font-size:22px; background:#0b0f15; border:1px solid var(--line); border-radius:12px; padding:16px 20px; }
+.callout { font-family:var(--mono); font-size:22px; background:var(--term-bg); color:var(--term-ink); border:1px solid var(--term-bar); border-radius:16px; padding:16px 20px; }
 .callout .fn { color:var(--blue); }
 .callout .arg { color:var(--amber); }
 .callout .res { color:var(--green); }
@@ -429,10 +430,12 @@ def ch03(start: float, dur: float, total: float):
 {chrome("03 / Vom Chat zum Agenten", "")}
 {cnt}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="chapter-card" id="cc" data-layout-allow-occlusion>
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
+    <div id="cc-in">
     <div class="num">03 — Vom Chat zum Agenten</div>
     <div class="title">Der Unterschied:<br><span class="accent">Werkzeuge.</span></div>
     <div class="rule"></div>
+    </div>
   </div>
 
   <div class="stage">
@@ -444,7 +447,7 @@ def ch03(start: float, dur: float, total: float):
             <div class="def" style="font-size:34px">Ein Berater<br>am Telefon.</div>
             <div class="mono dim" style="margin-top:18px;font-size:22px">erklärt — kann nicht anfassen</div>
           </div>
-          <div class="card" id="p2" style="border-color:rgba(245,182,63,.45)">
+          <div class="card" id="p2" style="border-color:rgba(0,104,151,.38)">
             <div class="h" style="color:var(--amber)">Agent</div>
             <div class="def" style="font-size:34px">Ein Kollege<br>mit Werkzeugen.</div>
             <div class="mono dim" style="margin-top:18px;font-size:22px">liest, ändert, testet, liefert</div>
@@ -576,8 +579,7 @@ def ch03(start: float, dur: float, total: float):
 
     tl: list[str] = []
     progress(tl, start, dur, total)
-    tl.append(f'tl.fromTo("#cc", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
-    tl.append(f'tl.set("#cc", {{visibility:"hidden"}}, {CARD:.2f});')
+    tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b1-in > .grid2 > .card", {{opacity:0,y:26}}, {{opacity:1,y:0,duration:0.5,stagger:0.4}}, {t(0):.2f});')
     tl.append(f'tl.fromTo("#b1-in .statement", {{opacity:0}}, {{opacity:1,duration:0.4}}, {t(2):.2f});')
@@ -647,10 +649,12 @@ def ch04(start: float, dur: float, total: float):
 {chrome("04 / Anatomie", "")}
 {cnt}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="chapter-card" id="cc" data-layout-allow-occlusion>
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
+    <div id="cc-in">
     <div class="num">04 — Anatomie</div>
     <div class="title">Innenleben eines<br><span class="accent">Coding Agent.</span></div>
     <div class="rule"></div>
+    </div>
   </div>
 
   <div class="stage">
@@ -747,9 +751,9 @@ def ch04(start: float, dur: float, total: float):
         <div class="term">Subagents</div>
         <div class="sub" style="margin-top:20px">
           <svg width="1200" height="380" viewBox="0 0 1200 380">
-            <line x1="265" y1="185" x2="470" y2="58" stroke="#2a3342" stroke-width="3"/>
-            <line x1="265" y1="185" x2="470" y2="188" stroke="#2a3342" stroke-width="3"/>
-            <line x1="265" y1="185" x2="470" y2="318" stroke="#2a3342" stroke-width="3"/>
+            <line x1="265" y1="185" x2="470" y2="58" stroke="#b8c8d1" stroke-width="3"/>
+            <line x1="265" y1="185" x2="470" y2="188" stroke="#b8c8d1" stroke-width="3"/>
+            <line x1="265" y1="185" x2="470" y2="318" stroke="#b8c8d1" stroke-width="3"/>
           </svg>
           <div class="main" style="top:135px">Hauptagent</div>
           <div class="help" style="left:470px;top:10px"><div>Suche alle Aufrufe von <span class="mono accent">login()</span></div></div>
@@ -764,7 +768,7 @@ def ch04(start: float, dur: float, total: float):
         <div class="term">Hooks · Skills</div>
         <div class="row" style="margin-top:22px;gap:14px">
           <span class="chip blue" id="ch-hooks">Hooks</span><span class="chip blue" id="ch-skills">Skills</span>
-          <span class="chip" id="ch-comp" style="border-color:rgba(245,182,63,.45);color:var(--amber)">Kontextkompression</span>
+          <span class="chip" id="ch-comp" style="border-color:rgba(0,104,151,.38);color:var(--amber)">Kontextkompression</span>
         </div>
         <div class="statement sm" style="margin-top:36px;font-size:50px">Ein Skill sagt dem Agenten,<br>wie euer <span class="accent">Lint-Stil</span> aussieht.</div>
         <div class="def dim" id="b8-def" style="margin-top:18px;font-size:24px">Einmal beschrieben — immer angewendet.</div>
@@ -784,8 +788,7 @@ def ch04(start: float, dur: float, total: float):
 
     tl: list[str] = []
     progress(tl, start, dur, total)
-    tl.append(f'tl.fromTo("#cc", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
-    tl.append(f'tl.set("#cc", {{visibility:"hidden"}}, {CARD:.2f});')
+    tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b1-in .card", {{opacity:0,y:24}}, {{opacity:1,y:0,duration:0.5}}, {t(0)+0.1:.2f});')
     tl.append(f'tl.fromTo("#b1-in > div:nth-of-type(2)", {{opacity:0,y:20}}, {{opacity:1,y:0,duration:0.45}}, {t(4):.2f});')
@@ -825,7 +828,7 @@ CH05_CSS = """
 .prod .p { border:1px solid var(--line); border-radius:14px; background:var(--panel); padding:18px 20px; }
 .prod .p b { display:block; font-size:26px; font-weight:700; margin-bottom:6px; }
 .prod .p span { font-family:var(--mono); font-size:18px; color:var(--muted); }
-.cmd { font-family:var(--mono); font-size:22px; background:#0b0f15; border:1px solid var(--line); border-radius:12px; padding:18px 22px; }
+.cmd { font-family:var(--mono); font-size:22px; background:var(--term-bg); color:var(--term-ink); border:1px solid var(--term-bar); border-radius:16px; padding:18px 22px; }
 .cmd .p { color:var(--green); }
 """
 
@@ -837,10 +840,12 @@ def ch05(start: float, dur: float, total: float):
     body = f"""  {wall(TERMS)}
 {chrome("05 / Landschaft", "")}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="chapter-card" id="cc" data-layout-allow-occlusion>
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
+    <div id="cc-in">
     <div class="num">05 — Landschaft</div>
     <div class="title">Der Markt.<br><span class="accent">Stand Dezember 2026.</span></div>
     <div class="rule"></div>
+    </div>
   </div>
 
   <div class="stage">
@@ -983,8 +988,7 @@ def ch05(start: float, dur: float, total: float):
 
     tl: list[str] = []
     progress(tl, start, dur, total)
-    tl.append(f'tl.fromTo("#cc", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
-    tl.append(f'tl.set("#cc", {{visibility:"hidden"}}, {CARD:.2f});')
+    tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b0-in", {{opacity:0,y:22}}, {{opacity:1,y:0,duration:0.45}}, {t(0):.2f});')
     tl.append(f'tl.to("#b0-in", {{opacity:0,duration:0.3}}, {t(2)-0.35:.2f});')
@@ -1021,7 +1025,7 @@ TERMS = ["LLM","Token","Training","Inferenz","Parameter","Kontextfenster","Embed
 
 # ---------------------------------------------------------------- chapter 06
 CH06_CSS = """
-.ticket { background:#0e1218; border:1px solid var(--line); border-left:4px solid var(--amber); border-radius:14px; padding:26px 30px; max-width:1150px; }
+.ticket { background:var(--panel); border:1px solid var(--line); border-left:6px solid var(--amber); border-radius:28px; padding:28px 32px; max-width:1150px; box-shadow:var(--shadow); }
 .ticket .id { font-family:var(--mono); font-size:17px; color:var(--muted); letter-spacing:.1em; }
 .ticket h3 { font-size:36px; margin:8px 0 14px; font-weight:800; letter-spacing:-.02em; }
 .ticket p { font-size:24px; line-height:1.5; color:var(--muted); margin:0 0 8px; }
@@ -1039,10 +1043,12 @@ def ch06(start: float, dur: float, total: float):
     body = f"""  {wall(TERMS)}
 {chrome("06 / Praxis", "")}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="chapter-card" id="cc" data-layout-allow-occlusion>
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
+    <div id="cc-in">
     <div class="num">06 — Praxis</div>
     <div class="title">Der Login-Bug.<br><span class="accent">Ein Durchlauf.</span></div>
     <div class="rule"></div>
+    </div>
   </div>
 
   <div class="stage">
@@ -1100,13 +1106,13 @@ def ch06(start: float, dur: float, total: float):
 
     <div class="clip" data-start="{t(15)-0.05:.2f}" data-duration="{t(18)-t(15)+0.05:.2f}" data-track-index="4" id="b4">
       <div id="b4-in" class="grid2">
-        <div class="card" style="border-color:rgba(103,217,154,.35)">
+        <div class="card" style="border-color:rgba(63,122,47,.35)">
           <div class="h green">Gut geeignet</div>
           <div class="col" style="gap:8px;font-size:26px;margin-top:8px">
             <div>Boilerplate</div><div>Tests schreiben</div><div>Refactorings</div><div>Klare Bugs</div><div>Migrationen</div>
           </div>
         </div>
-        <div class="card" style="border-color:rgba(255,122,122,.35)">
+        <div class="card" style="border-color:rgba(179,38,30,.3)">
           <div class="h red">Vorsicht</div>
           <div class="col" style="gap:8px;font-size:26px;margin-top:8px">
             <div>Architektur</div><div>Sicherheitscode</div><div>Unklare Anforderungen</div>
@@ -1136,8 +1142,7 @@ def ch06(start: float, dur: float, total: float):
 
     tl: list[str] = []
     progress(tl, start, dur, total)
-    tl.append(f'tl.fromTo("#cc", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
-    tl.append(f'tl.set("#cc", {{visibility:"hidden"}}, {CARD:.2f});')
+    tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b1-in .ticket", {{opacity:0,y:22}}, {{opacity:1,y:0,duration:0.5}}, {t(0):.2f});')
     tl.append(f'tl.to("#b1-in", {{opacity:0,duration:0.3}}, {t(6)-0.35:.2f});')
@@ -1160,9 +1165,9 @@ def ch06(start: float, dur: float, total: float):
 
 # ---------------------------------------------------------------- chapter 07
 CH07_CSS = """
-.bigwall { position:absolute; inset:0; padding:110px 80px 130px; display:grid; grid-template-columns:repeat(8,1fr); gap:12px; align-content:start; }
-.bigwall .w { border:1px solid var(--line); border-radius:10px; padding:14px 16px; font-family:var(--mono); font-size:18px; color:var(--ink); background:rgba(16,20,27,.6); white-space:nowrap; overflow:hidden; }
-.bigwall .w.hot { border-color:rgba(245,182,63,.6); color:var(--amber); }
+.bigwall { position:absolute; inset:0; padding:104px 80px 130px; display:grid; grid-template-columns:repeat(8,1fr); gap:10px; align-content:start; }
+.bigwall .w { border:1px solid var(--line); border-radius:14px; padding:12px 14px; font-family:var(--mono); font-size:15px; color:var(--ink); background:#ffffff; box-shadow:var(--shadow); white-space:nowrap; overflow:hidden; }
+.bigwall .w.hot { border-color:rgba(0,104,151,.5); color:var(--amber); }
 .take { display:flex; gap:26px; align-items:flex-start; margin-bottom:26px; }
 .take .n { font-family:var(--mono); font-size:28px; color:var(--amber); width:56px; flex:none; }
 .take .t { font-size:40px; line-height:1.25; }
@@ -1183,14 +1188,14 @@ def ch07(start: float, dur: float, total: float):
 
   <div class="stage">
     <div class="clip" data-start="0.0" data-duration="{t(2):.2f}" data-track-index="1" id="b1">
-      <div id="b1-in" style="background:#07090d;padding:40px 44px;border-radius:20px;display:inline-block">
+      <div id="b1-in" style="background:#ffffff;padding:40px 44px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
         <div class="term">31 Begriffe</div>
         <div class="statement sm" style="font-size:58px;margin-top:10px">Die Wand ist voll.</div>
       </div>
     </div>
 
     <div class="clip" data-start="{t(2)-0.05:.2f}" data-duration="{t(7)-t(2)+0.05:.2f}" data-track-index="2" id="b2">
-      <div id="b2-in" style="background:#07090d;padding:36px 44px;border-radius:20px;display:inline-block">
+      <div id="b2-in" style="background:#ffffff;padding:36px 44px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
         <div class="term">Mitnehmen</div>
         <div style="margin-top:22px">
           <div class="take"><div class="n">01</div><div class="t">Ein Agent = Modell + Werkzeuge + Schleife.</div></div>
@@ -1201,7 +1206,7 @@ def ch07(start: float, dur: float, total: float):
     </div>
 
     <div class="clip" data-start="{t(7)-0.05:.2f}" data-duration="{dur-(t(7)-0.05):.2f}" data-track-index="3" id="b3">
-      <div id="b3-in" style="background:#07090d;padding:44px 50px;border-radius:22px;display:inline-block">
+      <div id="b3-in" style="background:#ffffff;padding:44px 50px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
         <div class="term" style="margin-bottom:16px">Das Glossar</div>
         <div class="endtitle">Was ist ein<br><span class="accent">Coding Agent?</span></div>
         <div class="def dim" style="margin-top:22px;font-size:26px">31 Begriffe · ein Beispiel · 13 Minuten</div>
@@ -1261,6 +1266,9 @@ def main():
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1920, height=1080" />
     <title>Was ist ein Coding Agent? — Das Glossar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
   </head>
   <body>
