@@ -1,6 +1,6 @@
 # Was ist ein Coding Agent? — Projektnotizen
 
-Ein 13-minütiges Erklärvideo (16:9, 1920×1080, deutsch) mit 31 Begriffen, einem
+Ein gut 15-minütiges Erklärvideo (16:9, 1920×1080, deutsch) mit 50 Begriffen, einem
 durchgehenden Praxisbeispiel (Login-Bug) und einer wachsenden Glossar-Wand.
 
 ## Struktur

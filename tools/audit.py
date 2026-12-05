@@ -5,9 +5,8 @@ from timing import sent_times, load_sentences
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 META = {m["id"]: m for m in json.loads((ROOT / "tools" / "chapters.json").read_text())}
-AUDIO = {"ch01": 35.65, "ch02": 134.07, "ch03": 140.11, "ch04": 155.65,
-         "ch05": 173.24, "ch06": 99.30, "ch07": 33.45}
-
+AUDIO = {"ch01": 35.65, "ch02": 162.735, "ch03": 188.654, "ch04": 178.754,
+         "ch05": 173.24, "ch06": 109.194, "ch07": 33.45}
 def sentence_at(sents, t):
     best = sents[0]
     for s in sents:

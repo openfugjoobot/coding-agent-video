@@ -1,1880 +1,2324 @@
 [
   {
     "text": "Ein",
-    "start": 0.16,
-    "end": 0.24,
+    "start": 0.22,
+    "end": 0.25,
     "id": "w0"
   },
   {
     "text": "Chatbot",
-    "start": 0.24,
-    "end": 0.79,
+    "start": 0.25,
+    "end": 0.84,
     "id": "w1"
   },
   {
     "text": "ist",
-    "start": 0.79,
-    "end": 1.03,
+    "start": 0.84,
+    "end": 1.08,
     "id": "w2"
   },
   {
     "text": "ein",
-    "start": 1.03,
-    "end": 1.27,
+    "start": 1.14,
+    "end": 1.34,
     "id": "w3"
   },
   {
     "text": "Berater",
-    "start": 1.27,
-    "end": 1.82,
+    "start": 1.34,
+    "end": 1.93,
     "id": "w4"
   },
   {
     "text": "am",
-    "start": 1.82,
-    "end": 1.97,
+    "start": 1.93,
+    "end": 2.1,
     "id": "w5"
   },
   {
     "text": "Telefon.",
-    "start": 1.98,
-    "end": 2.72,
+    "start": 2.1,
+    "end": 2.69,
     "id": "w6"
   },
   {
     "text": "Er",
-    "start": 2.72,
-    "end": 2.96,
+    "start": 2.69,
+    "end": 3.22,
     "id": "w7"
   },
   {
     "text": "kann",
-    "start": 2.96,
-    "end": 3.26,
+    "start": 3.22,
+    "end": 3.47,
     "id": "w8"
   },
   {
     "text": "dir",
-    "start": 3.26,
-    "end": 3.4,
+    "start": 3.48,
+    "end": 3.66,
     "id": "w9"
   },
   {
     "text": "erklären,",
-    "start": 3.56,
-    "end": 4.28,
+    "start": 3.78,
+    "end": 4.5,
     "id": "w10"
   },
   {
     "text": "wie",
-    "start": 4.28,
-    "end": 4.46,
+    "start": 4.54,
+    "end": 4.75,
     "id": "w11"
   },
   {
     "text": "du",
-    "start": 4.47,
-    "end": 4.6,
+    "start": 4.77,
+    "end": 4.91,
     "id": "w12"
   },
   {
     "text": "den",
-    "start": 4.6,
-    "end": 4.79,
+    "start": 4.92,
+    "end": 5.16,
     "id": "w13"
   },
   {
     "text": "Bug",
-    "start": 4.79,
-    "end": 4.94,
+    "start": 5.16,
+    "end": 5.27,
     "id": "w14"
   },
   {
-    "text": "findest,",
-    "start": 4.99,
-    "end": 5.52,
+    "text": "findest.",
+    "start": 5.39,
+    "end": 6,
     "id": "w15"
   },
   {
-    "text": "aber",
-    "start": 5.71,
-    "end": 5.89,
+    "text": "Aber",
+    "start": 6.18,
+    "end": 6.23,
     "id": "w16"
   },
   {
     "text": "er",
-    "start": 6.02,
-    "end": 6.03,
+    "start": 6.23,
+    "end": 6.34,
     "id": "w17"
   },
   {
     "text": "kann",
-    "start": 6.03,
-    "end": 6.32,
+    "start": 6.34,
+    "end": 6.55,
     "id": "w18"
   },
   {
-    "text": "dir",
-    "start": 6.32,
-    "end": 6.51,
+    "text": "ihn",
+    "start": 6.58,
+    "end": 6.66,
     "id": "w19"
   },
   {
     "text": "nicht",
-    "start": 6.57,
-    "end": 6.8,
+    "start": 6.78,
+    "end": 7.03,
     "id": "w20"
   },
   {
     "text": "selbst",
-    "start": 6.8,
-    "end": 7.09,
+    "start": 7.03,
+    "end": 7.38,
     "id": "w21"
   },
   {
     "text": "beheben.",
-    "start": 7.09,
-    "end": 7.58,
+    "start": 7.38,
+    "end": 7.97,
     "id": "w22"
   },
   {
     "text": "Der",
-    "start": 7.76,
-    "end": 7.84,
+    "start": 8.22,
+    "end": 8.25,
     "id": "w23"
   },
   {
     "text": "Unterschied",
-    "start": 7.84,
-    "end": 8.74,
+    "start": 8.25,
+    "end": 9.16,
     "id": "w24"
   },
   {
     "text": "zum",
-    "start": 8.74,
-    "end": 8.98,
+    "start": 9.16,
+    "end": 9.38,
     "id": "w25"
   },
   {
     "text": "Agenten",
-    "start": 8.98,
-    "end": 9.55,
+    "start": 9.41,
+    "end": 9.97,
     "id": "w26"
   },
   {
     "text": "ist",
-    "start": 9.55,
-    "end": 9.74,
+    "start": 10.01,
+    "end": 10.24,
     "id": "w27"
   },
   {
     "text": "der",
-    "start": 9.79,
-    "end": 9.97,
+    "start": 10.24,
+    "end": 10.48,
     "id": "w28"
   },
   {
     "text": "Zugriff",
-    "start": 10.09,
-    "end": 10.59,
+    "start": 10.48,
+    "end": 10.98,
     "id": "w29"
   },
   {
     "text": "auf",
-    "start": 10.62,
-    "end": 10.83,
+    "start": 11.14,
+    "end": 11.26,
     "id": "w30"
   },
   {
-    "text": "Werkzeuge,",
-    "start": 10.83,
-    "end": 11.8,
+    "text": "Werkzeuge.",
+    "start": 11.26,
+    "end": 12,
     "id": "w31"
   },
   {
-    "text": "Tool-Use,",
-    "start": 11.8,
-    "end": 12.88,
+    "text": "Tool",
+    "start": 12.22,
+    "end": 12.42,
     "id": "w32"
   },
   {
-    "text": "auch",
-    "start": 12.88,
-    "end": 13.12,
+    "text": "use,",
+    "start": 12.42,
+    "end": 12.9,
     "id": "w33"
   },
   {
-    "text": "Function-Calling",
-    "start": 13.12,
-    "end": 14.08,
+    "text": "auch",
+    "start": 12.94,
+    "end": 13.36,
     "id": "w34"
   },
   {
-    "text": "genannt.",
-    "start": 14.24,
-    "end": 15.08,
+    "text": "Function",
+    "start": 13.36,
+    "end": 14.19,
     "id": "w35"
   },
   {
-    "text": "Das",
-    "start": 15.24,
-    "end": 15.26,
+    "text": "Calling",
+    "start": 14.19,
+    "end": 14.56,
     "id": "w36"
   },
   {
-    "text": "Modell",
-    "start": 15.26,
-    "end": 15.62,
+    "text": "genannt.",
+    "start": 15.14,
+    "end": 16,
     "id": "w37"
   },
   {
-    "text": "bekommt",
-    "start": 15.62,
-    "end": 16.01,
+    "text": "Das",
+    "start": 16,
+    "end": 16.22,
     "id": "w38"
   },
   {
-    "text": "eine",
-    "start": 16.07,
-    "end": 16.29,
+    "text": "Modell",
+    "start": 16.22,
+    "end": 16.63,
     "id": "w39"
   },
   {
-    "text": "Liste",
-    "start": 16.29,
-    "end": 16.59,
+    "text": "bekommt",
+    "start": 16.63,
+    "end": 17.08,
     "id": "w40"
   },
   {
-    "text": "von",
-    "start": 16.59,
-    "end": 16.77,
+    "text": "eine",
+    "start": 17.14,
+    "end": 17.43,
     "id": "w41"
   },
   {
-    "text": "Werkzeugen.",
-    "start": 16.77,
-    "end": 17.6,
+    "text": "Liste",
+    "start": 17.43,
+    "end": 17.79,
     "id": "w42"
   },
   {
-    "text": "Datei",
-    "start": 17.76,
-    "end": 17.94,
+    "text": "von",
+    "start": 17.79,
+    "end": 17.97,
     "id": "w43"
   },
   {
-    "text": "lesen,",
-    "start": 17.99,
-    "end": 18.51,
+    "text": "Werkzeugen.",
+    "start": 18.01,
+    "end": 19,
     "id": "w44"
   },
   {
-    "text": "Befehl",
-    "start": 18.51,
-    "end": 18.96,
+    "text": "Datei",
+    "start": 19.22,
+    "end": 19.46,
     "id": "w45"
   },
   {
-    "text": "ausführen,",
-    "start": 18.96,
-    "end": 19.8,
+    "text": "lesen,",
+    "start": 19.48,
+    "end": 20.17,
     "id": "w46"
   },
   {
-    "text": "im",
-    "start": 19.8,
-    "end": 19.95,
+    "text": "Befehl",
+    "start": 20.17,
+    "end": 20.75,
     "id": "w47"
   },
   {
-    "text": "Web",
-    "start": 19.95,
-    "end": 20.17,
+    "text": "ausführen,",
+    "start": 20.75,
+    "end": 21.68,
     "id": "w48"
   },
   {
-    "text": "suchen",
-    "start": 20.17,
-    "end": 20.65,
+    "text": "im",
+    "start": 21.91,
+    "end": 21.98,
     "id": "w49"
   },
   {
-    "text": "und",
-    "start": 20.82,
-    "end": 20.88,
+    "text": "Web",
+    "start": 22.14,
+    "end": 22.32,
     "id": "w50"
   },
   {
-    "text": "darf",
-    "start": 20.88,
-    "end": 21.19,
+    "text": "suchen.",
+    "start": 22.32,
+    "end": 23,
     "id": "w51"
   },
   {
-    "text": "sie",
-    "start": 21.19,
-    "end": 21.37,
+    "text": "Und",
+    "start": 23.22,
+    "end": 23.28,
     "id": "w52"
   },
   {
-    "text": "aufrufen.",
-    "start": 21.45,
-    "end": 22.44,
+    "text": "darf",
+    "start": 23.28,
+    "end": 23.66,
     "id": "w53"
   },
   {
-    "text": "Es",
-    "start": 22.44,
-    "end": 22.6,
+    "text": "sie",
+    "start": 23.66,
+    "end": 23.9,
     "id": "w54"
   },
   {
-    "text": "sagt",
-    "start": 22.6,
-    "end": 22.87,
+    "text": "aufrufen.",
+    "start": 23.94,
+    "end": 24.97,
     "id": "w55"
   },
   {
-    "text": "nicht,",
-    "start": 22.87,
-    "end": 23.37,
+    "text": "Es",
+    "start": 24.97,
+    "end": 25.22,
     "id": "w56"
   },
   {
-    "text": "hier",
-    "start": 23.43,
-    "end": 23.67,
+    "text": "sagt",
+    "start": 25.22,
+    "end": 25.39,
     "id": "w57"
   },
   {
-    "text": "ist",
-    "start": 23.67,
-    "end": 23.89,
+    "text": "nicht,",
+    "start": 25.39,
+    "end": 25.85,
     "id": "w58"
   },
   {
-    "text": "der",
-    "start": 23.89,
-    "end": 24.1,
+    "text": "hier",
+    "start": 25.85,
+    "end": 26.08,
     "id": "w59"
   },
   {
-    "text": "Code,",
-    "start": 24.11,
-    "end": 24.54,
+    "text": "ist",
+    "start": 26.14,
+    "end": 26.31,
     "id": "w60"
   },
   {
-    "text": "es",
-    "start": 24.58,
-    "end": 24.68,
+    "text": "der",
+    "start": 26.31,
+    "end": 26.5,
     "id": "w61"
   },
   {
-    "text": "sagt,",
-    "start": 24.68,
-    "end": 25.09,
+    "text": "Code.",
+    "start": 26.54,
+    "end": 26.97,
     "id": "w62"
   },
   {
-    "text": "führe",
-    "start": 25.11,
-    "end": 25.47,
+    "text": "Es",
+    "start": 26.97,
+    "end": 27.22,
     "id": "w63"
   },
   {
-    "text": "diesen",
-    "start": 25.66,
-    "end": 25.91,
+    "text": "sagt,",
+    "start": 27.22,
+    "end": 27.66,
     "id": "w64"
   },
   {
-    "text": "Befehl",
-    "start": 25.91,
-    "end": 26.33,
+    "text": "führe",
+    "start": 27.78,
+    "end": 28.24,
     "id": "w65"
   },
   {
-    "text": "aus.",
-    "start": 26.33,
-    "end": 26.9,
+    "text": "diesen",
+    "start": 28.24,
+    "end": 28.82,
     "id": "w66"
   },
   {
-    "text": "Das",
-    "start": 27.06,
-    "end": 27.14,
+    "text": "Befehl",
+    "start": 28.82,
+    "end": 29.27,
     "id": "w67"
   },
   {
-    "text": "Programm",
-    "start": 27.14,
-    "end": 27.79,
+    "text": "aus.",
+    "start": 29.39,
+    "end": 29.69,
     "id": "w68"
   },
   {
-    "text": "führt",
-    "start": 27.79,
-    "end": 28.17,
+    "text": "Das",
+    "start": 30.22,
+    "end": 30.27,
     "id": "w69"
   },
   {
-    "text": "ihn",
-    "start": 28.23,
-    "end": 28.44,
+    "text": "Programm",
+    "start": 30.27,
+    "end": 30.99,
     "id": "w70"
   },
   {
-    "text": "aus",
-    "start": 28.47,
-    "end": 28.68,
+    "text": "führt",
+    "start": 30.99,
+    "end": 31.44,
     "id": "w71"
   },
   {
-    "text": "und",
-    "start": 28.68,
-    "end": 28.92,
+    "text": "ihn",
+    "start": 31.44,
+    "end": 31.69,
     "id": "w72"
   },
   {
-    "text": "gibt",
-    "start": 28.92,
-    "end": 29.24,
+    "text": "aus",
+    "start": 31.73,
+    "end": 31.97,
     "id": "w73"
   },
   {
-    "text": "das",
-    "start": 29.24,
-    "end": 29.47,
+    "text": "und",
+    "start": 32.01,
+    "end": 32.22,
     "id": "w74"
   },
   {
-    "text": "Ergebnis",
-    "start": 29.48,
-    "end": 30.13,
+    "text": "gibt",
+    "start": 32.22,
+    "end": 32.49,
     "id": "w75"
   },
   {
-    "text": "zurück.",
-    "start": 30.13,
-    "end": 30.92,
+    "text": "das",
+    "start": 32.5,
+    "end": 32.56,
     "id": "w76"
   },
   {
-    "text": "Damit",
-    "start": 31.08,
-    "end": 31.23,
+    "text": "Ergebnis",
+    "start": 33.14,
+    "end": 33.32,
     "id": "w77"
   },
   {
-    "text": "entsteht",
-    "start": 31.23,
-    "end": 31.73,
+    "text": "zurück.",
+    "start": 33.32,
+    "end": 34,
     "id": "w78"
   },
   {
-    "text": "die",
-    "start": 31.73,
-    "end": 31.92,
+    "text": "Manche",
+    "start": 34.18,
+    "end": 34.42,
     "id": "w79"
   },
   {
-    "text": "Agentenschleife.",
-    "start": 31.92,
-    "end": 33.06,
+    "text": "Agenten",
+    "start": 34.42,
+    "end": 34.9,
     "id": "w80"
   },
   {
-    "text": "Planen,",
-    "start": 33.24,
-    "end": 33.68,
+    "text": "steuern",
+    "start": 34.94,
+    "end": 35.38,
     "id": "w81"
   },
   {
-    "text": "Werkzeug",
-    "start": 33.84,
-    "end": 34.44,
+    "text": "sogar",
+    "start": 35.41,
+    "end": 35.75,
     "id": "w82"
   },
   {
-    "text": "wählen,",
-    "start": 34.44,
-    "end": 35.1,
+    "text": "den",
+    "start": 35.77,
+    "end": 35.97,
     "id": "w83"
   },
   {
-    "text": "ausführen,",
-    "start": 35.11,
-    "end": 36,
+    "text": "Bildschirm.",
+    "start": 36.01,
+    "end": 36.69,
     "id": "w84"
   },
   {
-    "text": "Ergebnis",
-    "start": 36.3,
-    "end": 36.71,
+    "text": "Maus,",
+    "start": 37.18,
+    "end": 37.66,
     "id": "w85"
   },
   {
-    "text": "beobachten,",
-    "start": 36.71,
-    "end": 37.73,
+    "text": "Tastatur,",
+    "start": 37.78,
+    "end": 38.83,
     "id": "w86"
   },
   {
-    "text": "neu",
-    "start": 37.73,
-    "end": 37.98,
+    "text": "Browser.",
+    "start": 38.83,
+    "end": 39.68,
     "id": "w87"
   },
   {
-    "text": "planen.",
-    "start": 37.98,
-    "end": 38.61,
+    "text": "Das",
+    "start": 40.18,
+    "end": 40.23,
     "id": "w88"
   },
   {
-    "text": "So",
-    "start": 38.61,
-    "end": 38.96,
+    "text": "nennt",
+    "start": 40.23,
+    "end": 40.61,
     "id": "w89"
   },
   {
-    "text": "lange,",
-    "start": 38.96,
-    "end": 39.39,
+    "text": "man",
+    "start": 40.61,
+    "end": 40.84,
     "id": "w90"
   },
   {
-    "text": "bis",
-    "start": 39.39,
-    "end": 39.59,
+    "text": "Computer-Use.",
+    "start": 40.84,
+    "end": 41.97,
     "id": "w91"
   },
   {
-    "text": "die",
-    "start": 39.59,
-    "end": 39.73,
+    "text": "Damit",
+    "start": 42.22,
+    "end": 42.44,
     "id": "w92"
   },
   {
-    "text": "Aufgabe",
-    "start": 39.79,
-    "end": 40.26,
+    "text": "entsteht",
+    "start": 42.44,
+    "end": 43.08,
     "id": "w93"
   },
   {
-    "text": "erledigt",
-    "start": 40.26,
-    "end": 40.79,
+    "text": "die",
+    "start": 43.14,
+    "end": 43.38,
     "id": "w94"
   },
   {
-    "text": "ist",
-    "start": 40.79,
-    "end": 40.94,
+    "text": "Agentenschleife.",
+    "start": 43.41,
+    "end": 45,
     "id": "w95"
   },
   {
-    "text": "oder",
-    "start": 40.99,
-    "end": 41.17,
+    "text": "Planen,",
+    "start": 45.22,
+    "end": 45.65,
     "id": "w96"
   },
   {
-    "text": "das",
-    "start": 41.29,
-    "end": 41.45,
+    "text": "Werkzeugwellen,",
+    "start": 45.65,
+    "end": 46.97,
     "id": "w97"
   },
   {
-    "text": "Modell",
-    "start": 41.47,
-    "end": 41.86,
+    "text": "ausführen,",
+    "start": 47.01,
+    "end": 47.99,
     "id": "w98"
   },
   {
-    "text": "aufgibt.",
-    "start": 42.02,
-    "end": 42.57,
+    "text": "Ergebnis",
+    "start": 48.22,
+    "end": 48.66,
     "id": "w99"
   },
   {
-    "text": "Ein",
-    "start": 42.76,
-    "end": 42.9,
+    "text": "beobachten,",
+    "start": 48.78,
+    "end": 49.85,
     "id": "w100"
   },
   {
-    "text": "Agent",
-    "start": 42.9,
-    "end": 43.4,
+    "text": "neu",
+    "start": 49.85,
+    "end": 50.13,
     "id": "w101"
   },
   {
-    "text": "ist",
-    "start": 43.4,
-    "end": 43.65,
+    "text": "planen.",
+    "start": 50.13,
+    "end": 50.69,
     "id": "w102"
   },
   {
-    "text": "also",
-    "start": 43.72,
-    "end": 44.1,
+    "text": "So",
+    "start": 50.69,
+    "end": 51.22,
     "id": "w103"
   },
   {
-    "text": "ein",
-    "start": 44.1,
-    "end": 44.4,
+    "text": "lange,",
+    "start": 51.22,
+    "end": 51.81,
     "id": "w104"
   },
   {
-    "text": "LLM",
-    "start": 44.4,
-    "end": 44.69,
+    "text": "bis",
+    "start": 51.81,
+    "end": 52.08,
     "id": "w105"
   },
   {
-    "text": "plus",
-    "start": 44.7,
-    "end": 44.97,
+    "text": "die",
+    "start": 52.08,
+    "end": 52.35,
     "id": "w106"
   },
   {
-    "text": "Werkzeuge",
-    "start": 45.09,
-    "end": 46,
+    "text": "Aufgabe",
+    "start": 52.35,
+    "end": 52.97,
     "id": "w107"
   },
   {
-    "text": "plus",
-    "start": 46,
-    "end": 46.37,
+    "text": "erledigt",
+    "start": 53.01,
+    "end": 53.56,
     "id": "w108"
   },
   {
-    "text": "eine",
-    "start": 46.46,
-    "end": 46.8,
+    "text": "ist",
+    "start": 53.56,
+    "end": 54.14,
     "id": "w109"
   },
   {
-    "text": "Schleife",
-    "start": 46.8,
-    "end": 47.58,
+    "text": "oder",
+    "start": 54.14,
+    "end": 54.34,
     "id": "w110"
   },
   {
-    "text": "plus",
-    "start": 47.59,
-    "end": 48,
+    "text": "das",
+    "start": 54.34,
+    "end": 54.6,
     "id": "w111"
   },
   {
-    "text": "ein",
-    "start": 48,
-    "end": 48.13,
+    "text": "Modell",
+    "start": 54.6,
+    "end": 55.12,
     "id": "w112"
   },
   {
-    "text": "Ziel.",
-    "start": 48.44,
-    "end": 49.12,
+    "text": "aufgibt.",
+    "start": 55.12,
+    "end": 55.89,
     "id": "w113"
   },
   {
-    "text": "Der",
-    "start": 49.28,
-    "end": 49.34,
+    "text": "Jeder",
+    "start": 56.22,
+    "end": 56.3,
     "id": "w114"
   },
   {
-    "text": "Unterschied",
-    "start": 49.34,
-    "end": 50.14,
+    "text": "Schritt",
+    "start": 56.3,
+    "end": 56.66,
     "id": "w115"
   },
   {
-    "text": "zum",
-    "start": 50.14,
-    "end": 50.37,
+    "text": "landet",
+    "start": 56.78,
+    "end": 57.08,
     "id": "w116"
   },
   {
-    "text": "Workflow.",
-    "start": 50.37,
-    "end": 51.2,
+    "text": "in",
+    "start": 57.08,
+    "end": 57.2,
     "id": "w117"
   },
   {
-    "text": "Ein",
-    "start": 51.36,
-    "end": 51.43,
+    "text": "einem",
+    "start": 57.2,
+    "end": 57.5,
     "id": "w118"
   },
   {
-    "text": "Workflow",
-    "start": 51.43,
-    "end": 52.05,
+    "text": "Trace.",
+    "start": 57.5,
+    "end": 57.97,
     "id": "w119"
   },
   {
-    "text": "folgt",
-    "start": 52.05,
-    "end": 52.43,
+    "text": "Tracing",
+    "start": 58.15,
+    "end": 58.52,
     "id": "w120"
   },
   {
-    "text": "festen",
-    "start": 52.43,
-    "end": 52.89,
+    "text": "macht",
+    "start": 58.52,
+    "end": 58.89,
     "id": "w121"
   },
   {
-    "text": "Schritten.",
-    "start": 52.89,
-    "end": 53.82,
+    "text": "den",
+    "start": 58.89,
+    "end": 59.08,
     "id": "w122"
   },
   {
-    "text": "Ein",
-    "start": 54,
-    "end": 54.01,
+    "text": "Agenten",
+    "start": 59.14,
+    "end": 59.62,
     "id": "w123"
   },
   {
-    "text": "Agent",
-    "start": 54.01,
-    "end": 54.3,
+    "text": "nachvollziehbar.",
+    "start": 59.62,
+    "end": 61,
     "id": "w124"
   },
   {
-    "text": "entscheidet",
-    "start": 54.3,
-    "end": 54.89,
+    "text": "Ein",
+    "start": 61.22,
+    "end": 61.42,
     "id": "w125"
   },
   {
-    "text": "selbst,",
-    "start": 54.95,
-    "end": 55.38,
+    "text": "Agent",
+    "start": 61.42,
+    "end": 62.08,
     "id": "w126"
   },
   {
-    "text": "welchen",
-    "start": 55.41,
-    "end": 55.8,
+    "text": "ist",
+    "start": 62.14,
+    "end": 62.54,
     "id": "w127"
   },
   {
-    "text": "Schritt",
-    "start": 55.8,
-    "end": 56.21,
+    "text": "also",
+    "start": 62.55,
+    "end": 63.12,
     "id": "w128"
   },
   {
-    "text": "er",
-    "start": 56.21,
-    "end": 56.32,
+    "text": "ein",
+    "start": 63.12,
+    "end": 63.51,
     "id": "w129"
   },
   {
-    "text": "als",
-    "start": 56.32,
-    "end": 56.49,
+    "text": "LLM",
+    "start": 63.55,
+    "end": 63.99,
     "id": "w130"
   },
   {
-    "text": "nächstes",
-    "start": 56.49,
-    "end": 56.95,
+    "text": "plus",
+    "start": 64.14,
+    "end": 64.61,
     "id": "w131"
   },
   {
-    "text": "geht.",
-    "start": 57.06,
-    "end": 57.47,
+    "text": "Werkzeuge",
+    "start": 64.61,
+    "end": 65.89,
     "id": "w132"
   },
   {
-    "text": "Deshalb",
-    "start": 57.64,
-    "end": 57.95,
+    "text": "plus",
+    "start": 66.07,
+    "end": 66.4,
     "id": "w133"
   },
   {
-    "text": "ist",
-    "start": 57.95,
-    "end": 58.08,
+    "text": "eine",
+    "start": 66.4,
+    "end": 66.69,
     "id": "w134"
   },
   {
-    "text": "ein",
-    "start": 58.24,
-    "end": 58.35,
+    "text": "Schleife",
+    "start": 67,
+    "end": 67.58,
     "id": "w135"
   },
   {
-    "text": "Agent",
-    "start": 58.35,
-    "end": 58.69,
+    "text": "plus",
+    "start": 67.58,
+    "end": 67.98,
     "id": "w136"
   },
   {
-    "text": "flexibler",
-    "start": 58.69,
-    "end": 59.29,
+    "text": "ein",
+    "start": 67.98,
+    "end": 68.28,
     "id": "w137"
   },
   {
-    "text": "und",
-    "start": 59.29,
-    "end": 59.49,
+    "text": "Ziel.",
+    "start": 68.28,
+    "end": 68.69,
     "id": "w138"
   },
   {
-    "text": "schwerer",
-    "start": 59.49,
-    "end": 60.02,
+    "text": "Der",
+    "start": 69.22,
+    "end": 69.24,
     "id": "w139"
   },
   {
-    "text": "vorherzusagen.",
-    "start": 60.02,
-    "end": 61.16,
+    "text": "Unterschied",
+    "start": 69.24,
+    "end": 70.08,
     "id": "w140"
   },
   {
-    "text": "Für",
-    "start": 61.32,
-    "end": 61.44,
+    "text": "zum",
+    "start": 70.14,
+    "end": 70.35,
     "id": "w141"
   },
   {
-    "text": "die",
-    "start": 61.44,
-    "end": 61.72,
+    "text": "Workflow.",
+    "start": 70.35,
+    "end": 71,
     "id": "w142"
   },
   {
-    "text": "Werkzeuge",
-    "start": 61.72,
-    "end": 62.54,
+    "text": "Ein",
+    "start": 71.22,
+    "end": 71.26,
     "id": "w143"
   },
   {
-    "text": "gibt",
-    "start": 62.54,
-    "end": 62.91,
+    "text": "Workflow",
+    "start": 71.26,
+    "end": 71.94,
     "id": "w144"
   },
   {
-    "text": "es",
-    "start": 62.91,
-    "end": 63.09,
+    "text": "folgt",
+    "start": 71.96,
+    "end": 72.38,
     "id": "w145"
   },
   {
-    "text": "inzwischen",
-    "start": 63.09,
-    "end": 63.83,
+    "text": "festen",
+    "start": 72.41,
+    "end": 72.91,
     "id": "w146"
   },
   {
-    "text": "einen",
-    "start": 64.38,
-    "end": 64.45,
+    "text": "Schritten.",
+    "start": 72.91,
+    "end": 74,
     "id": "w147"
   },
   {
-    "text": "Standard,",
-    "start": 64.49,
-    "end": 65.39,
+    "text": "Ein",
+    "start": 74,
+    "end": 74.22,
     "id": "w148"
   },
   {
-    "text": "MCP,",
-    "start": 65.39,
-    "end": 65.84,
+    "text": "Agent",
+    "start": 74.22,
+    "end": 74.37,
     "id": "w149"
   },
   {
-    "text": "das",
-    "start": 65.84,
-    "end": 66.09,
+    "text": "entscheidet,",
+    "start": 74.37,
+    "end": 75,
     "id": "w150"
   },
   {
-    "text": "Model-Context-Protokoll.",
-    "start": 66.13,
-    "end": 68.6,
+    "text": "selbst",
+    "start": 75,
+    "end": 75.29,
     "id": "w151"
   },
   {
-    "text": "Statt",
-    "start": 68.75,
-    "end": 68.95,
+    "text": "welchen",
+    "start": 75.29,
+    "end": 75.63,
     "id": "w152"
   },
   {
-    "text": "jede",
-    "start": 68.95,
-    "end": 69.21,
+    "text": "Schritt",
+    "start": 75.63,
+    "end": 75.97,
     "id": "w153"
   },
   {
-    "text": "Anbindung",
-    "start": 69.22,
-    "end": 69.82,
+    "text": "er",
+    "start": 75.97,
+    "end": 76.07,
     "id": "w154"
   },
   {
-    "text": "einzeln",
-    "start": 69.82,
-    "end": 70.28,
+    "text": "als",
+    "start": 76.07,
+    "end": 76.22,
     "id": "w155"
   },
   {
-    "text": "zu",
-    "start": 70.29,
-    "end": 70.42,
+    "text": "nächstes",
+    "start": 76.22,
+    "end": 76.56,
     "id": "w156"
   },
   {
-    "text": "bauen,",
-    "start": 70.42,
-    "end": 70.89,
+    "text": "geht.",
+    "start": 76.58,
+    "end": 76.99,
     "id": "w157"
   },
   {
-    "text": "beschreibt",
-    "start": 70.89,
-    "end": 71.53,
+    "text": "Deshalb",
+    "start": 77.22,
+    "end": 77.51,
     "id": "w158"
   },
   {
-    "text": "ein",
-    "start": 71.61,
-    "end": 71.75,
+    "text": "ist",
+    "start": 77.51,
+    "end": 77.66,
     "id": "w159"
   },
   {
-    "text": "MCP-Server",
-    "start": 71.84,
-    "end": 72.39,
+    "text": "ein",
+    "start": 77.78,
+    "end": 77.94,
     "id": "w160"
   },
   {
-    "text": "seine",
-    "start": 72.48,
-    "end": 72.73,
+    "text": "Agent",
+    "start": 77.96,
+    "end": 78.32,
     "id": "w161"
   },
   {
-    "text": "Fähigkeiten.",
-    "start": 72.76,
-    "end": 73.83,
+    "text": "flexibler",
+    "start": 78.32,
+    "end": 78.97,
     "id": "w162"
   },
   {
-    "text": "Zum",
-    "start": 74,
-    "end": 74.04,
+    "text": "und",
+    "start": 79.01,
+    "end": 79.27,
     "id": "w163"
   },
   {
-    "text": "Beispiel",
-    "start": 74.04,
-    "end": 74.44,
+    "text": "schwerer",
+    "start": 79.29,
+    "end": 80.21,
     "id": "w164"
   },
   {
-    "text": "Fahrplan-Daten,",
-    "start": 74.6,
-    "end": 75.6,
+    "text": "vorherzusagen.",
+    "start": 80.21,
+    "end": 81.89,
     "id": "w165"
   },
   {
-    "text": "Kennzahlen",
-    "start": 75.6,
-    "end": 76.21,
+    "text": "Für",
+    "start": 81.89,
+    "end": 82.22,
     "id": "w166"
   },
   {
-    "text": "oder",
-    "start": 76.33,
-    "end": 76.49,
+    "text": "die",
+    "start": 82.22,
+    "end": 82.38,
     "id": "w167"
   },
   {
-    "text": "Tickets.",
-    "start": 76.51,
-    "end": 77.24,
+    "text": "Werkzeuge",
+    "start": 82.38,
+    "end": 82.9,
     "id": "w168"
   },
   {
-    "text": "Und",
-    "start": 77.4,
-    "end": 77.48,
+    "text": "gibt",
+    "start": 82.94,
+    "end": 83.19,
     "id": "w169"
   },
   {
-    "text": "jeder",
-    "start": 77.48,
-    "end": 77.84,
+    "text": "es",
+    "start": 83.19,
+    "end": 83.31,
     "id": "w170"
   },
   {
-    "text": "Agent",
-    "start": 78,
-    "end": 78.28,
+    "text": "inzwischen",
+    "start": 83.31,
+    "end": 83.93,
     "id": "w171"
   },
   {
-    "text": "der",
-    "start": 78.28,
-    "end": 78.52,
+    "text": "einen",
+    "start": 83.93,
+    "end": 84.24,
     "id": "w172"
   },
   {
-    "text": "MCP",
-    "start": 78.57,
-    "end": 78.76,
+    "text": "Standard.",
+    "start": 84.24,
+    "end": 85,
     "id": "w173"
   },
   {
-    "text": "spricht,",
-    "start": 78.76,
-    "end": 79.49,
+    "text": "MCP,",
+    "start": 85.18,
+    "end": 85.55,
     "id": "w174"
   },
   {
-    "text": "kann",
-    "start": 79.49,
-    "end": 79.81,
+    "text": "das",
+    "start": 85.58,
+    "end": 85.9,
     "id": "w175"
   },
   {
-    "text": "sie",
-    "start": 79.81,
-    "end": 79.96,
+    "text": "Model-Context-Protokoll.",
+    "start": 85.94,
+    "end": 89,
     "id": "w176"
   },
   {
-    "text": "nutzen.",
-    "start": 80.26,
-    "end": 80.84,
+    "text": "Statt",
+    "start": 89.18,
+    "end": 89.46,
     "id": "w177"
   },
   {
-    "text": "Es",
-    "start": 81,
-    "end": 81.06,
+    "text": "jede",
+    "start": 89.46,
+    "end": 89.83,
     "id": "w178"
   },
   {
-    "text": "ist",
-    "start": 81.06,
-    "end": 81.4,
+    "text": "Anbindung",
+    "start": 89.83,
+    "end": 90.66,
     "id": "w179"
   },
   {
-    "text": "so",
-    "start": 81.4,
-    "end": 81.62,
+    "text": "einzeln",
+    "start": 90.66,
+    "end": 91.27,
     "id": "w180"
   },
   {
-    "text": "etwas",
-    "start": 81.62,
-    "end": 82.17,
+    "text": "zu",
+    "start": 91.39,
+    "end": 91.49,
     "id": "w181"
   },
   {
-    "text": "wie",
-    "start": 82.19,
-    "end": 82.52,
+    "text": "bauen,",
+    "start": 91.49,
+    "end": 92,
     "id": "w182"
   },
   {
-    "text": "USB",
-    "start": 82.52,
-    "end": 82.86,
+    "text": "beschreibt",
+    "start": 92.22,
+    "end": 92.66,
     "id": "w183"
   },
   {
-    "text": "für",
-    "start": 82.86,
-    "end": 83.2,
+    "text": "ein",
+    "start": 92.78,
+    "end": 92.99,
     "id": "w184"
   },
   {
-    "text": "KI-Werkzeuge.",
-    "start": 83.2,
-    "end": 84.92,
+    "text": "MCP-Server",
+    "start": 92.99,
+    "end": 93.69,
     "id": "w185"
   },
   {
-    "text": "Und",
-    "start": 85.08,
-    "end": 85.11,
+    "text": "seine",
+    "start": 93.74,
+    "end": 94.12,
     "id": "w186"
   },
   {
-    "text": "noch",
-    "start": 85.11,
-    "end": 85.37,
+    "text": "Fähigkeiten.",
+    "start": 94.12,
+    "end": 95,
     "id": "w187"
   },
   {
-    "text": "ein",
-    "start": 85.37,
-    "end": 85.52,
+    "text": "Zum",
+    "start": 95.22,
+    "end": 95.25,
     "id": "w188"
   },
   {
-    "text": "Begriff.",
-    "start": 85.69,
-    "end": 86.2,
+    "text": "Beispiel",
+    "start": 95.25,
+    "end": 95.89,
     "id": "w189"
   },
   {
-    "text": "Structured",
-    "start": 86.4,
-    "end": 87.24,
+    "text": "Fahrplan-Daten,",
+    "start": 95.94,
+    "end": 97.22,
     "id": "w190"
   },
   {
-    "text": "Output.",
-    "start": 87.24,
-    "end": 88.16,
+    "text": "Kennzahlen",
+    "start": 97.22,
+    "end": 97.63,
     "id": "w191"
   },
   {
-    "text": "Statt",
-    "start": 88.29,
-    "end": 88.48,
+    "text": "oder",
+    "start": 98.14,
+    "end": 98.34,
     "id": "w192"
   },
   {
-    "text": "freiem",
-    "start": 88.48,
-    "end": 88.76,
+    "text": "Tickets.",
+    "start": 98.44,
+    "end": 99,
     "id": "w193"
   },
   {
-    "text": "Text",
-    "start": 88.92,
-    "end": 89.09,
+    "text": "Und",
+    "start": 99,
+    "end": 99.22,
     "id": "w194"
   },
   {
-    "text": "kann",
-    "start": 89.15,
-    "end": 89.35,
+    "text": "jeder",
+    "start": 99.22,
+    "end": 99.51,
     "id": "w195"
   },
   {
-    "text": "das",
-    "start": 89.35,
-    "end": 89.54,
+    "text": "Agent,",
+    "start": 99.51,
+    "end": 99.94,
     "id": "w196"
   },
   {
-    "text": "Modell",
-    "start": 89.54,
-    "end": 89.92,
+    "text": "der",
+    "start": 99.96,
+    "end": 100.15,
     "id": "w197"
   },
   {
-    "text": "ein",
-    "start": 89.92,
-    "end": 90.11,
+    "text": "MCP",
+    "start": 100.15,
+    "end": 100.34,
     "id": "w198"
   },
   {
-    "text": "festes",
-    "start": 90.11,
-    "end": 90.48,
+    "text": "spricht,",
+    "start": 100.34,
+    "end": 100.92,
     "id": "w199"
   },
   {
-    "text": "Format",
-    "start": 90.48,
-    "end": 90.84,
+    "text": "kann",
+    "start": 100.92,
+    "end": 101.18,
     "id": "w200"
   },
   {
-    "text": "liefern.",
-    "start": 90.86,
-    "end": 91.6,
+    "text": "sie",
+    "start": 101.18,
+    "end": 101.27,
     "id": "w201"
   },
   {
-    "text": "Zum",
-    "start": 91.76,
-    "end": 91.86,
+    "text": "nutzen.",
+    "start": 101.27,
+    "end": 102,
     "id": "w202"
   },
   {
-    "text": "Beispiel",
-    "start": 91.86,
-    "end": 92.52,
+    "text": "Es",
+    "start": 102,
+    "end": 102.22,
     "id": "w203"
   },
   {
-    "text": "JSON",
-    "start": 92.59,
-    "end": 92.87,
+    "text": "ist",
+    "start": 102.22,
+    "end": 102.55,
     "id": "w204"
   },
   {
-    "text": "mit",
-    "start": 92.93,
-    "end": 93.14,
+    "text": "so",
+    "start": 102.55,
+    "end": 102.66,
     "id": "w205"
   },
   {
-    "text": "den",
-    "start": 93.17,
-    "end": 93.41,
+    "text": "etwas",
+    "start": 102.78,
+    "end": 103.32,
     "id": "w206"
   },
   {
-    "text": "Feldern",
-    "start": 93.41,
-    "end": 93.97,
+    "text": "wie",
+    "start": 103.32,
+    "end": 103.65,
     "id": "w207"
   },
   {
-    "text": "Datei,",
-    "start": 94.09,
-    "end": 94.6,
+    "text": "USB",
+    "start": 103.65,
+    "end": 103.97,
     "id": "w208"
   },
   {
-    "text": "Zeile",
-    "start": 94.62,
-    "end": 95.02,
+    "text": "für",
+    "start": 104.01,
+    "end": 104.27,
     "id": "w209"
   },
   {
-    "text": "und",
-    "start": 95.02,
-    "end": 95.28,
+    "text": "KI-Werkzeuge.",
+    "start": 104.39,
+    "end": 106,
     "id": "w210"
   },
   {
-    "text": "Änderung.",
-    "start": 95.28,
-    "end": 96.28,
+    "text": "Und",
+    "start": 106.22,
+    "end": 106.27,
     "id": "w211"
   },
   {
-    "text": "Das",
-    "start": 96.44,
-    "end": 96.47,
+    "text": "damit",
+    "start": 106.27,
+    "end": 106.66,
     "id": "w212"
   },
   {
-    "text": "macht",
-    "start": 96.47,
-    "end": 96.79,
+    "text": "Agenten",
+    "start": 106.78,
+    "end": 107.35,
     "id": "w213"
   },
   {
-    "text": "Agenten",
-    "start": 96.79,
-    "end": 97.21,
+    "text": "zusammenarbeiten,",
+    "start": 107.35,
+    "end": 108.98,
     "id": "w214"
   },
   {
-    "text": "zuverlässig.",
-    "start": 97.27,
-    "end": 98.16,
+    "text": "gibt",
+    "start": 109.22,
+    "end": 109.35,
     "id": "w215"
   },
   {
-    "text": "Das",
-    "start": 98.32,
-    "end": 98.4,
+    "text": "es",
+    "start": 109.35,
+    "end": 109.52,
     "id": "w216"
   },
   {
-    "text": "Programm",
-    "start": 98.4,
-    "end": 99.03,
+    "text": "Agent-to-Agent,",
+    "start": 109.52,
+    "end": 110.88,
     "id": "w217"
   },
   {
-    "text": "weiß",
-    "start": 99.03,
-    "end": 99.35,
+    "text": "kurz",
+    "start": 110.89,
+    "end": 111.24,
     "id": "w218"
   },
   {
-    "text": "genau,",
-    "start": 99.35,
-    "end": 99.9,
+    "text": "A2A.",
+    "start": 111.24,
+    "end": 111.68,
     "id": "w219"
   },
   {
-    "text": "was",
-    "start": 99.9,
-    "end": 100.13,
+    "text": "Sie",
+    "start": 111.68,
+    "end": 112.22,
     "id": "w220"
   },
   {
-    "text": "es",
-    "start": 100.14,
-    "end": 100.3,
+    "text": "geben",
+    "start": 112.22,
+    "end": 112.59,
     "id": "w221"
   },
   {
-    "text": "bekommt.",
-    "start": 100.3,
-    "end": 101.07,
+    "text": "sich",
+    "start": 112.59,
+    "end": 112.89,
     "id": "w222"
   },
   {
-    "text": "Verwand",
-    "start": 101.28,
-    "end": 101.72,
+    "text": "gegenseitig",
+    "start": 112.89,
+    "end": 113.68,
     "id": "w223"
   },
   {
-    "text": "dazu",
-    "start": 101.88,
-    "end": 102.05,
+    "text": "Aufgaben",
+    "start": 113.68,
+    "end": 114.27,
     "id": "w224"
   },
   {
-    "text": "ist",
-    "start": 102.11,
-    "end": 102.38,
+    "text": "weiter.",
+    "start": 114.27,
+    "end": 115,
     "id": "w225"
   },
   {
-    "text": "Rack,",
-    "start": 102.38,
-    "end": 102.92,
+    "text": "Aus",
+    "start": 115.22,
+    "end": 115.26,
     "id": "w226"
   },
   {
-    "text": "Retrieval",
-    "start": 102.92,
-    "end": 103.72,
+    "text": "vielen",
+    "start": 115.26,
+    "end": 115.66,
     "id": "w227"
   },
   {
-    "text": "Augmented",
-    "start": 103.73,
-    "end": 104.54,
+    "text": "Spezialisten",
+    "start": 115.78,
+    "end": 116.83,
     "id": "w228"
   },
   {
-    "text": "Generation.",
-    "start": 104.54,
-    "end": 105.76,
+    "text": "wird",
+    "start": 116.83,
+    "end": 117.18,
     "id": "w229"
   },
   {
-    "text": "Bevor",
-    "start": 105.87,
-    "end": 106.04,
+    "text": "so",
+    "start": 117.18,
+    "end": 117.27,
     "id": "w230"
   },
   {
-    "text": "das",
-    "start": 106.04,
-    "end": 106.21,
+    "text": "ein",
+    "start": 117.34,
+    "end": 117.56,
     "id": "w231"
   },
   {
-    "text": "Modell",
-    "start": 106.21,
-    "end": 106.55,
+    "text": "Team.",
+    "start": 117.58,
+    "end": 118,
     "id": "w232"
   },
   {
-    "text": "antwortet,",
-    "start": 106.55,
-    "end": 107.17,
+    "text": "Und",
+    "start": 118,
+    "end": 118.22,
     "id": "w233"
   },
   {
-    "text": "sucht",
-    "start": 107.17,
-    "end": 107.45,
+    "text": "noch",
+    "start": 118.22,
+    "end": 118.35,
     "id": "w234"
   },
   {
-    "text": "es",
-    "start": 107.45,
-    "end": 107.56,
+    "text": "ein",
+    "start": 118.35,
+    "end": 118.49,
     "id": "w235"
   },
   {
-    "text": "passende",
-    "start": 107.56,
-    "end": 108.02,
+    "text": "Begriff.",
+    "start": 118.49,
+    "end": 119,
     "id": "w236"
   },
   {
-    "text": "Stellen",
-    "start": 108.02,
-    "end": 108.4,
+    "text": "Structured",
+    "start": 119,
+    "end": 120.04,
     "id": "w237"
   },
   {
-    "text": "in",
-    "start": 108.43,
-    "end": 108.49,
+    "text": "Output.",
+    "start": 120.06,
+    "end": 120.68,
     "id": "w238"
   },
   {
-    "text": "einer",
-    "start": 108.67,
-    "end": 108.83,
+    "text": "Statt",
+    "start": 121.15,
+    "end": 121.37,
     "id": "w239"
   },
   {
-    "text": "Wissensquelle.",
-    "start": 108.83,
-    "end": 109.92,
+    "text": "freiem",
+    "start": 121.37,
+    "end": 121.81,
     "id": "w240"
   },
   {
-    "text": "Bei",
-    "start": 110.08,
-    "end": 110.17,
+    "text": "Text",
+    "start": 121.81,
+    "end": 122.09,
     "id": "w241"
   },
   {
-    "text": "Code",
-    "start": 110.17,
-    "end": 110.51,
+    "text": "kann",
+    "start": 122.14,
+    "end": 122.38,
     "id": "w242"
   },
   {
-    "text": "ist",
-    "start": 110.51,
-    "end": 110.76,
+    "text": "das",
+    "start": 122.41,
+    "end": 122.63,
     "id": "w243"
   },
   {
-    "text": "das",
-    "start": 110.76,
-    "end": 110.97,
+    "text": "Modell",
+    "start": 122.63,
+    "end": 123.07,
     "id": "w244"
   },
   {
-    "text": "Repository",
-    "start": 111.03,
-    "end": 111.85,
+    "text": "ein",
+    "start": 123.07,
+    "end": 123.27,
     "id": "w245"
   },
   {
-    "text": "selbst.",
-    "start": 111.85,
-    "end": 112.6,
+    "text": "festes",
+    "start": 123.36,
+    "end": 123.63,
     "id": "w246"
   },
   {
-    "text": "Es",
-    "start": 112.6,
-    "end": 112.84,
+    "text": "Format",
+    "start": 124.04,
+    "end": 124.19,
     "id": "w247"
   },
   {
-    "text": "rät",
-    "start": 112.84,
-    "end": 112.98,
+    "text": "liefern.",
+    "start": 124.19,
+    "end": 125,
     "id": "w248"
   },
   {
-    "text": "also",
-    "start": 112.98,
-    "end": 113.23,
+    "text": "Zum",
+    "start": 125,
+    "end": 125.22,
     "id": "w249"
   },
   {
-    "text": "weniger",
-    "start": 113.23,
-    "end": 113.61,
+    "text": "Beispiel",
+    "start": 125.22,
+    "end": 125.66,
     "id": "w250"
   },
   {
-    "text": "aus",
-    "start": 113.67,
-    "end": 113.84,
+    "text": "Jason",
+    "start": 125.78,
+    "end": 126.08,
     "id": "w251"
   },
   {
-    "text": "dem",
-    "start": 113.84,
-    "end": 114.01,
+    "text": "mit",
+    "start": 126.14,
+    "end": 126.29,
     "id": "w252"
   },
   {
-    "text": "Gedächtnis",
-    "start": 114.03,
-    "end": 114.67,
+    "text": "den",
+    "start": 126.29,
+    "end": 126.49,
     "id": "w253"
   },
   {
-    "text": "und",
-    "start": 114.68,
-    "end": 114.9,
+    "text": "Feldern",
+    "start": 126.49,
+    "end": 126.97,
     "id": "w254"
   },
   {
-    "text": "arbeitet",
-    "start": 114.9,
-    "end": 115.35,
+    "text": "Datei,",
+    "start": 127.01,
+    "end": 128,
     "id": "w255"
   },
   {
-    "text": "mit",
-    "start": 115.59,
-    "end": 115.7,
+    "text": "Zeile",
+    "start": 128.14,
+    "end": 128.52,
     "id": "w256"
   },
   {
-    "text": "dem,",
-    "start": 115.7,
-    "end": 116.08,
+    "text": "und",
+    "start": 128.52,
+    "end": 128.78,
     "id": "w257"
   },
   {
-    "text": "was",
-    "start": 116.08,
-    "end": 116.23,
+    "text": "Änderung.",
+    "start": 128.93,
+    "end": 129.89,
     "id": "w258"
   },
   {
-    "text": "wirklich",
-    "start": 116.23,
-    "end": 116.62,
+    "text": "Das",
+    "start": 129.89,
+    "end": 130.22,
     "id": "w259"
   },
   {
-    "text": "im",
-    "start": 116.62,
-    "end": 116.72,
+    "text": "macht",
+    "start": 130.22,
+    "end": 130.54,
     "id": "w260"
   },
   {
-    "text": "Projekt",
-    "start": 116.72,
-    "end": 117.08,
+    "text": "Agenten",
+    "start": 130.54,
+    "end": 131.01,
     "id": "w261"
   },
   {
-    "text": "steht.",
-    "start": 117.08,
-    "end": 118.2,
+    "text": "zuverlässig.",
+    "start": 131.01,
+    "end": 131.97,
     "id": "w262"
   },
   {
-    "text": "Und",
-    "start": 118.4,
-    "end": 118.51,
+    "text": "Das",
+    "start": 131.97,
+    "end": 132.22,
     "id": "w263"
   },
   {
-    "text": "Reasoning.",
-    "start": 118.51,
-    "end": 119.6,
+    "text": "Programm",
+    "start": 132.22,
+    "end": 132.59,
     "id": "w264"
   },
   {
-    "text": "Das",
-    "start": 119.76,
-    "end": 119.87,
+    "text": "weiß",
+    "start": 132.59,
+    "end": 132.8,
     "id": "w265"
   },
   {
-    "text": "Modell",
-    "start": 119.87,
-    "end": 120.41,
+    "text": "genau,",
+    "start": 132.8,
+    "end": 133.17,
     "id": "w266"
   },
   {
-    "text": "denkt",
-    "start": 120.41,
-    "end": 120.86,
+    "text": "was",
+    "start": 133.17,
+    "end": 133.33,
     "id": "w267"
   },
   {
-    "text": "erst",
-    "start": 120.86,
-    "end": 121.22,
+    "text": "es",
+    "start": 133.33,
+    "end": 133.43,
     "id": "w268"
   },
   {
-    "text": "nach,",
-    "start": 121.22,
-    "end": 121.74,
+    "text": "bekommt.",
+    "start": 133.43,
+    "end": 133.97,
     "id": "w269"
   },
   {
-    "text": "bevor",
-    "start": 121.78,
-    "end": 122.2,
+    "text": "Verwandt",
+    "start": 134.22,
+    "end": 134.77,
     "id": "w270"
   },
   {
-    "text": "es",
-    "start": 122.21,
-    "end": 122.32,
+    "text": "dazu",
+    "start": 134.78,
+    "end": 135.16,
     "id": "w271"
   },
   {
-    "text": "handelt.",
-    "start": 122.51,
-    "end": 123.31,
+    "text": "ist",
+    "start": 135.16,
+    "end": 135.45,
     "id": "w272"
   },
   {
-    "text": "Damit",
-    "start": 123.52,
-    "end": 123.7,
+    "text": "REC,",
+    "start": 135.45,
+    "end": 135.91,
     "id": "w273"
   },
   {
-    "text": "ein",
-    "start": 123.7,
-    "end": 123.9,
+    "text": "Retrieval",
+    "start": 135.92,
+    "end": 136.56,
     "id": "w274"
   },
   {
-    "text": "Agent",
-    "start": 123.9,
-    "end": 124.24,
+    "text": "Augmented",
+    "start": 137.08,
+    "end": 137.66,
     "id": "w275"
   },
   {
-    "text": "in",
-    "start": 124.24,
-    "end": 124.37,
+    "text": "Generation.",
+    "start": 137.66,
+    "end": 138.89,
     "id": "w276"
   },
   {
-    "text": "einer",
-    "start": 124.37,
-    "end": 124.69,
+    "text": "Bevor",
+    "start": 139.22,
+    "end": 139.59,
     "id": "w277"
   },
   {
-    "text": "Firma",
-    "start": 124.71,
-    "end": 125.05,
+    "text": "das",
+    "start": 139.59,
+    "end": 139.94,
     "id": "w278"
   },
   {
-    "text": "laufen",
-    "start": 125.05,
-    "end": 125.45,
+    "text": "Modell",
+    "start": 139.96,
+    "end": 140.66,
     "id": "w279"
   },
   {
-    "text": "darf,",
-    "start": 125.45,
-    "end": 125.88,
+    "text": "antwortet,",
+    "start": 140.66,
+    "end": 142,
     "id": "w280"
   },
   {
-    "text": "braucht",
-    "start": 125.88,
-    "end": 126.39,
+    "text": "sucht",
+    "start": 142,
+    "end": 142.044,
     "id": "w281"
   },
   {
     "text": "es",
-    "start": 126.39,
-    "end": 126.44,
+    "start": 142.044,
+    "end": 142.088,
     "id": "w282"
   },
   {
-    "text": "außerdem",
-    "start": 126.58,
-    "end": 127.07,
+    "text": "passende",
+    "start": 142.088,
+    "end": 142.132,
     "id": "w283"
   },
   {
-    "text": "Guardrails.",
-    "start": 127.13,
-    "end": 128.08,
+    "text": "Stellen",
+    "start": 142.132,
+    "end": 142.176,
     "id": "w284"
   },
   {
-    "text": "Feste",
-    "start": 128.09,
-    "end": 128.38,
+    "text": "in",
+    "start": 142.176,
+    "end": 142.22,
     "id": "w285"
   },
   {
-    "text": "Grenzen,",
-    "start": 128.38,
-    "end": 128.92,
+    "text": "einer",
+    "start": 142.22,
+    "end": 142.6,
     "id": "w286"
   },
   {
-    "text": "die",
-    "start": 128.92,
-    "end": 129.1,
+    "text": "Wissensquelle.",
+    "start": 142.6,
+    "end": 143.97,
     "id": "w287"
   },
   {
-    "text": "nicht",
-    "start": 129.1,
-    "end": 129.36,
+    "text": "Bei",
+    "start": 143.97,
+    "end": 144.22,
     "id": "w288"
   },
   {
-    "text": "überschritten",
-    "start": 129.41,
-    "end": 130.17,
+    "text": "Code",
+    "start": 144.22,
+    "end": 144.43,
     "id": "w289"
   },
   {
-    "text": "werden.",
-    "start": 130.21,
-    "end": 130.56,
+    "text": "ist",
+    "start": 144.43,
+    "end": 144.61,
     "id": "w290"
   },
   {
-    "text": "Und",
-    "start": 130.72,
-    "end": 130.77,
+    "text": "das",
+    "start": 144.61,
+    "end": 144.79,
     "id": "w291"
   },
   {
-    "text": "oft",
-    "start": 130.77,
-    "end": 130.98,
+    "text": "Repository",
+    "start": 144.79,
+    "end": 145.38,
     "id": "w292"
   },
   {
-    "text": "einen",
-    "start": 130.98,
-    "end": 131.34,
+    "text": "selbst.",
+    "start": 145.41,
+    "end": 145.97,
     "id": "w293"
   },
   {
-    "text": "Menschen,",
-    "start": 131.34,
-    "end": 132.05,
+    "text": "Es",
+    "start": 145.97,
+    "end": 146.22,
     "id": "w294"
   },
   {
-    "text": "der",
-    "start": 132.05,
-    "end": 132.26,
+    "text": "rät",
+    "start": 146.22,
+    "end": 146.45,
     "id": "w295"
   },
   {
-    "text": "frei",
-    "start": 132.26,
-    "end": 132.53,
+    "text": "also",
+    "start": 146.45,
+    "end": 146.82,
     "id": "w296"
   },
   {
-    "text": "gibt.",
-    "start": 132.54,
-    "end": 133.08,
+    "text": "weniger",
+    "start": 146.82,
+    "end": 147.47,
     "id": "w297"
   },
   {
-    "text": "Human",
-    "start": 133.24,
-    "end": 133.56,
+    "text": "aus",
+    "start": 147.47,
+    "end": 147.75,
     "id": "w298"
   },
   {
-    "text": "in",
-    "start": 133.57,
-    "end": 133.68,
+    "text": "dem",
+    "start": 147.75,
+    "end": 148.03,
     "id": "w299"
   },
   {
-    "text": "the",
-    "start": 133.84,
-    "end": 134.01,
+    "text": "Gedächtnis",
+    "start": 148.03,
+    "end": 148.69,
     "id": "w300"
   },
   {
-    "text": "Loop",
-    "start": 134.07,
-    "end": 134.47,
+    "text": "und",
+    "start": 148.69,
+    "end": 149.22,
     "id": "w301"
   },
   {
-    "text": "nennt",
-    "start": 134.47,
-    "end": 134.96,
+    "text": "arbeitet",
+    "start": 149.22,
+    "end": 149.66,
     "id": "w302"
   },
   {
-    "text": "man",
-    "start": 134.96,
-    "end": 135.22,
+    "text": "mit",
+    "start": 149.78,
+    "end": 149.89,
     "id": "w303"
   },
   {
-    "text": "das.",
-    "start": 135.27,
-    "end": 135.8,
+    "text": "dem,",
+    "start": 149.89,
+    "end": 150.2,
     "id": "w304"
   },
   {
-    "text": "Kurz",
-    "start": 136.04,
-    "end": 136.22,
+    "text": "was",
+    "start": 150.2,
+    "end": 150.38,
     "id": "w305"
   },
   {
-    "text": "gesagt,",
-    "start": 136.22,
-    "end": 136.9,
+    "text": "wirklich",
+    "start": 150.41,
+    "end": 150.9,
     "id": "w306"
   },
   {
-    "text": "der",
-    "start": 136.9,
-    "end": 137.16,
+    "text": "im",
+    "start": 150.9,
+    "end": 151.02,
     "id": "w307"
   },
   {
-    "text": "Chatbot",
-    "start": 137.21,
-    "end": 137.76,
+    "text": "Projekt",
+    "start": 151.02,
+    "end": 151.46,
     "id": "w308"
   },
   {
-    "text": "redet,",
-    "start": 137.77,
-    "end": 138.4,
+    "text": "steht.",
+    "start": 151.46,
+    "end": 151.98,
     "id": "w309"
   },
   {
-    "text": "der",
-    "start": 138.4,
-    "end": 138.6,
+    "text": "Und",
+    "start": 152.22,
+    "end": 152.4,
     "id": "w310"
   },
   {
-    "text": "Agent",
-    "start": 138.79,
-    "end": 139.01,
+    "text": "Reasoning.",
+    "start": 152.4,
+    "end": 153.97,
     "id": "w311"
   },
   {
-    "text": "handelt.",
-    "start": 139.1,
-    "end": 139.56,
+    "text": "Das",
+    "start": 153.97,
+    "end": 154.22,
     "id": "w312"
+  },
+  {
+    "text": "Modell",
+    "start": 154.22,
+    "end": 154.63,
+    "id": "w313"
+  },
+  {
+    "text": "denkt",
+    "start": 154.63,
+    "end": 154.99,
+    "id": "w314"
+  },
+  {
+    "text": "erst",
+    "start": 154.99,
+    "end": 155.28,
+    "id": "w315"
+  },
+  {
+    "text": "nach,",
+    "start": 155.28,
+    "end": 155.69,
+    "id": "w316"
+  },
+  {
+    "text": "bevor",
+    "start": 155.74,
+    "end": 156.07,
+    "id": "w317"
+  },
+  {
+    "text": "es",
+    "start": 156.07,
+    "end": 156.21,
+    "id": "w318"
+  },
+  {
+    "text": "handelt.",
+    "start": 156.21,
+    "end": 157,
+    "id": "w319"
+  },
+  {
+    "text": "Damit",
+    "start": 157.22,
+    "end": 157.4,
+    "id": "w320"
+  },
+  {
+    "text": "ein",
+    "start": 157.4,
+    "end": 157.64,
+    "id": "w321"
+  },
+  {
+    "text": "Agent",
+    "start": 157.64,
+    "end": 158.04,
+    "id": "w322"
+  },
+  {
+    "text": "in",
+    "start": 158.04,
+    "end": 158.2,
+    "id": "w323"
+  },
+  {
+    "text": "einer",
+    "start": 158.2,
+    "end": 158.6,
+    "id": "w324"
+  },
+  {
+    "text": "Firma",
+    "start": 158.6,
+    "end": 158.97,
+    "id": "w325"
+  },
+  {
+    "text": "laufen",
+    "start": 159.01,
+    "end": 159.48,
+    "id": "w326"
+  },
+  {
+    "text": "darf,",
+    "start": 159.48,
+    "end": 159.98,
+    "id": "w327"
+  },
+  {
+    "text": "braucht",
+    "start": 160.22,
+    "end": 160.46,
+    "id": "w328"
+  },
+  {
+    "text": "es",
+    "start": 160.46,
+    "end": 160.59,
+    "id": "w329"
+  },
+  {
+    "text": "außerdem",
+    "start": 160.59,
+    "end": 161.08,
+    "id": "w330"
+  },
+  {
+    "text": "Guardrails.",
+    "start": 161.14,
+    "end": 161.97,
+    "id": "w331"
+  },
+  {
+    "text": "Feste",
+    "start": 162,
+    "end": 162.36,
+    "id": "w332"
+  },
+  {
+    "text": "Grenzen,",
+    "start": 162.36,
+    "end": 163,
+    "id": "w333"
+  },
+  {
+    "text": "die",
+    "start": 163,
+    "end": 163.21,
+    "id": "w334"
+  },
+  {
+    "text": "nicht",
+    "start": 163.21,
+    "end": 163.57,
+    "id": "w335"
+  },
+  {
+    "text": "überschritten",
+    "start": 163.57,
+    "end": 164.49,
+    "id": "w336"
+  },
+  {
+    "text": "werden.",
+    "start": 164.49,
+    "end": 165,
+    "id": "w337"
+  },
+  {
+    "text": "Und",
+    "start": 165.22,
+    "end": 165.28,
+    "id": "w338"
+  },
+  {
+    "text": "oft",
+    "start": 165.28,
+    "end": 165.55,
+    "id": "w339"
+  },
+  {
+    "text": "einen",
+    "start": 165.55,
+    "end": 166.02,
+    "id": "w340"
+  },
+  {
+    "text": "Menschen,",
+    "start": 166.02,
+    "end": 166.94,
+    "id": "w341"
+  },
+  {
+    "text": "der",
+    "start": 166.94,
+    "end": 167.22,
+    "id": "w342"
+  },
+  {
+    "text": "frei",
+    "start": 167.22,
+    "end": 167.51,
+    "id": "w343"
+  },
+  {
+    "text": "gibt.",
+    "start": 167.58,
+    "end": 168,
+    "id": "w344"
+  },
+  {
+    "text": "Human",
+    "start": 168.22,
+    "end": 168.35,
+    "id": "w345"
+  },
+  {
+    "text": "in",
+    "start": 168.35,
+    "end": 168.46,
+    "id": "w346"
+  },
+  {
+    "text": "the",
+    "start": 168.48,
+    "end": 168.66,
+    "id": "w347"
+  },
+  {
+    "text": "Loop",
+    "start": 168.78,
+    "end": 168.98,
+    "id": "w348"
+  },
+  {
+    "text": "nennt",
+    "start": 168.98,
+    "end": 169.33,
+    "id": "w349"
+  },
+  {
+    "text": "man",
+    "start": 169.33,
+    "end": 169.5,
+    "id": "w350"
+  },
+  {
+    "text": "das.",
+    "start": 169.54,
+    "end": 169.97,
+    "id": "w351"
+  },
+  {
+    "text": "Die",
+    "start": 170.22,
+    "end": 170.31,
+    "id": "w352"
+  },
+  {
+    "text": "Kehrseite,",
+    "start": 170.31,
+    "end": 171.38,
+    "id": "w353"
+  },
+  {
+    "text": "Prompt",
+    "start": 171.41,
+    "end": 172.02,
+    "id": "w354"
+  },
+  {
+    "text": "Injection.",
+    "start": 172.02,
+    "end": 173,
+    "id": "w355"
+  },
+  {
+    "text": "Versteckte",
+    "start": 173.22,
+    "end": 173.89,
+    "id": "w356"
+  },
+  {
+    "text": "Anweisungen",
+    "start": 173.94,
+    "end": 174.88,
+    "id": "w357"
+  },
+  {
+    "text": "in",
+    "start": 174.89,
+    "end": 175.07,
+    "id": "w358"
+  },
+  {
+    "text": "einer",
+    "start": 175.07,
+    "end": 175.49,
+    "id": "w359"
+  },
+  {
+    "text": "Datei",
+    "start": 175.5,
+    "end": 175.98,
+    "id": "w360"
+  },
+  {
+    "text": "oder",
+    "start": 176.14,
+    "end": 176.33,
+    "id": "w361"
+  },
+  {
+    "text": "Webseite",
+    "start": 176.33,
+    "end": 177,
+    "id": "w362"
+  },
+  {
+    "text": "können",
+    "start": 177.22,
+    "end": 177.37,
+    "id": "w363"
+  },
+  {
+    "text": "den",
+    "start": 177.37,
+    "end": 177.55,
+    "id": "w364"
+  },
+  {
+    "text": "Agenten",
+    "start": 177.55,
+    "end": 177.98,
+    "id": "w365"
+  },
+  {
+    "text": "Dinge",
+    "start": 177.98,
+    "end": 178.29,
+    "id": "w366"
+  },
+  {
+    "text": "tun",
+    "start": 178.29,
+    "end": 178.47,
+    "id": "w367"
+  },
+  {
+    "text": "lassen,",
+    "start": 178.47,
+    "end": 178.97,
+    "id": "w368"
+  },
+  {
+    "text": "die",
+    "start": 179.01,
+    "end": 179.15,
+    "id": "w369"
+  },
+  {
+    "text": "niemand",
+    "start": 179.15,
+    "end": 179.49,
+    "id": "w370"
+  },
+  {
+    "text": "wollte.",
+    "start": 179.5,
+    "end": 179.99,
+    "id": "w371"
+  },
+  {
+    "text": "Genau",
+    "start": 180.22,
+    "end": 180.39,
+    "id": "w372"
+  },
+  {
+    "text": "dafür",
+    "start": 180.39,
+    "end": 180.66,
+    "id": "w373"
+  },
+  {
+    "text": "gibt",
+    "start": 180.78,
+    "end": 181.08,
+    "id": "w374"
+  },
+  {
+    "text": "es",
+    "start": 181.14,
+    "end": 181.24,
+    "id": "w375"
+  },
+  {
+    "text": "Guardrails",
+    "start": 181.24,
+    "end": 181.97,
+    "id": "w376"
+  },
+  {
+    "text": "und",
+    "start": 182.01,
+    "end": 182.24,
+    "id": "w377"
+  },
+  {
+    "text": "Review.",
+    "start": 182.24,
+    "end": 183,
+    "id": "w378"
+  },
+  {
+    "text": "Kurz",
+    "start": 183.22,
+    "end": 183.41,
+    "id": "w379"
+  },
+  {
+    "text": "gesagt,",
+    "start": 183.41,
+    "end": 184.23,
+    "id": "w380"
+  },
+  {
+    "text": "der",
+    "start": 184.23,
+    "end": 184.5,
+    "id": "w381"
+  },
+  {
+    "text": "Chatbot",
+    "start": 184.54,
+    "end": 185.25,
+    "id": "w382"
+  },
+  {
+    "text": "redet,",
+    "start": 185.25,
+    "end": 186,
+    "id": "w383"
+  },
+  {
+    "text": "der",
+    "start": 186.14,
+    "end": 186.33,
+    "id": "w384"
+  },
+  {
+    "text": "Agent",
+    "start": 186.33,
+    "end": 186.78,
+    "id": "w385"
+  },
+  {
+    "text": "handelt.",
+    "start": 186.94,
+    "end": 187.89,
+    "id": "w386"
   }
 ]

@@ -445,6 +445,7 @@
 <div id="root" data-composition-id="ch06" data-width="1920" data-height="1080">
   <div class="chrome" data-layout-ignore><div>06 / Praxis</div><div class="right"></div></div>
   <div class="progress" id="progress"></div>
+  <div class="counters" data-layout-ignore><div class="clip" id="cnt06-47" data-start="0.00" data-duration="29.00">Glossar 47 / 50</div><div class="clip" id="cnt06-48" data-start="29.00" data-duration="35.00">Glossar 48 / 50</div><div class="clip" id="cnt06-49" data-start="64.00" data-duration="7.92">Glossar 49 / 50</div><div class="clip" id="cnt06-50" data-start="71.92" data-duration="41.07">Glossar 50 / 50</div></div>
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
   <div class="clip chapter-card" id="cc" data-start="0" data-duration="3.0" data-track-index="99" style="z-index:100">
     <div id="cc-in" class="cc-grid">
@@ -457,7 +458,7 @@
   </div>
 
   <div class="stage">
-    <div class="clip" data-start="3.01" data-duration="28.03" data-track-index="1" id="b1">
+    <div class="clip" data-start="3.01" data-duration="27.99" data-track-index="1" id="b1">
       <div id="b1-in">
         <div class="ticket">
           <div class="id">TICKET #4711 · BUG</div>
@@ -469,7 +470,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="30.99" data-duration="14.33" data-track-index="2" id="b2">
+    <div class="clip" data-start="30.95" data-duration="14.29" data-track-index="2" id="b2">
       <div id="b2-in">
         <div class="term">Die Aufgabe</div>
         <div class="grid2" style="margin-top:22px;align-items:center">
@@ -492,7 +493,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="45.27" data-duration="16.77" data-track-index="3" id="b3">
+    <div class="clip" data-start="45.19" data-duration="16.97" data-track-index="3" id="b3">
       <div id="b3-in">
         <div class="term">Der Durchlauf</div>
         <div class="term-win" style="margin-top:16px;max-width:1150px">
@@ -509,7 +510,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="61.99" data-duration="21.11" data-track-index="4" id="b4">
+    <div class="clip" data-start="62.11" data-duration="29.91" data-track-index="4" id="b4">
       <div id="b4-in" class="grid2">
         <div class="card" style="border-color:rgba(63,122,47,.35)">
           <div class="h green">Gut geeignet</div>
@@ -526,7 +527,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="83.05" data-duration="9.35" data-track-index="5" id="b5">
+    <div class="clip" data-start="91.97" data-duration="10.27" data-track-index="5" id="b5">
       <div id="b5-in">
         <div class="term">Drei Regeln</div>
         <div class="rules" style="margin-top:24px">
@@ -537,7 +538,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="92.35" data-duration="10.75" data-track-index="6" id="b6">
+    <div class="clip" data-start="102.19" data-duration="10.80" data-track-index="6" id="b6">
       <div id="b6-in">
         <div class="statement md">Der Agent ist ein<br><span class="accent">Kollege.</span> Kein Orakel.</div>
         <div class="def dim" style="margin-top:24px;font-size:26px">Am Anfang klein anfangen — dann wachsen die Aufgaben mit dem Vertrauen.</div>
@@ -547,27 +548,27 @@
 </div>
 <script>
   const tl = gsap.timeline({ paused: true });
-  tl.fromTo("#progress", {scaleX:0.826548}, {scaleX:0.956747, duration:103.10, ease:"none"}, 0);
+  tl.fromTo("#progress", {scaleX:0.836808}, {scaleX:0.962040, duration:112.99, ease:"none"}, 0);
   tl.fromTo("#cc-in", {opacity:1}, {opacity:0,duration:0.5,ease:"power2.in"}, 2.50);
   tl.fromTo([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, {opacity:1,duration:0.5}, 3.00);
   tl.set([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, 0);
   tl.fromTo("#cc .rule", {scaleX:0}, {scaleX:1,duration:0.7,ease:"power3.out"}, 0.35);
   tl.fromTo("#b1-in .ticket", {opacity:0,y:22}, {opacity:1,y:0,duration:0.5}, 3.06);
-  tl.to("#b1-in", {opacity:0,duration:0.3}, 30.69);
-  tl.fromTo("#b2-in .term", {opacity:0}, {opacity:1,duration:0.3}, 31.04);
-  tl.fromTo("#b2-in .rule-item", {opacity:0,x:-14}, {opacity:1,x:0,duration:0.35,stagger:0.45}, 33.04);
-  tl.to("#b2-in", {opacity:0,duration:0.3}, 44.97);
-  tl.fromTo("#l1", {opacity:0}, {opacity:1,duration:0.3}, 45.32);
-  tl.fromTo("#l2", {opacity:0}, {opacity:1,duration:0.3}, 49.20);
-  tl.fromTo("#l3", {opacity:0}, {opacity:1,duration:0.3}, 53.72);
-  tl.fromTo("#l4", {opacity:0}, {opacity:1,duration:0.3}, 55.46);
-  tl.fromTo("#l5", {opacity:0}, {opacity:1,duration:0.3}, 56.64);
-  tl.to("#b3-in", {opacity:0,duration:0.3}, 61.69);
-  tl.fromTo("#b4-in > .card", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,stagger:0.35}, 62.04);
-  tl.to("#b4-in", {opacity:0,duration:0.3}, 82.75);
-  tl.fromTo("#b5-in .rule-item", {opacity:0,x:-14}, {opacity:1,x:0,duration:0.35,stagger:0.6}, 83.10);
-  tl.to("#b5-in", {opacity:0,duration:0.3}, 92.05);
-  tl.fromTo("#b6-in", {opacity:0,y:26}, {opacity:1,y:0,duration:0.5}, 92.40);
+  tl.to("#b1-in", {opacity:0,duration:0.3}, 30.65);
+  tl.fromTo("#b2-in .term", {opacity:0}, {opacity:1,duration:0.3}, 31.00);
+  tl.fromTo("#b2-in .rule-item", {opacity:0,x:-14}, {opacity:1,x:0,duration:0.35,stagger:0.45}, 32.85);
+  tl.to("#b2-in", {opacity:0,duration:0.3}, 44.89);
+  tl.fromTo("#l1", {opacity:0}, {opacity:1,duration:0.3}, 45.24);
+  tl.fromTo("#l2", {opacity:0}, {opacity:1,duration:0.3}, 49.23);
+  tl.fromTo("#l3", {opacity:0}, {opacity:1,duration:0.3}, 53.80);
+  tl.fromTo("#l4", {opacity:0}, {opacity:1,duration:0.3}, 55.31);
+  tl.fromTo("#l5", {opacity:0}, {opacity:1,duration:0.3}, 56.88);
+  tl.to("#b3-in", {opacity:0,duration:0.3}, 61.81);
+  tl.fromTo("#b4-in > .card", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,stagger:0.35}, 62.16);
+  tl.to("#b4-in", {opacity:0,duration:0.3}, 91.67);
+  tl.fromTo("#b5-in .rule-item", {opacity:0,x:-14}, {opacity:1,x:0,duration:0.35,stagger:0.6}, 92.02);
+  tl.to("#b5-in", {opacity:0,duration:0.3}, 101.89);
+  tl.fromTo("#b6-in", {opacity:0,y:26}, {opacity:1,y:0,duration:0.5}, 102.24);
   window.__timelines["ch06"] = tl;
 </script>
 </template>

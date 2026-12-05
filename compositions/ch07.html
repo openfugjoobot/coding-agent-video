@@ -432,8 +432,8 @@
 </style>
 <style>
 
-.bigwall { position:absolute; inset:0; padding:104px 80px 130px; display:grid; grid-template-columns:repeat(8,1fr); gap:10px; align-content:start; }
-.bigwall .w { border:1px solid var(--line); border-radius:14px; padding:12px 14px; font-family:var(--mono); font-size:15px; color:var(--ink); background:#ffffff; box-shadow:var(--shadow); white-space:nowrap; overflow:hidden; }
+.bigwall { position:absolute; inset:0; padding:104px 80px 130px; display:grid; grid-template-columns:repeat(9,1fr); gap:10px; align-content:start; }
+.bigwall .w { border:1px solid var(--line); border-radius:14px; padding:10px 12px; font-family:var(--mono); font-size:13.5px; color:var(--ink); background:#ffffff; box-shadow:var(--shadow); white-space:nowrap; overflow:hidden; }
 .bigwall .w.hot { border-color:rgba(0,104,151,.5); color:var(--amber); }
 .take { display:flex; gap:26px; align-items:flex-start; margin-bottom:26px; }
 .take .n { font-family:var(--mono); font-size:28px; color:var(--amber); width:56px; flex:none; }
@@ -442,7 +442,7 @@
 
 </style>
 <div id="root" data-composition-id="ch07" data-width="1920" data-height="1080">
-  <div class="bigwall" id="wall7" data-layout-ignore><div class="w hot">LLM</div><div class="w">Token</div><div class="w">Training</div><div class="w">Inferenz</div><div class="w">Parameter</div><div class="w">Kontextfenster</div><div class="w">Embedding</div><div class="w hot">Prompt</div><div class="w">System-Prompt</div><div class="w">Temperatur</div><div class="w">Halluzination</div><div class="w">Stichtag</div><div class="w">Tool Use</div><div class="w">Function Calling</div><div class="w hot">Agentenschleife</div><div class="w">Workflow</div><div class="w">MCP</div><div class="w">Structured Output</div><div class="w">RAG</div><div class="w">Reasoning</div><div class="w">Guardrails</div><div class="w hot">Human in the Loop</div><div class="w">Repo-Kontext</div><div class="w">AGENTS.md</div><div class="w">Plan-Modus</div><div class="w">Sandbox</div><div class="w">Permissions</div><div class="w">Diff</div><div class="w hot">Subagents</div><div class="w">Hooks &amp; Skills</div><div class="w">Pull Request</div></div>
+  <div class="bigwall" id="wall7" data-layout-ignore><div class="w hot">LLM</div><div class="w">Training</div><div class="w">Stichtag</div><div class="w">Inferenz</div><div class="w">Token</div><div class="w">Parameter</div><div class="w">Fine-Tuning</div><div class="w hot">Kontextfenster</div><div class="w">Embedding</div><div class="w">Vektorsuche</div><div class="w">Prompt</div><div class="w">System-Prompt</div><div class="w">Temperatur</div><div class="w">Halluzination</div><div class="w hot">Grounding</div><div class="w">Tool Use</div><div class="w">Function Calling</div><div class="w">Computer Use</div><div class="w">Agentenschleife</div><div class="w">Tracing</div><div class="w">Workflow</div><div class="w hot">MCP</div><div class="w">Agent-to-Agent (A2A)</div><div class="w">Structured Output</div><div class="w">RAG</div><div class="w">Reasoning</div><div class="w">Guardrails</div><div class="w">Human in the Loop</div><div class="w hot">Prompt Injection</div><div class="w">Repo-Kontext</div><div class="w">Code-Index</div><div class="w">AGENTS.md</div><div class="w">Plan-Modus</div><div class="w">Slash-Commands</div><div class="w">Checkpoint</div><div class="w hot">Sandbox</div><div class="w">Permissions</div><div class="w">Diff</div><div class="w">Subagents</div><div class="w">Hooks &amp; Skills</div><div class="w">Kontextkompression</div><div class="w">Evals</div><div class="w hot">Pull Request</div><div class="w">Offene Modelle</div><div class="w">Zero Data Retention</div><div class="w">Abo/API-Abrechnung</div><div class="w">Agent HQ</div><div class="w">Definition of Done</div><div class="w">Boilerplate</div><div class="w hot">Regressionstests</div></div>
   <div class="chrome" data-layout-ignore><div>07 / Glossar</div><div class="right"></div></div>
   <div class="progress" id="progress"></div>
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
@@ -450,7 +450,7 @@
   <div class="stage">
     <div class="clip" data-start="0.0" data-duration="7.00" data-track-index="1" id="b1">
       <div id="b1-in" style="background:#ffffff;padding:40px 44px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
-        <div class="term">31 Begriffe</div>
+        <div class="term">50 Begriffe</div>
         <div class="statement sm" style="font-size:58px;margin-top:10px">Die Wand ist voll.</div>
       </div>
     </div>
@@ -470,14 +470,14 @@
       <div id="b3-in" style="background:#ffffff;padding:44px 50px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
         <div class="term" style="margin-bottom:16px">Das Glossar</div>
         <div class="endtitle">Was ist ein<br><span class="accent">Coding Agent?</span></div>
-        <div class="def dim" style="margin-top:22px;font-size:26px">31 Begriffe · ein Beispiel · 13 Minuten</div>
+        <div class="def dim" style="margin-top:22px;font-size:26px">50 Begriffe · ein Beispiel · 15 Minuten</div>
       </div>
     </div>
   </div>
 </div>
 <script>
   const tl = gsap.timeline({ paused: true });
-  tl.fromTo("#progress", {scaleX:0.956747}, {scaleX:1.000000, duration:34.25, ease:"none"}, 0);
+  tl.fromTo("#progress", {scaleX:0.962040}, {scaleX:1.000000, duration:34.25, ease:"none"}, 0);
   tl.fromTo("#b1-in", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4}, 0.2);
   tl.to("#b1-in", {opacity:0,duration:0.25}, 6.70);
   tl.fromTo("#b2-in", {opacity:0,y:24}, {opacity:1,y:0,duration:0.45}, 7.00);

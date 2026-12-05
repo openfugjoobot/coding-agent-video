@@ -56,3 +56,20 @@ weil sie nichts mit dem Thema zu tun haben.
 - Eine Captions-Datei mit 458 Gruppen (`timeline_track_too_dense`) — so bleibt
   alles auf einer Untertitelspur.
 - Kapitelkarten 2 s: geben Atemraum zwischen den Themen.
+
+## Erweiterung auf 50 Begriffe (Dezember 2026)
+
+- 19 neue Begriffe: Fine-Tuning, Vektorsuche, Grounding (Kap. 2), Computer Use,
+  Tracing, Agent-to-Agent (A2A), Prompt Injection (Kap. 3), Code-Index,
+  Slash-Commands, Checkpoint, Evals (Kap. 4), Offene Modelle, Zero Data Retention,
+  Abo/API-Abrechnung, Agent HQ (Kap. 5), Definition of Done, Boilerplate,
+  Regressionstests (Kap. 6).
+- Vier eigene Beats neu (Fine-Tuning, Computer Use, A2A, Prompt Injection, Evals
+  als Erweiterungsbeats), Rest in bestehende Beats eingebettet; Zähler jetzt
+  01–50, Wand mit 9 Spalten × 6 Reihen.
+- Neu vertont (Kore, gleiche Stimme): Kap. 2, 3, 4, 6. Neu transkribiert
+  (whisper `small`, `-l de`), Beats gegen die gesprochenen Sätze geprüft
+  (`tools/audit.py`).
+- Finale Länge: 902,3 s (15:02), 1920×1080, 30 fps.
+- `check`: 0 Fehler; Kontrast 46/46; Layout/Motion/Audio sauber; 7 erwartete
+  `text_below_floor`-Warnungen (Wand, Karten-Header, Mikro-Labels = Textur).

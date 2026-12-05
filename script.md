@@ -1,7 +1,7 @@
 # Was ist ein Coding Agent? — Skript
 
 Sprechertext pro Kapitel. Sätze sind die Caption- und Beat-Einheiten.
-Ziel: ~1.750 Wörter, 13–14 Minuten. Stand der Tool-Landschaft: Dezember 2026.
+Ziel: ~2.100 Wörter, ~15 Minuten. Stand der Tool-Landschaft: Dezember 2026.
 
 ## 01 — Hook: Der Satz im Terminal
 
@@ -27,13 +27,16 @@ Die kleinste Einheit dabei ist ein Token — ein Wort, ein Wortteil oder ein Sat
 Die Größe eines Modells wird in Parametern gemessen.
 Das sind die gelernten Zahlen im Netzwerk, so etwas wie Erfahrung.
 Mehr Parameter heißen nicht automatisch besser, aber meistens leistungsfähiger.
+Und ein Basismodell lässt sich nachträglich anpassen.
+Fine-Tuning heißt: Man trainiert ein fertiges Modell mit eigenen Daten weiter — zum Beispiel mit dem Code einer Firma.
+Das macht es spezialisierter, aber auch aufwendiger zu pflegen.
 Ein entscheidender Begriff ist das Kontextfenster.
 Es ist das Arbeitsgedächtnis des Modells: alles, was es in diesem Moment sehen kann — deine Frage, die Anweisung, der bisherige Chat.
 Moderne Modelle schaffen Hunderttausende Token — grob gesagt, mehrere hundert Seiten Text.
 Was nicht hineinpasst, existiert für das Modell nicht.
 Und selbst was hineinpasst, kann verloren gehen: Wichtiges gehört an den Anfang oder ans Ende.
 Verwandt ist das Embedding: ein Text wird zu einem Zahlenvektor, und ähnliche Bedeutungen liegen nah beieinander.
-Darauf baut die Suche in großen Codebasen auf.
+Darauf baut die Vektorsuche in großen Codebasen auf: Stellen mit ähnlicher Bedeutung landen als Treffer im Kontext.
 Zwei Regler kommen dazu.
 Der Prompt ist die Aufgabe, die du stellst.
 Der System-Prompt ist die Rollenanweisung, die vorher gesetzt wird — zum Beispiel: Du bist ein präziser Code-Reviewer.
@@ -43,6 +46,7 @@ Eine letzte Eigenheit: die Halluzination.
 Das Modell erfindet selbstbewusst Dinge, die plausibel klingen — eine Funktion, die es nicht gibt, eine Bibliothek, die nie existierte.
 Es lügt nicht, es sagt Wahrscheinliches voraus.
 Deshalb prüft man, was ein Modell behauptet.
+Und im Agenten übernimmt das Grounding: Antworten werden an echte Quellen gebunden — Dateien, Tests, Dokumentation.
 
 ## 03 — Vom Chat zum Agenten
 
@@ -53,14 +57,19 @@ Tool Use, auch Function Calling genannt: Das Modell bekommt eine Liste von Werkz
 Es sagt nicht: Hier ist der Code.
 Es sagt: Führe diesen Befehl aus.
 Das Programm führt ihn aus und gibt das Ergebnis zurück.
+Manche Agenten steuern sogar den Bildschirm — Maus, Tastatur, Browser.
+Das nennt man Computer Use.
 Damit entsteht die Agentenschleife: planen, Werkzeug wählen, ausführen, Ergebnis beobachten, neu planen.
 So lange, bis die Aufgabe erledigt ist oder das Modell aufgibt.
+Jeder Schritt landet in einem Trace — Tracing macht den Agenten nachvollziehbar.
 Ein Agent ist also ein LLM plus Werkzeuge plus eine Schleife plus ein Ziel.
 Der Unterschied zum Workflow: Ein Workflow folgt festen Schritten, ein Agent entscheidet selbst, welchen Schritt er als Nächstes geht.
 Deshalb ist ein Agent flexibler — und schwerer vorherzusagen.
 Für die Werkzeuge gibt es inzwischen einen Standard: MCP, das Model Context Protocol.
 Statt jede Anbindung einzeln zu bauen, beschreibt ein MCP-Server seine Fähigkeiten — zum Beispiel Fahrplandaten, Kennzahlen oder Tickets — und jeder Agent, der MCP spricht, kann sie nutzen.
 Es ist so etwas wie USB für KI-Werkzeuge.
+Und damit Agenten zusammenarbeiten, gibt es Agent-to-Agent, kurz A2A — sie geben sich gegenseitig Aufgaben weiter.
+Aus vielen Spezialisten wird so ein Team.
 Und noch ein Begriff: Structured Output.
 Statt freiem Text kann das Modell ein festes Format liefern — zum Beispiel JSON mit den Feldern Datei, Zeile und Änderung.
 Das macht Agenten zuverlässig: Das Programm weiß genau, was es bekommt.
@@ -70,6 +79,9 @@ Es rät also weniger aus dem Gedächtnis und arbeitet mit dem, was wirklich im P
 Und Reasoning: das Modell denkt erst nach, bevor es handelt.
 Damit ein Agent in einer Firma laufen darf, braucht es außerdem Guardrails: feste Grenzen, die nicht überschritten werden — und oft einen Menschen, der freigibt.
 Human in the loop nennt man das.
+Die Kehrseite: Prompt Injection.
+Versteckte Anweisungen in einer Datei oder Webseite können den Agenten Dinge tun lassen, die niemand wollte.
+Genau dafür gibt es Guardrails und Review.
 Kurz gesagt: Der Chatbot redet.
 Der Agent handelt.
 
@@ -78,7 +90,7 @@ Der Agent handelt.
 Jetzt wird es konkret: Was braucht ein Agent, um wirklich Code zu ändern?
 Zuerst Kontext.
 Ein Coding Agent muss verstehen, wie dein Repository aufgebaut ist.
-Er liest Dateien, durchsucht den Code, oft über einen Index, der das Projekt vorab erschließt.
+Er liest Dateien, durchsucht den Code — oft über einen Code-Index, der das Projekt vorab erschließt.
 Guter Kontext ist die halbe Miete.
 Die meisten schlechten Ergebnisse kommen von falschem oder fehlendem Kontext.
 Dann die Werkzeuge: Dateien lesen und schreiben, die Shell benutzen, Tests starten, Git bedienen.
@@ -91,6 +103,8 @@ Bevor er schreibt, plant er oft.
 Der Plan-Modus ist ein eigener Schritt: erst analysieren, dann Änderungen vorschlagen, dann umsetzen.
 Im Plan-Modus ändert er nichts, bevor du den Plan freigibst.
 Das ist der Moment, in dem du eingreifen kannst, bevor Code entsteht.
+Für wiederkehrende Abläufe gibt es Slash-Commands: /fix, /review, /test — ein Wort, ein Ablauf.
+Und bevor er schreibt, setzt er einen Checkpoint: einen Stand, zu dem man jederzeit zurück kann.
 Sicherheit ist ein eigenes Kapitel: Sandbox und Permissions.
 Der Agent darf nicht einfach alles.
 Man legt fest, welche Befehle ohne Nachfrage laufen, welche bestätigt werden müssen und was gar nicht geht.
@@ -103,6 +117,8 @@ Der Hauptagent behält den Überblick.
 Dazu kommen Hooks und Skills: feste Regeln und wiederverwendbare Fähigkeiten, die ein Team dem Agenten mitgibt.
 Ein Skill sagt dem Agenten zum Beispiel, wie euer Lint-Stil aussieht — einmal beschrieben, immer angewendet.
 Und wenn der Kontext voll wird, komprimiert der Agent ältere Schritte — Kontextkompression.
+Ob der Agent wirklich besser wird, misst man mit Evals: einer Sammlung von Testaufgaben, die er regelmäßig bestehen muss.
+Nur so merkt man, ob ein neues Modell oder ein neuer Prompt wirklich hilft.
 Am Ende steht der Pull Request: das Review-Gate.
 Nichts landet im Hauptzweig, ohne dass ein Mensch den Diff gesehen hat.
 Das ist die Anatomie: Kontext, Werkzeuge, Anweisungen, Plan, Berechtigungen, Diff, Tests, Subagents.
@@ -158,6 +174,7 @@ Test grün.
 Er zeigt den Diff.
 Du liest ihn, nickst, und der Pull Request geht raus.
 Wo das gut funktioniert: Boilerplate, Tests schreiben, Refactorings, klar reproduzierbare Bugs, Migrationen.
+Gerade deshalb sind Regressionstests das Sicherheitsnetz: Sie decken ab, was schon funktioniert hat — und was der Agent nicht kaputt machen darf.
 Wo du vorsichtig sein musst: Architekturentscheidungen, Sicherheitscode, unklare Anforderungen.
 Ein Agent optimiert auf Tests grün, nicht auf richtiges Produkt.
 Drei Regeln, die den Unterschied machen.

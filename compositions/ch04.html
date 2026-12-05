@@ -445,12 +445,16 @@
 .sub .help { position:absolute; width:340px; height:96px; display:flex; align-items:center; padding:14px 18px; border:1px solid var(--line); border-radius:12px; background:var(--panel); font-size:21px; line-height:1.35; }
 .sub .help > div { width:100%; }
 .sub svg { position:absolute; inset:0; }
+.callout { font-family:var(--mono); font-size:22px; background:var(--term-bg); color:var(--term-ink); border:1px solid var(--term-bar); border-radius:16px; padding:16px 20px; }
+.callout .fn { color:var(--blue-200); }
+.callout .arg { color:#ffc46b; }
+.callout .res { color:var(--green-fill); }
 
 </style>
 <div id="root" data-composition-id="ch04" data-width="1920" data-height="1080">
   <div class="chrome" data-layout-ignore><div>04 / Anatomie</div><div class="right"></div></div>
   <div class="progress" id="progress"></div>
-  <div class="counters" data-layout-ignore><div class="clip" id="cnt04-22" data-start="0.00" data-duration="12.40">Glossar 22 / 31</div><div class="clip" id="cnt04-23" data-start="12.40" data-duration="33.26">Glossar 23 / 31</div><div class="clip" id="cnt04-24" data-start="45.66" data-duration="11.35">Glossar 24 / 31</div><div class="clip" id="cnt04-25" data-start="57.01" data-duration="19.21">Glossar 25 / 31</div><div class="clip" id="cnt04-26" data-start="76.22" data-duration="0.79">Glossar 26 / 31</div><div class="clip" id="cnt04-27" data-start="77.01" data-duration="23.06">Glossar 27 / 31</div><div class="clip" id="cnt04-28" data-start="100.07" data-duration="11.45">Glossar 28 / 31</div><div class="clip" id="cnt04-29" data-start="111.52" data-duration="7.80">Glossar 29 / 31</div><div class="clip" id="cnt04-30" data-start="119.32" data-duration="21.43">Glossar 30 / 31</div><div class="clip" id="cnt04-31" data-start="140.75" data-duration="18.70">Glossar 31 / 31</div></div>
+  <div class="counters" data-layout-ignore><div class="clip" id="cnt04-29" data-start="0.00" data-duration="12.08">Glossar 29 / 50</div><div class="clip" id="cnt04-30" data-start="12.08" data-duration="3.79">Glossar 30 / 50</div><div class="clip" id="cnt04-31" data-start="15.87" data-duration="28.93">Glossar 31 / 50</div><div class="clip" id="cnt04-32" data-start="44.80" data-duration="10.82">Glossar 32 / 50</div><div class="clip" id="cnt04-33" data-start="55.62" data-duration="18.37">Glossar 33 / 50</div><div class="clip" id="cnt04-34" data-start="73.99" data-duration="8.22">Glossar 34 / 50</div><div class="clip" id="cnt04-35" data-start="82.21" data-duration="6.37">Glossar 35 / 50</div><div class="clip" id="cnt04-36" data-start="88.58" data-duration="0.78">Glossar 36 / 50</div><div class="clip" id="cnt04-37" data-start="89.36" data-duration="21.53">Glossar 37 / 50</div><div class="clip" id="cnt04-38" data-start="110.89" data-duration="10.63">Glossar 38 / 50</div><div class="clip" id="cnt04-39" data-start="121.52" data-duration="7.87">Glossar 39 / 50</div><div class="clip" id="cnt04-40" data-start="129.39" data-duration="18.71">Glossar 40 / 50</div><div class="clip" id="cnt04-41" data-start="148.10" data-duration="5.45">Glossar 41 / 50</div><div class="clip" id="cnt04-42" data-start="153.55" data-duration="11.07">Glossar 42 / 50</div><div class="clip" id="cnt04-43" data-start="164.62" data-duration="17.93">Glossar 43 / 50</div></div>
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
   <div class="clip chapter-card" id="cc" data-start="0" data-duration="3.0" data-track-index="99" style="z-index:100">
     <div id="cc-in" class="cc-grid">
@@ -463,7 +467,7 @@
   </div>
 
   <div class="stage">
-    <div class="clip" data-start="3.13" data-duration="24.93" data-track-index="1" id="b1">
+    <div class="clip" data-start="2.95" data-duration="24.79" data-track-index="1" id="b1">
       <div id="b1-in" class="grid2" style="align-items:center">
         <div class="card">
           <div class="h">Repository</div>
@@ -476,6 +480,7 @@
             <div>&nbsp;&nbsp;│&nbsp;&nbsp;└─ <span class="hl">login.spec.ts</span></div>
             <div>&nbsp;&nbsp;└─ package.json</div>
           </div>
+          <div class="mono" id="idxline" style="margin-top:14px;font-size:18px;color:var(--amber)">Code-Index · 1.284 Dateien</div>
         </div>
         <div>
           <div class="statement sm" style="font-size:56px">Kontext ist<br>die halbe Miete.</div>
@@ -484,7 +489,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="28.01" data-duration="12.53" data-track-index="2" id="b2">
+    <div class="clip" data-start="27.69" data-duration="12.43" data-track-index="2" id="b2">
       <div id="b2-in">
         <div class="term">Die Werkzeuge</div>
         <div class="row" style="margin-top:26px;gap:14px;flex-wrap:wrap">
@@ -495,7 +500,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="40.49" data-duration="14.77" data-track-index="3" id="b3">
+    <div class="clip" data-start="40.07" data-duration="13.91" data-track-index="3" id="b3">
       <div id="b3-in">
         <div class="term">Projektanweisungen</div>
         <div class="card" style="margin-top:22px;max-width:1100px">
@@ -510,7 +515,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="55.21" data-duration="18.53" data-track-index="4" id="b4">
+    <div class="clip" data-start="53.93" data-duration="18.09" data-track-index="4" id="b4">
       <div id="b4-in">
         <div class="term">Plan-Modus</div>
         <div class="col" style="margin-top:20px;gap:12px;max-width:1000px">
@@ -523,7 +528,31 @@
       </div>
     </div>
 
-    <div class="clip" data-start="73.69" data-duration="22.29" data-track-index="5" id="b5">
+    <div class="clip" data-start="71.97" data-duration="14.01" data-track-index="5" id="b4b">
+      <div id="b4b-in">
+        <div class="term">Slash-Commands · Checkpoint</div>
+        <div class="grid2" style="margin-top:24px;align-items:start">
+          <div>
+            <div class="callout" style="font-size:26px;line-height:1.7">
+              <div><span class="fn">/fix</span> <span class="arg">login</span></div>
+              <div><span class="fn">/review</span></div>
+              <div><span class="fn">/test</span></div>
+            </div>
+            <div class="def dim" style="font-size:24px;margin-top:16px">Ein Wort, ein Ablauf — statt jedes Mal den ganzen Prompt.</div>
+          </div>
+          <div class="card">
+            <div class="h">Checkpoint</div>
+            <div class="row" style="margin-top:22px;gap:0;align-items:center">
+              <span class="mono" style="font-size:22px;color:var(--muted)">●─────●─────<span class="accent">●</span></span>
+              <span class="mono accent" style="font-size:26px;margin-left:16px">↺</span>
+            </div>
+            <div class="def" style="font-size:26px;margin-top:18px">Ein Stand, zu dem man <span class="accent">jederzeit zurück</span> kann.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="85.93" data-duration="21.57" data-track-index="6" id="b5">
       <div id="b5-in">
         <div class="term">Sandbox · Permissions</div>
         <div class="gate" style="margin-top:24px">
@@ -535,7 +564,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="95.93" data-duration="12.29" data-track-index="6" id="b6">
+    <div class="clip" data-start="107.45" data-duration="10.77" data-track-index="7" id="b6">
       <div id="b6-in" class="grid2" style="align-items:center">
         <div>
           <div class="term">Diff</div>
@@ -551,7 +580,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="108.17" data-duration="10.45" data-track-index="7" id="b7">
+    <div class="clip" data-start="118.17" data-duration="10.37" data-track-index="8" id="b7">
       <div id="b7-in">
         <div class="term">Subagents</div>
         <div class="sub" style="margin-top:20px">
@@ -568,7 +597,7 @@
       </div>
     </div>
 
-    <div class="clip" data-start="118.57" data-duration="20.99" data-track-index="8" id="b8">
+    <div class="clip" data-start="128.49" data-duration="21.93" data-track-index="9" id="b8">
       <div id="b8-in">
         <div class="term">Hooks · Skills</div>
         <div class="row" style="margin-top:22px;gap:14px">
@@ -580,7 +609,21 @@
       </div>
     </div>
 
-    <div class="clip" data-start="139.51" data-duration="19.94" data-track-index="9" id="b9">
+    <div class="clip" data-start="150.37" data-duration="12.61" data-track-index="10" id="b8b">
+      <div id="b8b-in">
+        <div class="term">Evals</div>
+        <div class="statement sm" style="font-size:52px;margin-top:10px">Tests für den <span class="accent">Agenten selbst.</span></div>
+        <div class="datalist" style="margin-top:32px;max-width:980px">
+          <div class="datarow" id="ev1"><span class="lab">Bug fixen</span><span class="bar"><i style="width:90%"></i></span><span class="val">18 / 20</span></div>
+          <div class="datarow" id="ev2"><span class="lab">Tests schreiben</span><span class="bar"><i style="width:85%"></i></span><span class="val">17 / 20</span></div>
+          <div class="datarow" id="ev3"><span class="lab">Refactoring</span><span class="bar"><i style="width:70%"></i></span><span class="val">14 / 20</span></div>
+          <div class="datarow" id="ev4"><span class="lab">Doku</span><span class="bar"><i style="width:95%"></i></span><span class="val">19 / 20</span></div>
+        </div>
+        <div class="def dim" style="margin-top:24px;font-size:24px">Nur so merkt man, ob ein neues Modell oder ein neuer Prompt wirklich hilft.</div>
+      </div>
+    </div>
+
+    <div class="clip" data-start="162.93" data-duration="19.62" data-track-index="11" id="b9">
       <div id="b9-in">
         <div class="term">Review-Gate</div>
         <div class="statement sm" style="font-size:56px;margin-top:14px">Nichts landet im Hauptzweig<br>ohne <span class="accent">menschlichen Blick.</span></div>
@@ -593,37 +636,44 @@
 </div>
 <script>
   const tl = gsap.timeline({ paused: true });
-  tl.fromTo("#progress", {scaleX:0.401611}, {scaleX:0.602973, duration:159.45, ease:"none"}, 0);
+  tl.fromTo("#progress", {scaleX:0.438268}, {scaleX:0.640594, duration:182.55, ease:"none"}, 0);
   tl.fromTo("#cc-in", {opacity:1}, {opacity:0,duration:0.5,ease:"power2.in"}, 2.50);
   tl.fromTo([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, {opacity:1,duration:0.5}, 3.00);
   tl.set([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, 0);
   tl.fromTo("#cc .rule", {scaleX:0}, {scaleX:1,duration:0.7,ease:"power3.out"}, 0.35);
-  tl.fromTo("#b1-in .card", {opacity:0,y:24}, {opacity:1,y:0,duration:0.5}, 3.28);
-  tl.fromTo("#b1-in > div:nth-of-type(2)", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45}, 20.77);
-  tl.to("#b1-in", {opacity:0,duration:0.3}, 27.71);
-  tl.fromTo("#b2-in .chip", {opacity:0,y:12}, {opacity:1,y:0,duration:0.25,stagger:0.09}, 28.06);
-  tl.fromTo("#b2-in .statement", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45}, 34.94);
-  tl.to("#b2-in", {opacity:0,duration:0.3}, 40.19);
-  tl.fromTo("#b3-in .card", {opacity:0,y:24}, {opacity:1,y:0,duration:0.5}, 40.54);
-  tl.fromTo("#b3-in .card .col > div", {opacity:0,x:-12}, {opacity:1,x:0,duration:0.3,stagger:0.35}, 48.88);
-  tl.to("#b3-in", {opacity:0,duration:0.3}, 54.91);
-  tl.fromTo("#b4-in .card", {opacity:0,x:-16}, {opacity:1,x:0,duration:0.4,stagger:0.55}, 55.26);
-  tl.fromTo("#b4-in .def", {opacity:0}, {opacity:1,duration:0.35}, 65.00);
-  tl.to("#b4-in", {opacity:0,duration:0.3}, 73.39);
-  tl.fromTo("#b5-in .g", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,stagger:0.3}, 73.74);
-  tl.fromTo("#b5-in .def", {opacity:0}, {opacity:1,duration:0.4}, 87.34);
-  tl.to("#b5-in", {opacity:0,duration:0.3}, 95.63);
-  tl.fromTo("#b6-in > *", {opacity:0,y:22}, {opacity:1,y:0,duration:0.45,stagger:0.4}, 95.98);
-  tl.to("#b6-in", {opacity:0,duration:0.3}, 107.87);
-  tl.fromTo("#b7-in .main", {opacity:0,scale:0.9}, {opacity:1,scale:1,duration:0.4}, 108.22);
-  tl.fromTo("#b7-in .help", {opacity:0,x:20}, {opacity:1,x:0,duration:0.35,stagger:0.35}, 108.52);
-  tl.to("#b7-in", {opacity:0,duration:0.3}, 118.27);
-  tl.fromTo("#b8-in .chip:not(#ch-comp)", {opacity:0}, {opacity:1,duration:0.3,stagger:0.3}, 118.62);
-  tl.fromTo("#b8-in .statement", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45}, 126.14);
-  tl.fromTo("#ch-comp", {opacity:0}, {opacity:1,duration:0.3}, 132.86);
-  tl.fromTo("#b8-def", {opacity:0}, {opacity:1,duration:0.35}, 126.84);
-  tl.to("#b8-in", {opacity:0,duration:0.3}, 139.21);
-  tl.fromTo("#b9-in", {opacity:0,y:26}, {opacity:1,y:0,duration:0.5}, 139.56);
+  tl.fromTo("#b1-in .card", {opacity:0,y:24}, {opacity:1,y:0,duration:0.5}, 3.10);
+  tl.fromTo("#idxline", {opacity:0}, {opacity:1,duration:0.35}, 14.06);
+  tl.fromTo("#b1-in > div:nth-of-type(2)", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45}, 20.14);
+  tl.to("#b1-in", {opacity:0,duration:0.3}, 27.39);
+  tl.fromTo("#b2-in .chip", {opacity:0,y:12}, {opacity:1,y:0,duration:0.25,stagger:0.09}, 27.74);
+  tl.fromTo("#b2-in .statement", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45}, 34.50);
+  tl.to("#b2-in", {opacity:0,duration:0.3}, 39.77);
+  tl.fromTo("#b3-in .card", {opacity:0,y:24}, {opacity:1,y:0,duration:0.5}, 40.12);
+  tl.fromTo("#b3-in .card .col > div", {opacity:0,x:-12}, {opacity:1,x:0,duration:0.3,stagger:0.35}, 47.46);
+  tl.to("#b3-in", {opacity:0,duration:0.3}, 53.63);
+  tl.fromTo("#b4-in .card", {opacity:0,x:-16}, {opacity:1,x:0,duration:0.4,stagger:0.55}, 53.98);
+  tl.fromTo("#b4-in .def", {opacity:0}, {opacity:1,duration:0.35}, 63.66);
+  tl.to("#b4-in", {opacity:0,duration:0.3}, 71.67);
+  tl.fromTo("#b4b-in .callout", {opacity:0,y:16}, {opacity:1,y:0,duration:0.4}, 72.02);
+  tl.fromTo("#b4b-in .card", {opacity:0,y:16}, {opacity:1,y:0,duration:0.4}, 80.06);
+  tl.to("#b4b-in", {opacity:0,duration:0.3}, 85.63);
+  tl.fromTo("#b5-in .g", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,stagger:0.3}, 85.98);
+  tl.fromTo("#b5-in .def", {opacity:0}, {opacity:1,duration:0.4}, 99.06);
+  tl.to("#b5-in", {opacity:0,duration:0.3}, 107.15);
+  tl.fromTo("#b6-in > *", {opacity:0,y:22}, {opacity:1,y:0,duration:0.45,stagger:0.4}, 107.50);
+  tl.to("#b6-in", {opacity:0,duration:0.3}, 117.87);
+  tl.fromTo("#b7-in .main", {opacity:0,scale:0.9}, {opacity:1,scale:1,duration:0.4}, 118.22);
+  tl.fromTo("#b7-in .help", {opacity:0,x:20}, {opacity:1,x:0,duration:0.35,stagger:0.35}, 118.52);
+  tl.to("#b7-in", {opacity:0,duration:0.3}, 128.19);
+  tl.fromTo("#b8-in .chip:not(#ch-comp)", {opacity:0}, {opacity:1,duration:0.3,stagger:0.3}, 128.54);
+  tl.fromTo("#b8-in .statement", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45}, 136.78);
+  tl.fromTo("#ch-comp", {opacity:0}, {opacity:1,duration:0.3}, 143.70);
+  tl.fromTo("#b8-def", {opacity:0}, {opacity:1,duration:0.35}, 137.48);
+  tl.to("#b8-in", {opacity:0,duration:0.3}, 150.07);
+  tl.fromTo("#b8b-in .term, #b8b-in .statement", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45,stagger:0.2}, 150.42);
+  tl.fromTo("#b8b-in .datarow", {opacity:0,x:-14}, {opacity:1,x:0,duration:0.35,stagger:0.3}, 150.82);
+  tl.to("#b8b-in", {opacity:0,duration:0.3}, 162.63);
+  tl.fromTo("#b9-in", {opacity:0,y:26}, {opacity:1,y:0,duration:0.5}, 162.98);
   window.__timelines["ch04"] = tl;
 </script>
 </template>

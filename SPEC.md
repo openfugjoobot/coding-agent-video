@@ -1,9 +1,9 @@
 # SPEC — Was ist ein Coding Agent?
 
-Ziel: Kolleg:innen (gemischt technisch) verstehen nach 13 Minuten jeden Begriff
+Ziel: Kolleg:innen (gemischt technisch) verstehen nach gut 15 Minuten jeden Begriff
 aus dem Coding-Agent-Umfeld und können ihn im Meeting benutzen.
 
-Format: 1920×1080, 30 fps, deutsch, ~13:12. Ton: Gemini-TTS (Kore), Musik: keine
+Format: 1920×1080, 30 fps, deutsch, ~15:02. Ton: Gemini-TTS (Kore), Musik: keine
 (bewusst weggelassen — die Stimme trägt; ein Bett könnte später ergänzt werden).
 
 ## Erzählform
@@ -11,7 +11,7 @@ Format: 1920×1080, 30 fps, deutsch, ~13:12. Ton: Gemini-TTS (Kore), Musik: kein
 - Ein durchgehendes Beispiel: der Login-Bug (Ticket #4711) — taucht im Intro auf
   und wird in Kapitel 6 vollständig durchgespielt.
 - Die Glossar-Wand wächst als Textur im Hintergrund; in Kapitel 7 wird sie zum
-  Bild und zeigt alle 31 Begriffe.
+  Bild und zeigt alle 50 Begriffe.
 - Jedes Kapitel: Kapitelkarte (2 s) → 4–9 Beats → Statement als Abschluss.
 
 ## Kapitel und Beats
@@ -19,12 +19,12 @@ Format: 1920×1080, 30 fps, deutsch, ~13:12. Ton: Gemini-TTS (Kore), Musik: kein
 | # | Kapitel | Zeit | Kern | Bilder |
 |---|---|---|---|---|
 | 1 | Einstieg | 0:00–0:36 | Der Satz im Terminal | Terminal mit getipptem Prompt, drei Ergebnis-Checks, Titel |
-| 2 | Grundlagen | 0:36–2:53 | Vom nächsten Wort | Wort-Wahrscheinlichkeiten, Training/Inferenz, Token, Parameter, Kontextfenster, Embedding, Prompt/System-Prompt, Temperatur, Halluzination |
-| 3 | Vom Chat zum Agenten | 2:53–5:11 | Werkzeuge | Chatbot-vs-Agent, Tool-Calls, Agentenschleife, MCP-Hub, Structured Output, RAG/Reasoning, Guardrails |
-| 4 | Anatomie | 5:11–7:33 | Innenleben | Repo-Baum, Werkzeug-Chips, AGENTS.md, Plan-Liste, Permission-Gate, Diff, Subagents, Hooks/Skills, PR-Review |
-| 5 | Landschaft | 7:33–10:30 | Der Markt | Drei Arbeitsplätze, Claude Code, Codex, Open Source, Copilot, Cursor & Co., Cloud-Agenten, Modell-Markt, Firmen-Checkliste, Agent HQ |
-| 6 | Praxis | 10:30–12:12 | Der Login-Bug | Ticket, Aufgaben-Anatomie, Terminal-Durchlauf, gut/vorsichtig, drei Regeln |
-| 7 | Glossar | 12:12–12:46 | Die Wand | volle Glossar-Wand, drei Takeaways, Endtitel |
+| 2 | Grundlagen | 0:36–3:23 | Vom nächsten Wort | Wort-Wahrscheinlichkeiten, Training/Inferenz, Token, Parameter, Fine-Tuning, Kontextfenster, Embedding/Vektorsuche, Prompt/System-Prompt, Temperatur, Halluzination/Grounding |
+| 3 | Vom Chat zum Agenten | 3:23–6:35 | Werkzeuge | Chatbot-vs-Agent, Tool-Calls, Computer Use, Agentenschleife/Tracing, MCP, A2A, Structured Output, RAG/Reasoning, Guardrails, Prompt Injection |
+| 4 | Anatomie | 6:35–9:38 | Innenleben | Repo-Baum/Code-Index, Werkzeug-Chips, AGENTS.md, Plan-Liste, Slash-Commands/Checkpoint, Permission-Gate, Diff, Subagents, Hooks/Skills/Kontextkompression, Evals, PR-Review |
+| 5 | Landschaft | 9:38–12:35 | Der Markt | Drei Arbeitsplätze, Claude Code, Codex, Open Source, Copilot, Cursor & Co., Cloud-Agenten, Modell-Markt, Firmen-Checkliste, Agent HQ |
+| 6 | Praxis | 12:35–14:28 | Der Login-Bug | Ticket, Aufgaben-Anatomie, Terminal-Durchlauf, gut/vorsichtig, Regressionstests, drei Regeln |
+| 7 | Glossar | 14:28–15:02 | Die Wand | volle Glossar-Wand (50), drei Takeaways, Endtitel |
 
 ## Ton
 
