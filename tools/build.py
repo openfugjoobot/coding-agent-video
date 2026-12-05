@@ -73,7 +73,7 @@ def wall(items: list[str], opacity: float = 0.08, wid: str = "") -> str:
 
 # ---------------------------------------------------------------- chapter 01
 def ch01(start: float, dur: float, total: float):
-    body = f"""  {wall(TERMS, .12, "c01-wall")}
+    body = f"""
 {chrome("01 / Einstieg", "Glossar 00 / 31")}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
 
@@ -103,8 +103,9 @@ def ch01(start: float, dur: float, total: float):
       </div>
     </div>
 
-    <div class="clip" data-start="17.95" data-duration="7.90" data-track-index="4" id="c01-title">
-      <div id="c01-title-in">
+    <div class="clip" data-start="17.95" data-duration="7.90" data-track-index="4" id="c01-title" style="justify-content:flex-start;padding:130px 0 46%;box-sizing:border-box">
+      <div class="photo-band" id="c01-band" style="background-image:url(assets/img/hero-zug.jpg);height:40%"></div>
+      <div id="c01-title-in" style="position:relative">
         <div class="term" style="margin-bottom:26px">Das Glossar</div>
         <div class="statement" style="font-size:122px">Was ist ein<br><span class="accent">Coding Agent?</span></div>
         <div class="def dim" style="margin-top:34px">31 Begriffe — vom Token bis zum Pull Request.</div>
@@ -216,15 +217,18 @@ def ch02(start: float, dur: float, total: float):
         dur, "02",
     )
 
-    body = f"""  {wall(TERMS)}
-{chrome("02 / Grundlagen", "")}
+    body = f"""{chrome("02 / Grundlagen", "")}
 {cnt}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
-    <div id="cc-in">
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="99" style="z-index:100">
+    <div id="cc-in" class="cc-grid">
+      <div class="cc-text">
     <div class="num">02 — Grundlagen</div>
     <div class="title">Vom nächsten Wort<br>zum <span class="accent">Werkzeug.</span></div>
     <div class="rule"></div>
+      </div>
+      <div class="cc-photo" style="background-image:url(assets/img/seilbahn.jpg)"></div>
+      <div class="cc-credit">Ritten-Seilbahn · Falk2 · CC BY-SA 4.0</div>
     </div>
   </div>
 
@@ -348,6 +352,8 @@ def ch02(start: float, dur: float, total: float):
     tl: list[str] = []
     progress(tl, start, dur, total)
     tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
+    tl.append(f'tl.fromTo([".wall", ".chrome", ".counters", ".foot"], {{opacity:0}}, {{opacity:1,duration:0.5}}, {CARD:.2f});')
+    tl.append('tl.set([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, 0);')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b1-in .statement", {{opacity:0,y:30}}, {{opacity:1,y:0,duration:0.55}}, {t(0):.2f});')
     tl.append(f'tl.fromTo("#b1d", {{opacity:0}}, {{opacity:1,duration:0.4}}, {t(1):.2f});')
@@ -426,15 +432,18 @@ def ch03(start: float, dur: float, total: float):
         dur, "03",
     )
 
-    body = f"""  {wall(TERMS)}
-{chrome("03 / Vom Chat zum Agenten", "")}
+    body = f"""{chrome("03 / Vom Chat zum Agenten", "")}
 {cnt}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
-    <div id="cc-in">
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="99" style="z-index:100">
+    <div id="cc-in" class="cc-grid">
+      <div class="cc-text">
     <div class="num">03 — Vom Chat zum Agenten</div>
     <div class="title">Der Unterschied:<br><span class="accent">Werkzeuge.</span></div>
     <div class="rule"></div>
+      </div>
+      <div class="cc-photo" style="background-image:url(assets/img/bus.jpg)"></div>
+      <div class="cc-credit">Stadtbus SASA · Websurfer83 · CC BY-SA 3.0</div>
     </div>
   </div>
 
@@ -494,21 +503,22 @@ def ch03(start: float, dur: float, total: float):
         <div class="term">MCP · Model Context Protocol</div>
         <div class="statement sm" style="margin-top:14px;font-size:54px">USB für KI-Werkzeuge.</div>
         <div class="mcpflow" id="mcp">
+          <div class="photo" id="mcp-photo" style="background-image:url(assets/img/bahn.jpg);width:330px;height:330px;flex:none"></div>
           <div class="agent"><b>Agent</b><span>„Wann fährt der nächste Bus?"</span></div>
-          <div class="link"></div>
           <div class="socket">MCP</div>
-          <div class="link"></div>
           <div class="servers">
-            <div class="srv hot" style="width:560px">
+            <div class="srv hot" style="width:640px">
               <b>Südtirolmobil-MCP</b>
               <div class="row" style="gap:8px;margin-top:10px;flex-wrap:wrap">
                 <span class="chip">Abfahrten</span><span class="chip">Verbindungen</span><span class="chip">Meldungen</span>
               </div>
             </div>
-            <div class="srv" style="width:560px">
+            <div class="srv" style="width:640px">
               <b>DWH-MCP</b>
-              <div class="row" style="gap:8px;margin-top:10px;flex-wrap:wrap">
-                <span class="chip">km je Linie</span><span class="chip">Pünktlichkeit</span><span class="chip">Entwertungen</span>
+              <div class="datalist" style="margin-top:12px">
+                <div class="datarow sm"><span class="lab">Pünktlichkeit</span><span class="bar"><i style="width:94%"></i></span><span class="val">94,2 %</span></div>
+                <div class="datarow sm"><span class="lab">km je Linie</span><span class="bar"><i style="width:71%"></i></span><span class="val">12.480</span></div>
+                <div class="datarow sm"><span class="lab">Entwertungen</span><span class="bar"><i style="width:83%"></i></span><span class="val">3,2 Mio</span></div>
               </div>
             </div>
           </div>
@@ -580,6 +590,8 @@ def ch03(start: float, dur: float, total: float):
     tl: list[str] = []
     progress(tl, start, dur, total)
     tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
+    tl.append(f'tl.fromTo([".wall", ".chrome", ".counters", ".foot"], {{opacity:0}}, {{opacity:1,duration:0.5}}, {CARD:.2f});')
+    tl.append('tl.set([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, 0);')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b1-in > .grid2 > .card", {{opacity:0,y:26}}, {{opacity:1,y:0,duration:0.5,stagger:0.4}}, {t(0):.2f});')
     tl.append(f'tl.fromTo("#b1-in .statement", {{opacity:0}}, {{opacity:1,duration:0.4}}, {t(2):.2f});')
@@ -598,8 +610,10 @@ def ch03(start: float, dur: float, total: float):
     tl.append(f'tl.fromTo("#b3-in .def", {{opacity:0}}, {{opacity:1,duration:0.5}}, {t(9):.2f});')
     tl.append(f'tl.fromTo("#wf", {{opacity:0,y:10}}, {{opacity:1,y:0,duration:0.4}}, {t(10):.2f});')
     tl.append(f'tl.to("#b3-in", {{opacity:0,duration:0.3}}, {t(12)-0.35:.2f});')
+    tl.append(f'tl.fromTo("#mcp .photo", {{opacity:0,scale:0.94}}, {{opacity:1,scale:1,duration:0.5,ease:"power3.out"}}, {t(12):.2f});')
     tl.append(f'tl.fromTo("#mcp .agent", {{opacity:0,x:-16}}, {{opacity:1,x:0,duration:0.4}}, {t(12):.2f});')
     tl.append(f'tl.fromTo("#mcp .socket", {{opacity:0,scale:0.8}}, {{opacity:1,scale:1,duration:0.45,ease:"back.out(1.6)"}}, {t(12)+0.4:.2f});')
+    tl.append(f'tl.fromTo("#mcp .datarow", {{opacity:0,x:-10}}, {{opacity:1,x:0,duration:0.3,stagger:0.2}}, {t(13)+0.5:.2f});')
     tl.append(f'tl.fromTo("#mcp .srv", {{opacity:0,y:14}}, {{opacity:1,y:0,duration:0.35}}, {t(13):.2f});')
     tl.append(f'tl.fromTo("#mcp .chip", {{opacity:0,y:8}}, {{opacity:1,y:0,duration:0.25,stagger:0.2}}, {t(13)+0.4:.2f});')
     tl.append(f'tl.fromTo("#mcp .link", {{opacity:0,scaleX:0}}, {{opacity:1,scaleX:1,duration:0.3,transformOrigin:"left center"}}, {t(12)+0.5:.2f});')
@@ -645,15 +659,18 @@ def ch04(start: float, dur: float, total: float):
         dur, "04",
     )
 
-    body = f"""  {wall(TERMS)}
-{chrome("04 / Anatomie", "")}
+    body = f"""{chrome("04 / Anatomie", "")}
 {cnt}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
-    <div id="cc-in">
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="99" style="z-index:100">
+    <div id="cc-in" class="cc-grid">
+      <div class="cc-text">
     <div class="num">04 — Anatomie</div>
     <div class="title">Innenleben eines<br><span class="accent">Coding Agent.</span></div>
     <div class="rule"></div>
+      </div>
+      <div class="cc-photo" style="background-image:url(assets/img/bahnhof.jpg)"></div>
+      <div class="cc-credit">Bahnhof Bozen · User:Mattes · gemeinfrei</div>
     </div>
   </div>
 
@@ -789,6 +806,8 @@ def ch04(start: float, dur: float, total: float):
     tl: list[str] = []
     progress(tl, start, dur, total)
     tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
+    tl.append(f'tl.fromTo([".wall", ".chrome", ".counters", ".foot"], {{opacity:0}}, {{opacity:1,duration:0.5}}, {CARD:.2f});')
+    tl.append('tl.set([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, 0);')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b1-in .card", {{opacity:0,y:24}}, {{opacity:1,y:0,duration:0.5}}, {t(0)+0.1:.2f});')
     tl.append(f'tl.fromTo("#b1-in > div:nth-of-type(2)", {{opacity:0,y:20}}, {{opacity:1,y:0,duration:0.45}}, {t(4):.2f});')
@@ -837,14 +856,17 @@ def ch05(start: float, dur: float, total: float):
     T = sent_times("05", 173.24, CARD)
     def t(i):
         return T[i]["start"]
-    body = f"""  {wall(TERMS)}
-{chrome("05 / Landschaft", "")}
+    body = f"""{chrome("05 / Landschaft", "")}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
-    <div id="cc-in">
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="99" style="z-index:100">
+    <div id="cc-in" class="cc-grid">
+      <div class="cc-text">
     <div class="num">05 — Landschaft</div>
     <div class="title">Der Markt.<br><span class="accent">Stand Dezember 2026.</span></div>
     <div class="rule"></div>
+      </div>
+      <div class="cc-photo" style="background-image:url(assets/img/hero-zug.jpg)"></div>
+      <div class="cc-credit">Frecciarossa, Bahnhof Bozen · MaxEmanuel · CC0</div>
     </div>
   </div>
 
@@ -859,6 +881,10 @@ def ch05(start: float, dur: float, total: float):
 
     <div class="clip" data-start="{t(2)-0.05:.2f}" data-duration="{t(4)-t(2)+0.05:.2f}" data-track-index="1" id="b1">
       <div id="b1-in">
+        <div class="row" style="gap:34px;align-items:center;margin-bottom:30px">
+          <div class="photo" style="background-image:url(assets/img/hero-zug.jpg);width:300px;height:180px;flex:none"></div>
+          <div class="credit">Frecciarossa, Bahnhof Bozen · MaxEmanuel · CC0</div>
+        </div>
         <div class="term">Wo läuft der Agent?</div>
         <div class="places" style="margin-top:24px">
           <div class="place"><div class="ic">01 / TERMINAL</div><h3>Im Terminal</h3><div class="ex">Claude Code · Codex<br>OpenCode · Aider · Gemini CLI</div></div>
@@ -989,6 +1015,8 @@ def ch05(start: float, dur: float, total: float):
     tl: list[str] = []
     progress(tl, start, dur, total)
     tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
+    tl.append(f'tl.fromTo([".wall", ".chrome", ".counters", ".foot"], {{opacity:0}}, {{opacity:1,duration:0.5}}, {CARD:.2f});')
+    tl.append('tl.set([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, 0);')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b0-in", {{opacity:0,y:22}}, {{opacity:1,y:0,duration:0.45}}, {t(0):.2f});')
     tl.append(f'tl.to("#b0-in", {{opacity:0,duration:0.3}}, {t(2)-0.35:.2f});')
@@ -1040,14 +1068,17 @@ def ch06(start: float, dur: float, total: float):
     T = sent_times("06", 99.30, CARD)
     def t(i):
         return T[i]["start"]
-    body = f"""  {wall(TERMS)}
-{chrome("06 / Praxis", "")}
+    body = f"""{chrome("06 / Praxis", "")}
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="0">
-    <div id="cc-in">
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="{CARD}" data-track-index="99" style="z-index:100">
+    <div id="cc-in" class="cc-grid">
+      <div class="cc-text">
     <div class="num">06 — Praxis</div>
     <div class="title">Der Login-Bug.<br><span class="accent">Ein Durchlauf.</span></div>
     <div class="rule"></div>
+      </div>
+      <div class="cc-photo" style="background-image:url(assets/img/regio.jpg)"></div>
+      <div class="cc-credit">Bahnhof Meran · Stefan Oemisch · CC BY-SA 4.0</div>
     </div>
   </div>
 
@@ -1143,6 +1174,8 @@ def ch06(start: float, dur: float, total: float):
     tl: list[str] = []
     progress(tl, start, dur, total)
     tl.append(f'tl.fromTo("#cc-in", {{opacity:1}}, {{opacity:0,duration:0.5,ease:"power2.in"}}, {CARD-0.5:.2f});')
+    tl.append(f'tl.fromTo([".wall", ".chrome", ".counters", ".foot"], {{opacity:0}}, {{opacity:1,duration:0.5}}, {CARD:.2f});')
+    tl.append('tl.set([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, 0);')
     tl.append(f'tl.fromTo("#cc .rule", {{scaleX:0}}, {{scaleX:1,duration:0.7,ease:"power3.out"}}, 0.35);')
     tl.append(f'tl.fromTo("#b1-in .ticket", {{opacity:0,y:22}}, {{opacity:1,y:0,duration:0.5}}, {t(0):.2f});')
     tl.append(f'tl.to("#b1-in", {{opacity:0,duration:0.3}}, {t(6)-0.35:.2f});')
@@ -1206,6 +1239,7 @@ def ch07(start: float, dur: float, total: float):
     </div>
 
     <div class="clip" data-start="{t(7)-0.05:.2f}" data-duration="{dur-(t(7)-0.05):.2f}" data-track-index="3" id="b3">
+      <div class="photo-band" style="background-image:url(assets/img/seilbahn.jpg);height:38%;opacity:.9"></div>
       <div id="b3-in" style="background:#ffffff;padding:44px 50px;border-radius:28px;display:inline-block;box-shadow:var(--shadow)">
         <div class="term" style="margin-bottom:16px">Das Glossar</div>
         <div class="endtitle">Was ist ein<br><span class="accent">Coding Agent?</span></div>
@@ -1255,7 +1289,7 @@ def main():
         for m in meta
     )
     caps = ""
-    if False and (OUT / "captions.html").exists():
+    if False:
         caps = f'''      <div id="host-captions" data-composition-id="captions"
         data-composition-src="compositions/captions.html"
         data-start="0" data-duration="{total:.2f}" data-track-kind="captions"

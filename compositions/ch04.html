@@ -50,22 +50,7 @@
   overflow: hidden;
 }
 
-/* feines Punktraster + sehr sanfter Verlauf */
-#root::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: radial-gradient(circle at 1px 1px, rgba(15, 39, 51, 0.07) 1px, transparent 0);
-  background-size: 48px 48px;
-  pointer-events: none;
-}
-#root::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(15, 39, 51, 0.06) 100%);
-  pointer-events: none;
-}
+/* keine Dekorflächen: das Bild trägt die Fläche */
 
 /* chrome */
 .chrome {
@@ -214,10 +199,34 @@
   inset: 0;
   background: var(--blue-800);
   z-index: 100;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 0 160px;
+}
+.cc-grid {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  display: grid;
+  grid-template-columns: 900px 1fr;
+  align-items: center;
+}
+.cc-text { padding-left: 120px; box-sizing: border-box; }
+.cc-photo { grid-column: 2; height: 620px; margin-right: 120px; }
+.cc-text { max-width: 820px; }
+.cc-photo {
+  border-radius: 36px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+.cc-credit {
+  position: absolute;
+  right: 96px;
+  bottom: 44px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.55);
 }
 .chapter-card .num {
   font-family: var(--mono);
@@ -227,7 +236,7 @@
   margin-bottom: 20px;
 }
 .chapter-card .title {
-  font-size: 96px;
+  font-size: 74px;
   font-weight: 900;
   letter-spacing: -0.02em;
   line-height: 1.04;
@@ -379,6 +388,38 @@
   justify-content: initial;
 }
 
+/* Fotoblock (STA-Medienoptik) */
+.photo {
+  border-radius: 28px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 18px 44px rgba(15, 39, 51, 0.16);
+}
+.photo-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 46%;
+  background-size: cover;
+  background-position: center 60%;
+}
+.credit {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+/* echte Daten: Zahlen in Tabellenschrift */
+.num-tab { font-variant-numeric: tabular-nums; }
+.datalist { display: flex; flex-direction: column; gap: 14px; }
+.datarow { display: grid; grid-template-columns: 260px 1fr 130px; align-items: center; gap: 20px; font-size: 24px; }
+.datarow.sm { grid-template-columns: 168px 1fr 96px; gap: 14px; font-size: 19px; }
+.datarow .lab { color: var(--ink); }
+.datarow .bar { height: 12px; border-radius: 6px; background: var(--panel-2); overflow: hidden; }
+.datarow .bar i { display: block; height: 100%; background: var(--blue-600); }
+.datarow .val { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--blue-800); }
+
 </style>
 <style>
 
@@ -398,16 +439,19 @@
 
 </style>
 <div id="root" data-composition-id="ch04" data-width="1920" data-height="1080">
-    <div class="wall" style="opacity:0.08" data-layout-ignore><div class="w"><b>LLM</b></div><div class="w"><b>Token</b></div><div class="w"><b>Training</b></div><div class="w"><b>Inferenz</b></div><div class="w"><b>Parameter</b></div><div class="w"><b>Kontextfenster</b></div><div class="w"><b>Embedding</b></div><div class="w"><b>Prompt</b></div><div class="w"><b>System-Prompt</b></div><div class="w"><b>Temperatur</b></div><div class="w"><b>Halluzination</b></div><div class="w"><b>Stichtag</b></div><div class="w"><b>Tool Use</b></div><div class="w"><b>Function Calling</b></div><div class="w"><b>Agentenschleife</b></div><div class="w"><b>Workflow</b></div><div class="w"><b>MCP</b></div><div class="w"><b>Structured Output</b></div><div class="w"><b>RAG</b></div><div class="w"><b>Reasoning</b></div><div class="w"><b>Guardrails</b></div><div class="w"><b>Human in the Loop</b></div><div class="w"><b>Repo-Kontext</b></div><div class="w"><b>AGENTS.md</b></div><div class="w"><b>Plan-Modus</b></div><div class="w"><b>Sandbox</b></div><div class="w"><b>Permissions</b></div><div class="w"><b>Diff</b></div><div class="w"><b>Subagents</b></div><div class="w"><b>Hooks &amp; Skills</b></div><div class="w"><b>Pull Request</b></div></div>
   <div class="chrome" data-layout-ignore><div>04 / Anatomie</div><div class="right"></div></div>
   <div class="progress" id="progress"></div>
   <div class="counters" data-layout-ignore><div class="clip" id="cnt04-22" data-start="0.00" data-duration="12.40">Glossar 22 / 31</div><div class="clip" id="cnt04-23" data-start="12.40" data-duration="33.26">Glossar 23 / 31</div><div class="clip" id="cnt04-24" data-start="45.66" data-duration="11.35">Glossar 24 / 31</div><div class="clip" id="cnt04-25" data-start="57.01" data-duration="19.21">Glossar 25 / 31</div><div class="clip" id="cnt04-26" data-start="76.22" data-duration="0.79">Glossar 26 / 31</div><div class="clip" id="cnt04-27" data-start="77.01" data-duration="23.06">Glossar 27 / 31</div><div class="clip" id="cnt04-28" data-start="100.07" data-duration="11.45">Glossar 28 / 31</div><div class="clip" id="cnt04-29" data-start="111.52" data-duration="7.80">Glossar 29 / 31</div><div class="clip" id="cnt04-30" data-start="119.32" data-duration="21.43">Glossar 30 / 31</div><div class="clip" id="cnt04-31" data-start="140.75" data-duration="18.70">Glossar 31 / 31</div></div>
   <div class="foot" data-layout-ignore>Was ist ein Coding Agent</div>
-  <div class="clip chapter-card" id="cc" data-start="0" data-duration="3.0" data-track-index="0">
-    <div id="cc-in">
+  <div class="clip chapter-card" id="cc" data-start="0" data-duration="3.0" data-track-index="99" style="z-index:100">
+    <div id="cc-in" class="cc-grid">
+      <div class="cc-text">
     <div class="num">04 — Anatomie</div>
     <div class="title">Innenleben eines<br><span class="accent">Coding Agent.</span></div>
     <div class="rule"></div>
+      </div>
+      <div class="cc-photo" style="background-image:url(assets/img/bahnhof.jpg)"></div>
+      <div class="cc-credit">Bahnhof Bozen · User:Mattes · gemeinfrei</div>
     </div>
   </div>
 
@@ -544,6 +588,8 @@
   const tl = gsap.timeline({ paused: true });
   tl.fromTo("#progress", {scaleX:0.401611}, {scaleX:0.602973, duration:159.45, ease:"none"}, 0);
   tl.fromTo("#cc-in", {opacity:1}, {opacity:0,duration:0.5,ease:"power2.in"}, 2.50);
+  tl.fromTo([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, {opacity:1,duration:0.5}, 3.00);
+  tl.set([".wall", ".chrome", ".counters", ".foot"], {opacity:0}, 0);
   tl.fromTo("#cc .rule", {scaleX:0}, {scaleX:1,duration:0.7,ease:"power3.out"}, 0.35);
   tl.fromTo("#b1-in .card", {opacity:0,y:24}, {opacity:1,y:0,duration:0.5}, 3.28);
   tl.fromTo("#b1-in > div:nth-of-type(2)", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45}, 20.77);

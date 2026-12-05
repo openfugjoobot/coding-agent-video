@@ -1,5 +1,14 @@
 # REVIEW — Was ist ein Coding Agent?
 
+## Designwechsel (STA)
+
+Zweite Fassung nach Feedback „wirkt wie AI-Slop": helles STA-Design, echte
+Motive (Wikimedia-Commons-Fotos von Rittner Bahn, SASA-Bus, Rittner Seilbahn,
+Bahnhof Bozen, Bahnhof Meran) statt Kästchenraster, Kapitelkarten als
+markenblaue Blöcke mit Foto, DWH-Kennzahlen als echte Datenzeilen mit
+Tabellenziffern. Kein Punktraster, keine Mono-Labels über jedem Titel.
+Bildnachweise stehen im Player und in assets/img/credits.json.
+
 ## Entscheidungen
 
 - **Erzählform:** Glossar-Wand als roter Faden + ein durchgehendes Beispiel

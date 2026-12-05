@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "python3 tools/build.py && python3 tools/captions.py && python3 tools/build_site.py",
+    "build": "python3 tools/build.py && python3 tools/build_site.py",
     "dev": "npx --yes hyperframes@0.9.15 preview",
     "check": "npx --yes hyperframes@0.9.15 check",
     "render": "npx --yes hyperframes@0.9.15 render",

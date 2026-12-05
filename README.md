@@ -48,6 +48,7 @@ Im Repo liegen Quellen und Build-Skripte. Generiertes bleibt draußen:
 | generiert | erzeugen mit |
 |---|---|
 | `site/` (Web-Player) | `npm run build` |
+| `assets/audio/chNN.wav` | `python3 tools/tts.py` |
 | `assets/audio/*.wav` (Vertonung, 70 MB) | `python3 tools/tts.py` (braucht `OPENROUTER_API_KEY`) |
 | `assets/audio/transcript.json` | `npx hyperframes transcribe …` |
 | `renders/` (MP4) | `./tools/render.sh` |
@@ -57,6 +58,13 @@ Die fertige MP4 hängt als Release-Asset am Repo, damit sie nicht im Git liegt.
 Untertitel-Build.
 
 Ein Kommando für alles: `npm run build` (Szenen → Untertitel → Website).
+
+## Bilder
+
+`assets/img/` enthält die Fotos (Wikimedia Commons, CC0/CC BY-SA/gemeinfrei).
+Herkunft, Autor und Lizenz stehen in `assets/img/credits.json`; die Nachweise
+erscheinen auch im Web-Player. Beim Austauschen eines Motivs den Nachweis
+mitpflegen.
 
 ## Bearbeiten
 
